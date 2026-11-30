@@ -44,11 +44,11 @@
     part-of:
       webpage:
         domain: rfm.co.jp
-        id: recomend
+        page: recomend
 
 - webpage:
     domain: rfm.co.jp
-    id: recomend
+    page: recomend
     label: RECOMEND!! webpage
     published-date: 2026-01-28
     url: 'https://rfm.co.jp/program/recomend'

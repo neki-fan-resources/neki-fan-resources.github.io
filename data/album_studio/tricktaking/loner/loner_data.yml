@@ -151,7 +151,7 @@
                 webitems:
                 - webpage:
                     domain: rooftop1976.com
-                    id: 2024.10.09212000
+                    page: 2024.10.09212000
     part-of:
       song: loner
 
@@ -526,7 +526,7 @@
 
 - webpage:
     domain: rooftop1976.com
-    id: 2024.10.09212000
+    page: 2024.10.09212000
     label: Article on the song release
     published-date: 2024-10-09
     url: 'https://rooftop1976.com/news/2024/10/09212000.php'

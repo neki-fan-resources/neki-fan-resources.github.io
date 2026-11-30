@@ -60,25 +60,25 @@
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 1011489
+                    page: 1011489
                 - webpage:
                     domain: realsound.jp
-                    id: 2025.08.2140957
+                    page: 2025.08.2140957
                 - webpage:
                     domain: skream.jp
-                    id: 2025.08.neki_major_debut
+                    page: 2025.08.neki_major_debut
                 - webpage:
                     domain: natalie.mu
-                    id: 638364
+                    page: 638364
                 - webpage:
                     domain: rooftop1976.com
-                    id: 2025.08.31113000
+                    page: 2025.08.31113000
                 - webpage:
                     domain: barks.jp
-                    id: 1023714
+                    page: 1023714
                 - webpage:
                     domain: skream.jp
-                    id: 2025.10.neki_meme_tour
+                    page: 2025.10.neki_meme_tour
     part-of:
       tour: 2ndanniversarytour
 
@@ -1008,7 +1008,7 @@
     part-of:
       webpage:
         domain: neki.bitfan.id
-        id: 388506
+        page: 388506
 
 - postximage:
     post: 2011393045510643983
@@ -1268,7 +1268,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n24f4c4a23534
+        page: n24f4c4a23534
 
 - webimage:
     domain: note.com.nekiband
@@ -1283,11 +1283,11 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n3d37c2c897c8
+        page: n3d37c2c897c8
 
 - webpage:
     domain: neki.bitfan.id
-    id: 388506
+    page: 388506
     label: Fan Club photos
     published-date: 2026-05-19
     url: 'https://neki.bitfan.id/contents/388506'
@@ -1296,7 +1296,7 @@
 
 - webpage:
     domain: note.com.nekiband
-    id: n24f4c4a23534
+    page: n24f4c4a23534
     label: 2nd anniversary tour perks
     published-date: 2025-11-15
     url: 'https://note.com/nekiband_jp/n/n24f4c4a23534'
@@ -1307,7 +1307,7 @@
 
 - webpage:
     domain: note.com.nekiband
-    id: n3d37c2c897c8
+    page: n3d37c2c897c8
     label: NEK! 2nd ANNIVERSARY LIVE TOUR 2026
     published-date: 2025-10-03
     url: 'https://note.com/nekiband_jp/n/n3d37c2c897c8'

@@ -173,11 +173,11 @@
     part-of:
       webpage:
         domain: lovefm.co.jp
-        id: music_serendipity
+        page: music_serendipity
 
 - webpage:
     domain: lovefm.co.jp
-    id: music_serendipity
+    page: music_serendipity
     label: Show page
     published-date: 2026-04-08
     url: 'https://lovefm.co.jp/music_serendipity/programs/more'

@@ -238,11 +238,11 @@
     part-of:
       webpage:
         domain: tv-tokyo.co.jp
-        id: choonpa
+        page: choonpa
 
 - webpage:
     domain: tv-tokyo.co.jp
-    id: choonpa
+    page: choonpa
     label: Show page
     published-date: 2026-06-13
     url: 'https://www.tv-tokyo.co.jp/choonpa/'

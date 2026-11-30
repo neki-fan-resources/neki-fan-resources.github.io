@@ -87,7 +87,7 @@
     part-of:
       webpage:
         domain: funky802.com
-        id: et155923
+        page: et155923
 
 - postximage:
     post: 1990387787246252466
@@ -149,11 +149,11 @@
     part-of:
       webpage:
         domain: funky802.com
-        id: et
+        page: et
 
 - webpage:
     domain: funky802.com
-    id: et
+    page: et
     label: Evening Tap
     published-date: 2025-11-10
     url: 'https://funky802.com/et/'
@@ -166,7 +166,7 @@
 
 - webpage:
     domain: funky802.com
-    id: et155923
+    page: et155923
     label: blog article
     published-date: 2025-11-17
     url: 'https://funky802.com/et/article/155923'

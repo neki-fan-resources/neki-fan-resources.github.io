@@ -70,7 +70,7 @@
     part-of:
       webpage:
         domain: eggman.jp
-        id: guvol350
+        page: guvol350
 
 - postinstagram:
     id: C5j_-YTxWES
@@ -477,11 +477,11 @@
     part-of:
       webpage:
         domain: eggman.jp
-        id: guvol350
+        page: guvol350
 
 - webpage:
     domain: eggman.jp
-    id: guvol350
+    page: guvol350
     label: Event page
     published-date: 2024-03-09
     url: 'http://eggman.jp/schedule/girls-up-vol-350/'

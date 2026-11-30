@@ -110,10 +110,10 @@
                 webitems:
                 - webpage:
                     domain: skream.jp
-                    id: 2026.01.nek_scrap_book_mv
+                    page: 2026.01.nek_scrap_book_mv
                 - webpage:
                     domain: e.usen.com
-                    id: nek1stmemenekscrap-bookmv
+                    page: nek1stmemenekscrap-bookmv
     part-of:
       song: scrapbook
 
@@ -630,7 +630,7 @@
 
 - webpage:
     domain: e.usen.com
-    id: nek1stmemenekscrap-bookmv
+    page: nek1stmemenekscrap-bookmv
     label: Article on the music video release
     published-date: 2026-01-28
     url: 'https://e.usen.com/news/news-release/nek1stmemenekscrap-bookmv.html'
@@ -644,7 +644,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2026.01.nek_scrap_book_mv
+    page: 2026.01.nek_scrap_book_mv
     label: Article on the music video release
     published-date: 2026-01-24
     url: 'https://skream.jp/news/2026/01/nek_scrap_book_mv.php'

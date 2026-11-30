@@ -26,7 +26,7 @@
                   - webitem:
                       webpage:
                         domain: neki.bitfan.id
-                        id: 405893
+                        page: 405893
                       text: show photos
         - basicsection:
             label: At the show
@@ -857,11 +857,11 @@
     part-of:
       webpage:
         domain: sakaespring.com
-        id: homepage
+        page: homepage
 
 - webpage:
     domain: neki.bitfan.id
-    id: 405893
+    page: 405893
     label: Fan Club photos
     published-date: 2026-07-02
     url: 'https://neki.bitfan.id/contents/405893'
@@ -872,7 +872,7 @@
 
 - webpage:
     domain: sakaespring.com
-    id: homepage
+    page: homepage
     label: Homepage
     published-date: 2026-04-10
     url: 'https://sakaespring.com/'

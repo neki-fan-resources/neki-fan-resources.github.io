@@ -113,7 +113,7 @@
                 webitems:
                 - webpage:
                     domain: skream.jp
-                    id: 2025.06.kakumeilogic
+                    page: 2025.06.kakumeilogic
     part-of:
       show:
         year: 2025
@@ -643,7 +643,7 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: 2025.06.kakumeilogic_livereport
+        page: 2025.06.kakumeilogic_livereport
 
 - postx:
     id: 1935184418047672438
@@ -944,7 +944,7 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: 2025.06.kakumeilogic
+        page: 2025.06.kakumeilogic
 
 - webimage:
     domain: skream.jp
@@ -960,11 +960,11 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: 2025.06.kakumeilogic
+        page: 2025.06.kakumeilogic
 
 - webpage:
     domain: skream.jp
-    id: 2025.06.kakumeilogic
+    page: 2025.06.kakumeilogic
     label: Live report article
     published-date: 2025-06-03
     url: 'https://skream.jp/livereport/2025/06/kakumeilogic.php'
@@ -978,14 +978,14 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.06.kakumeilogic_livereport
+    page: 2025.06.kakumeilogic_livereport
     label: News article
     published-date: 2025-06-03
     url: 'https://skream.jp/news/2025/06/kakumeilogic_livereport.php'
     part-of:
       webpage:
         domain: skream.jp
-        id: 2025.06.kakumeilogic
+        page: 2025.06.kakumeilogic
     reference:
     - postximage:
         post: 1929825611658543471

@@ -113,11 +113,11 @@
     part-of:
       webpage:
         domain: asahi.co.jp
-        id: music_house
+        page: music_house
 
 - webpage:
     domain: asahi.co.jp
-    id: music_house
+    page: music_house
     label: Show page
     published-date: 2026-08-04
     url: 'https://www.asahi.co.jp/music_house/'

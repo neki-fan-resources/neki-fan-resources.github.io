@@ -156,11 +156,11 @@
     part-of:
       webpage:
         domain: radiko.jp
-        id: 10001979
+        page: 10001979
 
 - webpage:
     domain: radiko.jp
-    id: 10001979
+    page: 10001979
     label: Radiko page
     published-date: 2025-11-13
     url: 'https://radiko.jp/r_seasons/10001979'

@@ -21,11 +21,11 @@
     part-of:
       webpage:
         domain: fmfukui.jp
-        id: index
+        page: index
 
 - webpage:
     domain: fmfukui.jp
-    id: index
+    page: index
     label: Main page
     published-date: 2026-07-15
     url: 'https://www.fmfukui.jp/'

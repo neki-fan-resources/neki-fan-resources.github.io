@@ -226,7 +226,7 @@
     part-of:
       webpage:
         domain: bassmagazine.jp
-        id: 202608-badass-rookie-neki-kanade
+        page: 202608-badass-rookie-neki-kanade
 
 - webimage:
     domain: bassmagazine.jp
@@ -245,7 +245,7 @@
     part-of:
       webpage:
         domain: bassmagazine.jp
-        id: 202608-badass-rookie-neki-kanade
+        page: 202608-badass-rookie-neki-kanade
 
 - webimage:
     domain: bassmagazine.jp
@@ -262,11 +262,11 @@
     part-of:
       webpage:
         domain: bassmagazine.jp
-        id: 202608-badass-rookie-neki-kanade
+        page: 202608-badass-rookie-neki-kanade
 
 - webpage:
     domain: bassmagazine.jp
-    id: 202608-badass-rookie-neki-kanade
+    page: 202608-badass-rookie-neki-kanade
     label: Interview
     published-date: 2026-09-17
     url: 'https://bassmagazine.jp/player/202608-badass-rookie-neki-kanade/'

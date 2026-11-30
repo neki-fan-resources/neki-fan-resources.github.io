@@ -575,7 +575,7 @@
     part-of:
       webpage:
         domain: shimonite.com
-        id: index
+        page: index
 
 - webimage:
     domain: skream.jp
@@ -591,11 +591,11 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: 2025.10.shimokita-nite25_5th_lineup
+        page: 2025.10.shimokita-nite25_5th_lineup
 
 - webpage:
     domain: shimonite.com
-    id: index
+    page: index
     label: index page
     published-date: 2025-10-24
     url: 'https://www.shimonite.com/'
@@ -608,7 +608,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.10.shimokita-nite25_5th_lineup
+    page: 2025.10.shimokita-nite25_5th_lineup
     label: Article on the lineup announcement
     published-date: 2025-10-25
     url: 'https://skream.jp/news/2025/10/shimokita-nite25_5th_lineup.php'

@@ -101,16 +101,16 @@
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 1028564
+                    page: 1028564
                 - webpage:
                     domain: skream.jp
-                    id: 2025.10.neki_meme_event
+                    page: 2025.10.neki_meme_event
                 - webpage:
                     domain: ototoy.jp
-                    id: 126733
+                    page: 126733
                 - webpage:
                     domain: e.usen.com
-                    id: nek1st-memecd
+                    page: nek1st-memecd
     part-of:
       show:
         year: 2025
@@ -809,11 +809,11 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n2084dc95cb47
+        page: n2084dc95cb47
 
 - webpage:
     domain: barks.jp
-    id: 1028564
+    page: 1028564
     label: Article on the announcement
     published-date: 2025-10-30
     url: 'https://barks.jp/news/1028564/'
@@ -828,7 +828,7 @@
 
 - webpage:
     domain: e.usen.com
-    id: nek1st-memecd
+    page: nek1st-memecd
     label: Article on the show announcement
     published-date: 2025-11-01
     url: 'https://e.usen.com/news/news-release/nek1st-memecd.html'
@@ -843,7 +843,7 @@
 
 - webpage:
     domain: note.com.nekiband
-    id: n2084dc95cb47
+    page: n2084dc95cb47
     label: Album release event at Tower Record Shibuya
     published-date: 2025-10-30
     url: 'https://note.com/nekiband_jp/n/n2084dc95cb47'
@@ -856,7 +856,7 @@
 
 - webpage:
     domain: ototoy.jp
-    id: 126733
+    page: 126733
     label: Article on the shows announcement
     published-date: 2025-10-31
     url: 'https://ototoy.jp/news/126733'
@@ -871,7 +871,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.10.neki_meme_event
+    page: 2025.10.neki_meme_event
     label: Article on the announcement
     published-date: 2025-10-30
     url: 'https://skream.jp/news/2025/10/neki_meme_event.php'

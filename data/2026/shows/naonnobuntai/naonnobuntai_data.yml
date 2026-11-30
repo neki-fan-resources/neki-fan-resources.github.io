@@ -149,7 +149,7 @@
                 webitems:
                 - webpage:
                     domain: diskgarage.com
-                    id: 231964
+                    page: 231964
     part-of:
       show:
         year: 2026
@@ -1341,7 +1341,7 @@
     part-of:
       webpage:
         domain: diskgarage.com
-        id: 231964
+        page: 231964
 
 - webimage:
     domain: diskgarage.com
@@ -1357,11 +1357,11 @@
     part-of:
       webpage:
         domain: diskgarage.com
-        id: 231964
+        page: 231964
 
 - webpage:
     domain: diskgarage.com
-    id: 231964
+    page: 231964
     label: Show report
     published-date: 2026-05-15
     url: 'https://diskgarage.com/digaonline/liverepo/231964'

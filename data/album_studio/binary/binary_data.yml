@@ -58,7 +58,7 @@
                   - webitem:
                       webpage:
                         domain: neki.bitfan.id
-                        id: 434934
+                        page: 434934
     - basicblock:
         id: visit
         label: visiting stores
@@ -770,7 +770,7 @@
     part-of:
       webpage:
         domain: neki.bitfan.id
-        id: 434910
+        page: 434910
 
 - postx:
     id: 2095124598413283348
@@ -1261,7 +1261,7 @@
     part-of:
       webpage:
         domain: neki.bitfan.id
-        id: 422363
+        page: 422363
 
 - webimage:
     domain: neki.bitfan.id
@@ -1275,11 +1275,11 @@
     part-of:
       webpage:
         domain: neki.bitfan.id
-        id: 422363
+        page: 422363
 
 - webpage:
     domain: barks.jp
-    id: 1077689
+    page: 1077689
     label: Article about the announcement
     published-date: 2026-07-11
     url: 'https://barks.jp/news/1077689/'
@@ -1288,7 +1288,7 @@
 
 - webpage:
     domain: natalie.mu
-    id: 680388
+    page: 680388
     label: Article about the announcement
     published-date: 2026-07-11
     url: 'https://natalie.mu/music/news/680388'
@@ -1297,7 +1297,7 @@
 
 - webpage:
     domain: neki.bitfan.id
-    id: 422363
+    page: 422363
     label: Panel exhibition announcement
     published-date: 2026-08-13
     url: 'https://neki.bitfan.id/contents/422363'
@@ -1309,7 +1309,7 @@
 
 - webpage:
     domain: neki.bitfan.id
-    id: 434910
+    page: 434910
     label: Campaigns
     published-date: 2026-09-02
     url: 'https://neki.bitfan.id/contents/434910'
@@ -1325,7 +1325,7 @@
 
 - webpage:
     domain: neki.bitfan.id
-    id: 434934
+    page: 434934
     label: Fan Club livestream
     published-date: 2026-09-02
     url: 'https://neki.bitfan.id/contents/434934'
@@ -1334,7 +1334,7 @@
 
 - webpage:
     domain: nekimin.bitfan.id
-    id: 434934
+    page: 434934
     label: Fan Club livestream
     published-date: 2026-09-02
     url: 'https://neki.bitfan.id/contents/434934'
@@ -1345,7 +1345,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2026.07.nek_major_1st_ep
+    page: 2026.07.nek_major_1st_ep
     label: Article about the announcement
     published-date: 2026-07-11
     url: 'https://skream.jp/news/2026/07/nek_major_1st_ep.php'
@@ -1365,5 +1365,5 @@
     part-of:
       webpage:
         domain: nekimin.bitfan.id
-        id: 434934
+        page: 434934
 

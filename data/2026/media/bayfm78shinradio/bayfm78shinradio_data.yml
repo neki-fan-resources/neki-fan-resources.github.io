@@ -170,11 +170,11 @@
     part-of:
       webpage:
         domain: bayfm.co.jp
-        id: shinradio
+        page: shinradio
 
 - webpage:
     domain: bayfm.co.jp
-    id: shinradio
+    page: shinradio
     label: Show page
     published-date: 2026-09-15
     url: 'https://program.bayfm.co.jp/radio/'

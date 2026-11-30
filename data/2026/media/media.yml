@@ -6,7 +6,7 @@
 
 - webpage:
     domain: mikiki.tokyo.jp
-    id: 43753
+    page: 43753
     label: 16 new Japanese artists to watch in 2026
     published-date: 2026-01-13
     url: 'https://mikiki.tokyo.jp/articles/-/43753?page=2'
@@ -22,5 +22,5 @@
     - youtubevideo: js9WXQHa5J0
     - webpage:
         domain: mikiki.tokyo.jp
-        id: 43282
+        page: 43282
 

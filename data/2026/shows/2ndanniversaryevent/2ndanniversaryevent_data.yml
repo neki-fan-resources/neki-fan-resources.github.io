@@ -732,7 +732,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n9564ec6e11a5
+        page: n9564ec6e11a5
 
 - webimage:
     domain: note.com.nekiband
@@ -748,11 +748,11 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n9564ec6e11a5
+        page: n9564ec6e11a5
 
 - webpage:
     domain: note.com.nekiband
-    id: n9564ec6e11a5
+    page: n9564ec6e11a5
     label: show information
     published-date: 2026-01-31
     url: 'https://note.com/nekiband_jp/n/n9564ec6e11a5'

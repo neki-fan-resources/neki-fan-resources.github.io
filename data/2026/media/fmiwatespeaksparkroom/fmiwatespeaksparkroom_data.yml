@@ -46,11 +46,11 @@
     part-of:
       webpage:
         domain: fmii.co.jp
-        id: index
+        page: index
 
 - webpage:
     domain: fmii.co.jp
-    id: index
+    page: index
     label: Main page
     published-date: 2026-02-26
     url: 'https://www.fmii.co.jp/'

@@ -205,10 +205,10 @@
                 webitems:
                 - webpage:
                     domain: natalie.mu
-                    id: 646736
+                    page: 646736
                 - webpage:
                     domain: e.usen.com
-                    id: nek-live-2025buzzer-stage
+                    page: nek-live-2025buzzer-stage
     part-of:
       show:
         year: 2025
@@ -1628,7 +1628,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 646736
+        page: 646736
 
 - webimage:
     domain: natalie.mu
@@ -1645,7 +1645,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 646736
+        page: 646736
 
 - webimage:
     domain: natalie.mu
@@ -1662,7 +1662,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 646736
+        page: 646736
 
 - webimage:
     domain: natalie.mu
@@ -1679,7 +1679,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 646736
+        page: 646736
 
 - webimage:
     domain: natalie.mu
@@ -1696,11 +1696,11 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 646736
+        page: 646736
 
 - webpage:
     domain: e.usen.com
-    id: nek-live-2025buzzer-stage
+    page: nek-live-2025buzzer-stage
     label: Show report
     published-date: 2025-11-04
     url: 'https://e.usen.com/news/news-release/nek-live-2025buzzer-stage-11191st-memegimmick.html'
@@ -1715,7 +1715,7 @@
 
 - webpage:
     domain: natalie.mu
-    id: 646736
+    page: 646736
     label: Show report
     published-date: 2025-11-03
     url: 'https://natalie.mu/music/news/646736#NA_article_main_h2_1'

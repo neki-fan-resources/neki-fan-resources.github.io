@@ -67,7 +67,7 @@
                 webitems:
                 - webpage:
                     domain: ototoy.jp
-                    id: 121142
+                    page: 121142
     part-of:
       show:
         year: 2024
@@ -446,7 +446,7 @@
     part-of:
       webpage:
         domain: ototoy.jp
-        id: 121142
+        page: 121142
 
 - webimage:
     domain: ototoy.jp
@@ -463,11 +463,11 @@
     part-of:
       webpage:
         domain: ototoy.jp
-        id: 121142
+        page: 121142
 
 - webpage:
     domain: ototoy.jp
-    id: 121142
+    page: 121142
     label: Show report
     published-date: 2024-12-14
     url: 'https://ototoy.jp/news/121142'

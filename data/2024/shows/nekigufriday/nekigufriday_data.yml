@@ -349,11 +349,11 @@
     part-of:
       webpage:
         domain: eggman.jp
-        id: schedule-26342
+        page: schedule-26342
 
 - webpage:
     domain: eggman.jp
-    id: schedule-26342
+    page: schedule-26342
     label: Event page
     published-date: 2024-09-07
     url: 'http://eggman.jp/schedule/schedule-26342/'

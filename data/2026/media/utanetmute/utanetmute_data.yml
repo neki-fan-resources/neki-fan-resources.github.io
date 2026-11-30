@@ -127,11 +127,11 @@
     part-of:
       webpage:
         domain: uta-net.com
-        id: index
+        page: index
 
 - webpage:
     domain: uta-net.com
-    id: index
+    page: index
     label: Main page
     published-date: 2026-09-14
     url: 'https://www.uta-net.com/'

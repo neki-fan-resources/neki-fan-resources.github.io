@@ -130,11 +130,11 @@
     part-of:
       webpage:
         domain: fmf.co.jp
-        id: radiogroove
+        page: radiogroove
 
 - webpage:
     domain: fmf.co.jp
-    id: radiogroove
+    page: radiogroove
     label: Show page
     published-date: 2026-03-17
     url: 'https://www.fmf.co.jp/radio/radio_groove/'

@@ -206,43 +206,43 @@
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 1004119
+                    page: 1004119
                 - webpage:
                     domain: skream.jp
-                    id: 2025.07.neki_rip-off
+                    page: 2025.07.neki_rip-off
                 - webpage:
                     domain: entameclip.com
-                    id: 447208
+                    page: 447208
                 - webpage:
                     domain: ototoy.jp
-                    id: 125174
+                    page: 125174
             - webitemlistsubsection:
                 label: Articles on the song release
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 1005755
+                    page: 1005755
                 - webpage:
                     domain: natalie.mu
-                    id: 635157
+                    page: 635157
                 - webpage:
                     domain: ototoy.jp
-                    id: 125306
+                    page: 125306
                 - webpage:
                     domain: skream.jp
-                    id: 2025.08.neki_rip-off_release
+                    page: 2025.08.neki_rip-off_release
             - webitemlistsubsection:
                 label: Articles on the music video release
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 1009322
+                    page: 1009322
                 - webpage:
                     domain: realsound.jp
-                    id: 2025.08.2133433
+                    page: 2025.08.2133433
                 - webpage:
                     domain: skream.jp
-                    id: 2025.08.nek_rip-off_mv
+                    page: 2025.08.nek_rip-off_mv
     part-of:
       song: ripoff
 
@@ -2024,7 +2024,7 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: 2025.08.nek_rip-off_mv
+        page: 2025.08.nek_rip-off_mv
     reference:
     - postximage:
         post: 1873309518450548860
@@ -2447,7 +2447,7 @@
 
 - webpage:
     domain: barks.jp
-    id: 1004119
+    page: 1004119
     label: Article on the announcement
     published-date: 2025-07-27
     url: 'https://barks.jp/news/1004119/'
@@ -2463,7 +2463,7 @@
 
 - webpage:
     domain: barks.jp
-    id: 1005755
+    page: 1005755
     label: Article on the song release
     published-date: 2025-08-06
     url: 'https://barks.jp/news/1005755/'
@@ -2476,7 +2476,7 @@
 
 - webpage:
     domain: barks.jp
-    id: 1009322
+    page: 1009322
     label: Article on the music video release
     published-date: 2025-08-23
     url: 'https://barks.jp/news/1009322/'
@@ -2490,7 +2490,7 @@
 
 - webpage:
     domain: entameclip.com
-    id: 447208
+    page: 447208
     label: Article on the song announcement
     published-date: 2025-07-27
     url: 'https://entameclip.com/news/447208/'
@@ -2503,7 +2503,7 @@
 
 - webpage:
     domain: natalie.mu
-    id: 635157
+    page: 635157
     label: Article on the song release
     published-date: 2025-08-06
     url: 'https://natalie.mu/music/news/635157'
@@ -2519,7 +2519,7 @@
 
 - webpage:
     domain: ototoy.jp
-    id: 125174
+    page: 125174
     label: Article on the song announcement
     published-date: 2025-07-28
     url: 'https://ototoy.jp/news/125174'
@@ -2532,7 +2532,7 @@
 
 - webpage:
     domain: ototoy.jp
-    id: 125306
+    page: 125306
     label: Article on the song release
     published-date: 2025-08-06
     url: 'https://ototoy.jp/news/125306'
@@ -2545,7 +2545,7 @@
 
 - webpage:
     domain: realsound.jp
-    id: 2025.08.2133433
+    page: 2025.08.2133433
     label: Article on the music video release
     published-date: 2025-08-23
     url: 'https://realsound.jp/2025/08/post-2133433.html'
@@ -2559,7 +2559,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.07.neki_rip-off
+    page: 2025.07.neki_rip-off
     label: Article on the song announcement
     published-date: 2025-07-27
     url: 'https://skream.jp/news/2025/07/neki_rip-off.php'
@@ -2572,7 +2572,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.08.nek_rip-off_mv
+    page: 2025.08.nek_rip-off_mv
     label: Article on the music video release
     published-date: 2025-08-23
     url: 'https://skream.jp/news/2025/08/nek_rip-off_mv.php'
@@ -2586,7 +2586,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.08.neki_rip-off_release
+    page: 2025.08.neki_rip-off_release
     label: Article on the song release
     published-date: 2025-08-06
     url: 'https://skream.jp/news/2025/08/neki_rip-off_release.php'

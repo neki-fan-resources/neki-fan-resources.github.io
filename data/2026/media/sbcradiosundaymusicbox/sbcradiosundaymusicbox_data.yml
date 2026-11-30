@@ -21,11 +21,11 @@
     part-of:
       webpage:
         domain: sbc21.co.jp
-        id: musicbox
+        page: musicbox
 
 - webpage:
     domain: sbc21.co.jp
-    id: musicbox
+    page: musicbox
     label: Sunday Music BOX page
     published-date: 2026-01-10
     url: 'https://sbc21.co.jp/blogwp/musicbox/'
@@ -38,7 +38,7 @@
 
 - webpage:
     domain: sbc21.co.jp
-    id: musicbox.133
+    page: musicbox.133
     label: Show page
     published-date: 2026-01-10
     url: 'https://sbc21.co.jp/blogwp/musicbox/133/'

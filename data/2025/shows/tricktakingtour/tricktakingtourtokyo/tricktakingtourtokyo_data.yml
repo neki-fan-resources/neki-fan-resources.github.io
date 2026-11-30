@@ -289,7 +289,7 @@
                 webitems:
                 - webpage:
                     domain: e.usen.com
-                    id: '-nek316o-west'
+                    page: '-nek316o-west'
     part-of:
       show:
         year: 2025
@@ -2497,11 +2497,11 @@
     part-of:
       webpage:
         domain: e.usen.com
-        id: '-nek316o-west'
+        page: '-nek316o-west'
 
 - webpage:
     domain: e.usen.com
-    id: '-nek316o-west'
+    page: '-nek316o-west'
     label: Show report
     published-date: 2025-03-18
     url: 'https://e.usen.com/news/news-event/-nek316o-west.html'

@@ -212,11 +212,11 @@
     part-of:
       webpage:
         domain: funky802.com
-        id: 1625
+        page: 1625
 
 - webpage:
     domain: funky802.com
-    id: 1625
+    page: 1625
     label: Show page
     published-date: 2025-11-13
     url: 'https://funky802.com/site/blog/1625'

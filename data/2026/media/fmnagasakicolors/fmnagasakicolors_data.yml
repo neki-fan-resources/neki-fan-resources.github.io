@@ -21,11 +21,11 @@
     part-of:
       webpage:
         domain: fmnagasaki.co.jp
-        id: colors
+        page: colors
 
 - webpage:
     domain: fmnagasaki.co.jp
-    id: colors
+    page: colors
     label: Colors page
     published-date: 2026-01-06
     url: 'https://www.fmnagasaki.co.jp/program/colors/'

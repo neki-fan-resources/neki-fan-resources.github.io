@@ -98,11 +98,11 @@
     part-of:
       webpage:
         domain: fmnagasaki.co.jp
-        id: sunrisestation
+        page: sunrisestation
 
 - webpage:
     domain: fmnagasaki.co.jp
-    id: sunrisestation
+    page: sunrisestation
     label: Show page
     published-date: 2026-06-07
     url: 'https://www.fmnagasaki.co.jp/program/sunrisestation/'

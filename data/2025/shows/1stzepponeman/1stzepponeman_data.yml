@@ -410,19 +410,19 @@
                 webitems:
                 - webpage:
                     domain: skream.jp
-                    id: 2025.03.nek_zepp_oneman
+                    page: 2025.03.nek_zepp_oneman
             - webitemlistsubsection:
                 label: Live reports
                 webitems:
                 - webpage:
                     domain: rockinon.com
-                    id: 213061
+                    page: 213061
                 - webpage:
                     domain: realsound.jp
-                    id: 2025.09.2144607
+                    page: 2025.09.2144607
                 - webpage:
                     domain: barks.jp
-                    id: 1019083
+                    page: 1019083
     part-of:
       show:
         year: 2025
@@ -1325,7 +1325,7 @@
     reference:
     - webpage:
         domain: pcim.lnk.to
-        id: NEKI1STZEPPONEMAN
+        page: NEKI1STZEPPONEMAN
 
 - postx:
     id: 1961803764794622273
@@ -1557,7 +1557,7 @@
     part-of:
       webpage:
         domain: realsound.jp
-        id: 2025.09.2144607
+        page: 2025.09.2144607
 
 - postx:
     id: 1963245027179540838
@@ -2164,7 +2164,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1019083
+        page: 1019083
 
 - webimage:
     domain: barks.jp
@@ -2182,7 +2182,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1019083
+        page: 1019083
 
 - webimage:
     domain: barks.jp
@@ -2200,7 +2200,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1019083
+        page: 1019083
 
 - webimage:
     domain: barks.jp
@@ -2218,7 +2218,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1019083
+        page: 1019083
 
 - webimage:
     domain: barks.jp
@@ -2236,7 +2236,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1019083
+        page: 1019083
 
 - webimage:
     domain: barks.jp
@@ -2254,7 +2254,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1019083
+        page: 1019083
 
 - webimage:
     domain: barks.jp
@@ -2272,7 +2272,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1019083
+        page: 1019083
 
 - webimage:
     domain: note.com.nekiband
@@ -2288,7 +2288,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: nced90123f587
+        page: nced90123f587
 
 - webimage:
     domain: note.com.nekiband
@@ -2304,7 +2304,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: nced90123f587
+        page: nced90123f587
 
 - webimage:
     domain: note.com.nekiband
@@ -2321,7 +2321,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: ne1cfc8d70c87
+        page: ne1cfc8d70c87
 
 - webimage:
     domain: pcim.lnk.to
@@ -2337,7 +2337,7 @@
     part-of:
       webpage:
         domain: pcim.lnk.to
-        id: NEKI1STZEPPONEMAN
+        page: NEKI1STZEPPONEMAN
 
 - webimage:
     domain: realsound.jp
@@ -2355,7 +2355,7 @@
     part-of:
       webpage:
         domain: realsound.jp
-        id: 2025.09.2144607
+        page: 2025.09.2144607
 
 - webimage:
     domain: realsound.jp
@@ -2373,7 +2373,7 @@
     part-of:
       webpage:
         domain: realsound.jp
-        id: 2025.09.2144607
+        page: 2025.09.2144607
 
 - webimage:
     domain: realsound.jp
@@ -2391,7 +2391,7 @@
     part-of:
       webpage:
         domain: realsound.jp
-        id: 2025.09.2144607
+        page: 2025.09.2144607
 
 - webimage:
     domain: realsound.jp
@@ -2409,7 +2409,7 @@
     part-of:
       webpage:
         domain: realsound.jp
-        id: 2025.09.2144607
+        page: 2025.09.2144607
 
 - webimage:
     domain: realsound.jp
@@ -2427,7 +2427,7 @@
     part-of:
       webpage:
         domain: realsound.jp
-        id: 2025.09.2144607
+        page: 2025.09.2144607
 
 - webimage:
     domain: realsound.jp
@@ -2445,7 +2445,7 @@
     part-of:
       webpage:
         domain: realsound.jp
-        id: 2025.09.2144607
+        page: 2025.09.2144607
 
 - webimage:
     domain: realsound.jp
@@ -2463,7 +2463,7 @@
     part-of:
       webpage:
         domain: realsound.jp
-        id: 2025.09.2144607
+        page: 2025.09.2144607
 
 - webimage:
     domain: realsound.jp
@@ -2481,7 +2481,7 @@
     part-of:
       webpage:
         domain: realsound.jp
-        id: 2025.09.2144607
+        page: 2025.09.2144607
 
 - webimage:
     domain: realsound.jp
@@ -2499,7 +2499,7 @@
     part-of:
       webpage:
         domain: realsound.jp
-        id: 2025.09.2144607
+        page: 2025.09.2144607
 
 - webimage:
     domain: realsound.jp
@@ -2517,7 +2517,7 @@
     part-of:
       webpage:
         domain: realsound.jp
-        id: 2025.09.2144607
+        page: 2025.09.2144607
 
 - webimage:
     domain: realsound.jp
@@ -2535,7 +2535,7 @@
     part-of:
       webpage:
         domain: realsound.jp
-        id: 2025.09.2144607
+        page: 2025.09.2144607
 
 - webimage:
     domain: realsound.jp
@@ -2552,7 +2552,7 @@
     part-of:
       webpage:
         domain: realsound.jp
-        id: 2025.09.2144607
+        page: 2025.09.2144607
 
 - webimage:
     domain: realsound.jp
@@ -2570,7 +2570,7 @@
     part-of:
       webpage:
         domain: realsound.jp
-        id: 2025.09.2144607
+        page: 2025.09.2144607
 
 - webimage:
     domain: rockinon.com
@@ -2586,11 +2586,11 @@
     part-of:
       webpage:
         domain: rockinon.com
-        id: 213061
+        page: 213061
 
 - webpage:
     domain: barks.jp
-    id: 1019083
+    page: 1019083
     label: Live report article
     published-date: 2025-09-13
     url: 'https://barks.jp/news/1019083/'
@@ -2633,7 +2633,7 @@
 
 - webpage:
     domain: note.com.nekiband
-    id: nced90123f587
+    page: nced90123f587
     label: Merch info
     published-date: 2025-08-25
     url: 'https://note.com/nekiband_jp/n/nced90123f587'
@@ -2647,7 +2647,7 @@
 
 - webpage:
     domain: note.com.nekiband
-    id: ne1cfc8d70c87
+    page: ne1cfc8d70c87
     label: Show information
     published-date: 2025-03-16
     url: 'https://note.com/nekiband_jp/n/ne1cfc8d70c87'
@@ -2660,7 +2660,7 @@
 
 - webpage:
     domain: pcim.lnk.to
-    id: NEKI1STZEPPONEMAN
+    page: NEKI1STZEPPONEMAN
     label: Playlist links
     published-date: 2025-08-30
     url: 'https://pcim.lnk.to/NEKI1STZEPPONEMAN'
@@ -2673,7 +2673,7 @@
 
 - webpage:
     domain: realsound.jp
-    id: 2025.09.2144607
+    page: 2025.09.2144607
     label: Live report article
     published-date: 2025-09-03
     url: 'https://realsound.jp/2025/09/post-2144607.html'
@@ -2708,7 +2708,7 @@
 
 - webpage:
     domain: rockinon.com
-    id: 213061
+    page: 213061
     label: Live report article
     published-date: 2025-09-01
     url: 'https://rockinon.com/blog/japan/213061'
@@ -2721,7 +2721,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.03.nek_zepp_oneman
+    page: 2025.03.nek_zepp_oneman
     label: Article on the show announcement
     published-date: 2025-03-17
     url: 'https://skream.jp/news/2025/03/nek_zepp_oneman.php'

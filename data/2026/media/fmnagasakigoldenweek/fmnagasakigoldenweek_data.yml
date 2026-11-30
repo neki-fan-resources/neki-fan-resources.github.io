@@ -131,11 +131,11 @@
     part-of:
       webpage:
         domain: radiko.jp
-        id: FMNAGASAKI.20260505210000
+        page: FMNAGASAKI.20260505210000
 
 - webpage:
     domain: neki.bitfan.id
-    id: 380355
+    page: 380355
     label: Announcement
     published-date: 2026-04-28
     url: 'https://neki.bitfan.id/contents/380355'
@@ -146,7 +146,7 @@
 
 - webpage:
     domain: radiko.jp
-    id: FMNAGASAKI.20260505210000
+    page: FMNAGASAKI.20260505210000
     label: Show on Radiko
     published-date: 2026-05-05
     url: 'https://radiko.jp/#!/ts/FMNAGASAKI/20260505210000'

@@ -24,7 +24,7 @@
                   - webitem:
                       webpage:
                         domain: neki.bitfan.id
-                        id: 405892
+                        page: 405892
                       text: show photos
         - basicsection:
             label: At the show
@@ -894,7 +894,7 @@
 
 - webpage:
     domain: neki.bitfan.id
-    id: 405892
+    page: 405892
     label: Fan Club photos
     published-date: 2026-07-02
     url: 'https://neki.bitfan.id/contents/405892'

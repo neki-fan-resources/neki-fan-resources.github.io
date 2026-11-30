@@ -216,25 +216,25 @@
                 webitems:
                 - webpage:
                     domain: ototoy.jp
-                    id: 121395
+                    page: 121395
                 - webpage:
                     domain: tower.jp
-                    id: 2024.12.29.0701
+                    page: 2024.12.29.0701
             - webitemlistsubsection:
                 label: Articles on the EP release
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 545222
+                    page: 545222
                 - webpage:
                     domain: ototoy.jp
-                    id: 122562
+                    page: 122562
                 - webpage:
                     domain: rooftop1976.com
-                    id: 2025.03.05210000
+                    page: 2025.03.05210000
                 - webpage:
                     domain: skream.jp
-                    id: 2025.03.neki_dreams_mv
+                    page: 2025.03.neki_dreams_mv
     part-of:
       album: tricktaking
 
@@ -1227,7 +1227,7 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: 2025.03.neki_dreams_mv
+        page: 2025.03.neki_dreams_mv
     reference:
     - postximage:
         post: 1873309518450548860
@@ -1396,7 +1396,7 @@
     reference:
     - webpage:
         domain: tower.jp
-        id: 2024.12.29.0701
+        page: 2024.12.29.0701
 
 - postx:
     id: 1897912233163997512
@@ -1953,7 +1953,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n35921564900b
+        page: n35921564900b
 
 - webimage:
     domain: note.com.nekiband
@@ -1967,7 +1967,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n35921564900b
+        page: n35921564900b
 
 - webimage:
     domain: note.com.nekiband
@@ -1981,11 +1981,11 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n35921564900b
+        page: n35921564900b
 
 - webpage:
     domain: barks.jp
-    id: 545222
+    page: 545222
     label: Article on the album release
     published-date: 2025-03-05
     url: 'https://barks.jp/news/545222/'
@@ -1999,7 +1999,7 @@
 
 - webpage:
     domain: note.com.nekiband
-    id: n35921564900b
+    page: n35921564900b
     label: 「TR!CK TAK!NG」 information
     published-date: 2024-12-29
     url: 'https://note.com/nekiband_jp/n/n35921564900b'
@@ -2012,7 +2012,7 @@
 
 - webpage:
     domain: ototoy.jp
-    id: 121395
+    page: 121395
     label: Article on the EP and tour announcement
     published-date: 2024-12-29
     url: 'https://ototoy.jp/news/121395'
@@ -2032,7 +2032,7 @@
 
 - webpage:
     domain: ototoy.jp
-    id: 122562
+    page: 122562
     label: Article on EP release and Dreams!!!! MV
     published-date: 2025-03-05
     url: 'https://ototoy.jp/news/122562'
@@ -2047,7 +2047,7 @@
 
 - webpage:
     domain: rooftop1976.com
-    id: 2025.03.05210000
+    page: 2025.03.05210000
     label: Article on the album release
     published-date: 2025-03-05
     url: 'https://rooftop1976.com/news/2025/03/05210000.php'
@@ -2068,7 +2068,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.03.neki_dreams_mv
+    page: 2025.03.neki_dreams_mv
     label: Article on the EP and music video release
     published-date: 2025-03-06
     url: 'https://skream.jp/news/2025/03/neki_dreams_mv.php'
@@ -2082,7 +2082,7 @@
 
 - webpage:
     domain: tower.jp
-    id: 2024.12.29.0701
+    page: 2024.12.29.0701
     label: Article on the album announcement
     published-date: 2024-12-29
     url: 'https://tower.jp/article/feature_item/2024/12/29/0701'

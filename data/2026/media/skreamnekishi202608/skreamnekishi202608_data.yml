@@ -189,7 +189,7 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: column.neki.202608
+        page: column.neki.202608
 
 - webimage:
     domain: skream.jp
@@ -202,7 +202,7 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: column.neki.202608
+        page: column.neki.202608
 
 - webimage:
     domain: skream.jp
@@ -215,7 +215,7 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: column.neki.202608
+        page: column.neki.202608
 
 - webimage:
     domain: skream.jp
@@ -232,7 +232,7 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: column.neki.202608
+        page: column.neki.202608
 
 - webimage:
     domain: skream.jp
@@ -248,11 +248,11 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: column.neki.202608
+        page: column.neki.202608
 
 - webpage:
     domain: skream.jp
-    id: column.neki.202608
+    page: column.neki.202608
     label: 'NEK! #nekishi 2026-08'
     published-date: 2026-08-21
     url: 'https://skream.jp/column/neki/202608.php'

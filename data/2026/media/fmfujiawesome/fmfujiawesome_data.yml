@@ -21,11 +21,11 @@
     part-of:
       webpage:
         domain: fmfuji.jp
-        id: aw
+        page: aw
 
 - webpage:
     domain: fmfuji.jp
-    id: aw
+    page: aw
     label: Show page
     published-date: 2026-07-03
     url: 'https://www.fmfuji.jp/aw/'

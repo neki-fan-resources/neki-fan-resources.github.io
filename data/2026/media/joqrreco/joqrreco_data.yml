@@ -144,11 +144,11 @@
     part-of:
       webpage:
         domain: joqr.co.jp
-        id: reco
+        page: reco
 
 - webpage:
     domain: joqr.co.jp
-    id: reco
+    page: reco
     label: Show page
     published-date: 2026-09-04
     url: 'https://joqr.co.jp/qr/program/reco/'

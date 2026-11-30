@@ -133,11 +133,11 @@
     part-of:
       webpage:
         domain: tbc-sendai.co.jp
-        id: rkibun
+        page: rkibun
 
 - webpage:
     domain: tbc-sendai.co.jp
-    id: rkibun
+    page: rkibun
     label: Show page
     published-date: 2026-03-17
     url: 'https://www.tbc-sendai.co.jp/rkibun/'

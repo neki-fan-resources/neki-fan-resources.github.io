@@ -275,13 +275,13 @@
                 webitems:
                 - webpage:
                     domain: rooftop1976.com
-                    id: 2025.02.10173000
+                    page: 2025.02.10173000
             - webitemlistsubsection:
                 label: Articles on the music video release
                 webitems:
                 - webpage:
                     domain: entameclip.com
-                    id: 425460
+                    page: 425460
     part-of:
       song: zerosum
 
@@ -2350,7 +2350,7 @@
 
 - webpage:
     domain: entameclip.com
-    id: 425460
+    page: 425460
     label: Article on the music video release
     published-date: 2025-02-15
     url: 'https://entameclip.com/news/425460/'
@@ -2363,7 +2363,7 @@
 
 - webpage:
     domain: rooftop1976.com
-    id: 2025.02.10173000
+    page: 2025.02.10173000
     label: Article on the song release
     published-date: 2025-02-10
     url: 'https://rooftop1976.com/news/2025/02/10173000.php'

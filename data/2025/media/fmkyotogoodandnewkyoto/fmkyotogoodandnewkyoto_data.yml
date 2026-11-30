@@ -161,11 +161,11 @@
     part-of:
       webpage:
         domain: fm-kyoto.jp
-        id: good_and_new_kyoto
+        page: good_and_new_kyoto
 
 - webpage:
     domain: fm-kyoto.jp
-    id: good_and_new_kyoto
+    page: good_and_new_kyoto
     label: Good & New Kyoto blog
     published-date: 2025-11-12
     url: 'https://fm-kyoto.jp/blog/good_and_new_kyoto/'

@@ -21,11 +21,11 @@
     part-of:
       webpage:
         domain: fmf.co.jp
-        id: nijohan
+        page: nijohan
 
 - webpage:
     domain: fmf.co.jp
-    id: nijohan
+    page: nijohan
     label: Show page
     published-date: 2026-07-03
     url: 'https://www.fmf.co.jp/radio/nijohan/'

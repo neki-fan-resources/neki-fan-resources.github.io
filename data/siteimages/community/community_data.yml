@@ -20,7 +20,7 @@
 
 - webpage:
     domain: youtube.com
-    id: lucbourlier
+    page: lucbourlier
     label: YouTube channel
     published-date: 2026-02-20
     url: 'https://www.youtube.com/@lucbourlier'
@@ -29,7 +29,7 @@
 
 - webpage:
     domain: youtube.com
-    id: nfr
+    page: nfr
     label: YouTube channel
     published-date: 2026-02-20
     url: 'https://www.youtube.com/@neki-fan-resources'

@@ -212,16 +212,16 @@
                 webitems:
                 - webpage:
                     domain: rooftop1976.com
-                    id: 2024.12.11000000
+                    page: 2024.12.11000000
             - webitemlistsubsection:
                 label: Articles on the music video release
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 545222
+                    page: 545222
                 - webpage:
                     domain: skream.jp
-                    id: 2025.03.neki_dreams_mv
+                    page: 2025.03.neki_dreams_mv
     - basicblock:
         id: community
         label: Community
@@ -1423,7 +1423,7 @@
 
 - webpage:
     domain: rooftop1976.com
-    id: 2024.12.11000000
+    page: 2024.12.11000000
     label: Article on the song release
     published-date: 2024-12-11
     url: 'https://rooftop1976.com/news/2024/12/11000000.php'

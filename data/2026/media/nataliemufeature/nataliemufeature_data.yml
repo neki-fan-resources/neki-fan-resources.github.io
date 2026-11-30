@@ -511,7 +511,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: music
+        page: music
 
 - webimage:
     domain: natalie.mu
@@ -528,7 +528,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.neki
+        page: pp.neki
 
 - webimage:
     domain: natalie.mu
@@ -544,7 +544,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.neki
+        page: pp.neki
 
 - webimage:
     domain: natalie.mu
@@ -561,7 +561,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.neki
+        page: pp.neki
 
 - webimage:
     domain: natalie.mu
@@ -577,7 +577,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.neki
+        page: pp.neki
 
 - webimage:
     domain: natalie.mu
@@ -594,7 +594,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.neki
+        page: pp.neki
 
 - webimage:
     domain: natalie.mu
@@ -610,7 +610,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.neki
+        page: pp.neki
 
 - webimage:
     domain: natalie.mu
@@ -627,7 +627,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.neki
+        page: pp.neki
 
 - webimage:
     domain: natalie.mu
@@ -643,7 +643,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.neki
+        page: pp.neki
 
 - webimage:
     domain: natalie.mu
@@ -659,7 +659,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.neki
+        page: pp.neki
 
 - webimage:
     domain: natalie.mu
@@ -676,11 +676,11 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: pp.neki
+        page: pp.neki
 
 - webpage:
     domain: natalie.mu
-    id: music
+    page: music
     label: natalie.mu music page
     published-date: 2026-06-12
     url: 'https://natalie.mu/music'
@@ -693,7 +693,7 @@
 
 - webpage:
     domain: natalie.mu
-    id: pp.neki
+    page: pp.neki
     label: Interview
     published-date: 2026-06-12
     url: 'https://natalie.mu/music/pp/neki'

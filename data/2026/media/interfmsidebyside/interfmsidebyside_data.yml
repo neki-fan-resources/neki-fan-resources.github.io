@@ -153,11 +153,11 @@
     part-of:
       webpage:
         domain: interfm.co.jp
-        id: sbs
+        page: sbs
 
 - webpage:
     domain: interfm.co.jp
-    id: sbs
+    page: sbs
     label: Show page
     published-date: 2026-09-09
     url: 'https://www.interfm.co.jp/sbs'

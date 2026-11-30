@@ -157,11 +157,11 @@
     part-of:
       webpage:
         domain: rkb.jp
-        id: waffle
+        page: waffle
 
 - webpage:
     domain: rkb.jp
-    id: waffle
+    page: waffle
     label: Show page
     published-date: 2026-04-08
     url: 'https://rkb.jp/radio/waffle/'

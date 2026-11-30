@@ -144,25 +144,25 @@
                 webitems:
                 - webpage:
                     domain: natalie.mu
-                    id: 621457
+                    page: 621457
                 - webpage:
                     domain: ototoy.jp
-                    id: 123413
+                    page: 123413
                 - webpage:
                     domain: skream.jp
-                    id: 2025.04.neki_komsume_2man
+                    page: 2025.04.neki_komsume_2man
                 - webpage:
                     domain: rooftop1976.com
-                    id: 2025.04.25180000
+                    page: 2025.04.25180000
                 - webpage:
                     domain: e.usen.com
-                    id: nek-komsume2live
+                    page: nek-komsume2live
             - webitemlistsubsection:
                 label: Live reports
                 webitems:
                 - webpage:
                     domain: natalie.mu
-                    id: 626363
+                    page: 626363
     part-of:
       show:
         year: 2025
@@ -818,7 +818,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 626363
+        page: 626363
 
 - webimage:
     domain: natalie.mu
@@ -836,7 +836,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 626363
+        page: 626363
 
 - webimage:
     domain: natalie.mu
@@ -854,7 +854,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 626363
+        page: 626363
 
 - webimage:
     domain: natalie.mu
@@ -871,7 +871,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 626363
+        page: 626363
 
 - webimage:
     domain: natalie.mu
@@ -889,7 +889,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 626363
+        page: 626363
 
 - webimage:
     domain: natalie.mu
@@ -907,7 +907,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 626363
+        page: 626363
 
 - webimage:
     domain: natalie.mu
@@ -925,7 +925,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 626363
+        page: 626363
 
 - webimage:
     domain: natalie.mu
@@ -943,11 +943,11 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 626363
+        page: 626363
 
 - webpage:
     domain: natalie.mu
-    id: 626363
+    page: 626363
     label: Show report
     published-date: 2025-06-05
     url: 'https://natalie.mu/music/news/626363'

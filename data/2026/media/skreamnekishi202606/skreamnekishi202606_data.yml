@@ -200,7 +200,7 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: column.neki.202606
+        page: column.neki.202606
 
 - webimage:
     domain: skream.jp
@@ -217,11 +217,11 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: column.neki.202606
+        page: column.neki.202606
 
 - webpage:
     domain: skream.jp
-    id: column.neki.202606
+    page: column.neki.202606
     label: 'NEK! #nekishi 2026-06'
     published-date: 2026-06-25
     url: 'https://skream.jp/column/neki/202606.php'

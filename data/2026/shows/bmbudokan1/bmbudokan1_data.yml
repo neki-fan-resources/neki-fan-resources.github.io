@@ -724,7 +724,7 @@
     part-of:
       webpage:
         domain: neki.bitfan.id
-        id: 417173
+        page: 417173
 
 - webimage:
     domain: neki.bitfan.id
@@ -736,11 +736,11 @@
     part-of:
       webpage:
         domain: neki.bitfan.id
-        id: 417173
+        page: 417173
 
 - webpage:
     domain: neki.bitfan.id
-    id: 417173
+    page: 417173
     label: Announcement
     published-date: 2026-07-30
     url: 'https://neki.bitfan.id/contents/417173'

@@ -21,11 +21,11 @@
     part-of:
       webpage:
         domain: hbc.co.jp
-        id: carnavi
+        page: carnavi
 
 - webpage:
     domain: hbc.co.jp
-    id: carnavi
+    page: carnavi
     label: Show page
     published-date: 2026-07-12
     url: 'https://www.hbc.co.jp/radio/carnavi/'

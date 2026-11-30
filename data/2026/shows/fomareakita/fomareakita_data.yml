@@ -19,7 +19,7 @@
                   - webitem:
                       webpage:
                         domain: neki.bitfan.id
-                        id: 388506
+                        page: 388506
                       text: backstage photos
         - basicsection:
             label: At the show
@@ -380,11 +380,11 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: nd2cd773b5ebe
+        page: nd2cd773b5ebe
 
 - webpage:
     domain: barks.jp
-    id: 1045284
+    page: 1045284
     label: Article on the shows announcement
     published-date: 2026-02-16
     url: 'https://barks.jp/news/1045284/'
@@ -400,7 +400,7 @@
 
 - webpage:
     domain: note.com.nekiband
-    id: nd2cd773b5ebe
+    page: nd2cd773b5ebe
     label: Opening for FOMARE
     published-date: 2026-02-16
     url: 'https://note.com/nekiband_jp/n/nd2cd773b5ebe'

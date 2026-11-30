@@ -19,7 +19,7 @@
                   - webitem:
                       webpage:
                         domain: neki.bitfan.id
-                        id: 381754
+                        page: 381754
                       text: show photos
         - basicsection:
             label: At the show
@@ -319,19 +319,19 @@
                 webitems:
                 - webpage:
                     domain: billboard-japan.com
-                    id: 161027
+                    page: 161027
                 - webpage:
                     domain: barks.jp
-                    id: 1064822
+                    page: 1064822
                 - webpage:
                     domain: rockinon.com
-                    id: 215096
+                    page: 215096
                 - webpage:
                     domain: gretschguitars.jp
-                    id: blog1214
+                    page: blog1214
                 - webpage:
                     domain: skream.jp
-                    id: 2026.05.neki
+                    page: 2026.05.neki
     part-of:
       show:
         year: 2026
@@ -2060,7 +2060,7 @@
     part-of:
       webpage:
         domain: billboard-japan.com
-        id: 161027
+        page: 161027
 
 - webimage:
     domain: billboard-japan.com
@@ -2078,7 +2078,7 @@
     part-of:
       webpage:
         domain: billboard-japan.com
-        id: 161027
+        page: 161027
 
 - webimage:
     domain: billboard-japan.com
@@ -2096,7 +2096,7 @@
     part-of:
       webpage:
         domain: billboard-japan.com
-        id: 161027
+        page: 161027
 
 - webimage:
     domain: billboard-japan.com
@@ -2114,7 +2114,7 @@
     part-of:
       webpage:
         domain: billboard-japan.com
-        id: 161027
+        page: 161027
 
 - webimage:
     domain: billboard-japan.com
@@ -2132,7 +2132,7 @@
     part-of:
       webpage:
         domain: billboard-japan.com
-        id: 161027
+        page: 161027
 
 - webimage:
     domain: billboard-japan.com
@@ -2149,7 +2149,7 @@
     part-of:
       webpage:
         domain: billboard-japan.com
-        id: 161027
+        page: 161027
 
 - webimage:
     domain: billboard-japan.com
@@ -2166,7 +2166,7 @@
     part-of:
       webpage:
         domain: billboard-japan.com
-        id: 161027
+        page: 161027
 
 - webimage:
     domain: gretschguitars.jp
@@ -2183,7 +2183,7 @@
     part-of:
       webpage:
         domain: gretschguitars.jp
-        id: blog1214
+        page: blog1214
 
 - webimage:
     domain: gretschguitars.jp
@@ -2200,7 +2200,7 @@
     part-of:
       webpage:
         domain: gretschguitars.jp
-        id: blog1214
+        page: blog1214
 
 - webimage:
     domain: gretschguitars.jp
@@ -2217,7 +2217,7 @@
     part-of:
       webpage:
         domain: gretschguitars.jp
-        id: blog1214
+        page: blog1214
 
 - webimage:
     domain: note.com.nekiband
@@ -2233,7 +2233,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: nc38529fda3e3
+        page: nc38529fda3e3
 
 - webimage:
     domain: note.com.nekiband
@@ -2249,7 +2249,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: nc38529fda3e3
+        page: nc38529fda3e3
 
 - webimage:
     domain: note.com.nekiband
@@ -2265,7 +2265,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: nc38529fda3e3
+        page: nc38529fda3e3
 
 - webimage:
     domain: note.com.nekiband
@@ -2282,7 +2282,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: nc38529fda3e3
+        page: nc38529fda3e3
 
 - webimage:
     domain: rockinon.com
@@ -2298,7 +2298,7 @@
     part-of:
       webpage:
         domain: rockinon.com
-        id: 215096
+        page: 215096
 
 - webimage:
     domain: rockinon.com
@@ -2314,7 +2314,7 @@
     part-of:
       webpage:
         domain: rockinon.com
-        id: 215196
+        page: 215196
 
 - webimage:
     domain: skream.jp
@@ -2331,11 +2331,11 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: 2026.05.neki
+        page: 2026.05.neki
 
 - webpage:
     domain: barks.jp
-    id: 1064822
+    page: 1064822
     label: Show report
     published-date: 2026-05-05
     url: 'https://barks.jp/news/1064822/'
@@ -2374,7 +2374,7 @@
 
 - webpage:
     domain: billboard-japan.com
-    id: 161027
+    page: 161027
     label: Show report
     published-date: 2026-05-01
     url: 'https://www.billboard-japan.com/d_news/detail/161027/2'
@@ -2400,7 +2400,7 @@
 
 - webpage:
     domain: gretschguitars.jp
-    id: blog1214
+    page: blog1214
     label: Show report
     published-date: 2026-05-13
     url: 'https://www.gretschguitars.jp/blog/2026/5/nek-live-report/1214/'
@@ -2433,7 +2433,7 @@
 
 - webpage:
     domain: neki.bitfan.id
-    id: 381754
+    page: 381754
     label: Fan Club photos
     published-date: 2026-05-01
     url: 'https://neki.bitfan.id/contents/381754'
@@ -2444,7 +2444,7 @@
 
 - webpage:
     domain: note.com.nekiband
-    id: nc38529fda3e3
+    page: nc38529fda3e3
     label: Show information
     published-date: 2026-04-22
     url: 'https://note.com/nekiband_jp/n/nc38529fda3e3'
@@ -2460,7 +2460,7 @@
 
 - webpage:
     domain: rockinon.com
-    id: 215096
+    page: 215096
     label: Show report
     published-date: 2026-05-08
     url: 'https://rockinon.com/live/detail/215096'
@@ -2497,7 +2497,7 @@
 
 - webpage:
     domain: rockinon.com
-    id: 215196
+    page: 215196
     label: ROCKIN'ON JAPAN July content
     published-date: 2026-05-25
     url: 'https://rockinon.com/blog/yamazaki/215196'
@@ -2507,11 +2507,11 @@
     part-of:
       webpage:
         domain: rockinon.com
-        id: 215096
+        page: 215096
 
 - webpage:
     domain: skream.jp
-    id: 2026.05.neki
+    page: 2026.05.neki
     label: Live report article
     published-date: 2026-05-20
     url: 'https://skream.jp/livereport/2026/05/neki.php'

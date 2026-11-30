@@ -99,7 +99,7 @@
     part-of:
       webpage:
         domain: fmosaka.net
-        id: 16783751
+        page: 16783751
 
 - webimage:
     domain: fmosaka.net
@@ -112,11 +112,11 @@
     part-of:
       webpage:
         domain: fmosaka.net
-        id: 16783751
+        page: 16783751
 
 - webpage:
     domain: fmosaka.net
-    id: 16783751
+    page: 16783751
     label: Show page
     published-date: 2026-07-05
     url: 'https://www.fmosaka.net/_sites/16783751'

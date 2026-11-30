@@ -137,7 +137,7 @@
                   - webitem:
                       webpage:
                         domain: neki.bitfan.id
-                        id: 441466
+                        page: 441466
                       text: behind-the-scene video - FC
             - multimediasubsection:
                 label: Videos
@@ -318,22 +318,22 @@
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 1063579
+                    page: 1063579
                 - webpage:
                     domain: natalie.mu
-                    id: 669826
+                    page: 669826
                 - webpage:
                     domain: realsound.jp
-                    id: 2026.04.2379130
+                    page: 2026.04.2379130
                 - webpage:
                     domain: skream.jp
-                    id: 2026.04.neki_major_1st_single
+                    page: 2026.04.neki_major_1st_single
                 - webpage:
                     domain: entameclip.com
-                    id: 476652
+                    page: 476652
                 - webpage:
                     domain: e.usen.com
-                    id: 2nek610
+                    page: 2nek610
     part-of:
       song: flick
 
@@ -2049,7 +2049,7 @@
     part-of:
       webpage:
         domain: neki.bitfan.id
-        id: 379562
+        page: 379562
 
 - webimage:
     domain: neki.bitfan.id
@@ -2064,11 +2064,11 @@
     part-of:
       webpage:
         domain: neki.bitfan.id
-        id: 394303
+        page: 394303
 
 - webpage:
     domain: barks.jp
-    id: 1063579
+    page: 1063579
     label: Article on the song announcement
     published-date: 2026-04-26
     url: 'https://barks.jp/news/1063579/'
@@ -2085,7 +2085,7 @@
 
 - webpage:
     domain: e.usen.com
-    id: 2nek610
+    page: 2nek610
     label: Article on the song and tour announcements
     published-date: 2026-04-28
     url: 'https://e.usen.com/news/news-release/2nek610.html'
@@ -2098,7 +2098,7 @@
 
 - webpage:
     domain: entameclip.com
-    id: 476652
+    page: 476652
     label: Article on the song and tour announcements
     published-date: 2026-04-26
     url: 'https://entameclip.com/news/476652/'
@@ -2115,7 +2115,7 @@
 
 - webpage:
     domain: natalie.mu
-    id: 669826
+    page: 669826
     label: Article on the song and tour announcements
     published-date: 2026-04-26
     url: 'https://natalie.mu/music/news/669826'
@@ -2128,7 +2128,7 @@
 
 - webpage:
     domain: neki.bitfan.id
-    id: 379562
+    page: 379562
     label: Announcement
     published-date: 2026-04-26
     url: 'https://neki.bitfan.id/contents/379562'
@@ -2139,7 +2139,7 @@
 
 - webpage:
     domain: neki.bitfan.id
-    id: 394303
+    page: 394303
     label: Cover art announcement
     published-date: 2026-06-03
     url: 'https://neki.bitfan.id/contents/394303'
@@ -2150,7 +2150,7 @@
 
 - webpage:
     domain: neki.bitfan.id
-    id: 396513
+    page: 396513
     label: Sharing campaign
     published-date: 2026-06-10
     url: 'https://neki.bitfan.id/contents/396513'
@@ -2163,7 +2163,7 @@
 
 - webpage:
     domain: neki.bitfan.id
-    id: 441466
+    page: 441466
     label: Behind the scenes video
     published-date: 2026-09-18
     url: 'https://neki.bitfan.id/contents/441466'
@@ -2172,7 +2172,7 @@
 
 - webpage:
     domain: realsound.jp
-    id: 2026.04.2379130
+    page: 2026.04.2379130
     label: Article on the song and tour announcements
     published-date: 2026-04-26
     url: 'https://realsound.jp/2026/04/post-2379130.html'
@@ -2193,7 +2193,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2026.04.neki_major_1st_single
+    page: 2026.04.neki_major_1st_single
     label: Article on the song and tour announcement
     published-date: 2026-04-26
     url: 'https://skream.jp/news/2026/04/neki_major_1st_single.php'

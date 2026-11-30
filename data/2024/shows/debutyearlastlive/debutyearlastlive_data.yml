@@ -1623,7 +1623,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n5f72c39f7ced
+        page: n5f72c39f7ced
 
 - webimage:
     domain: note.com.nekiband
@@ -1639,7 +1639,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n5f72c39f7ced
+        page: n5f72c39f7ced
 
 - webimage:
     domain: note.com.nekiband
@@ -1655,11 +1655,11 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: na58cc43261e7
+        page: na58cc43261e7
 
 - webpage:
     domain: note.com.nekiband
-    id: n5f72c39f7ced
+    page: n5f72c39f7ced
     label: Merch info
     published-date: 2024-12-26
     url: 'https://note.com/nekiband_jp/n/n5f72c39f7ced'
@@ -1673,7 +1673,7 @@
 
 - webpage:
     domain: note.com.nekiband
-    id: na58cc43261e7
+    page: na58cc43261e7
     label: Show information
     published-date: 2024-08-19
     url: 'https://note.com/nekiband_jp/n/na58cc43261e7'

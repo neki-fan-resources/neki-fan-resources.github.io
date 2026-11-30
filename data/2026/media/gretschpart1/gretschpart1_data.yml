@@ -203,7 +203,7 @@
     part-of:
       webpage:
         domain: gretschguitars.jp
-        id: blog1212
+        page: blog1212
 
 - webimage:
     domain: gretschguitars.jp
@@ -219,7 +219,7 @@
     part-of:
       webpage:
         domain: gretschguitars.jp
-        id: blog1212
+        page: blog1212
 
 - webimage:
     domain: gretschguitars.jp
@@ -232,7 +232,7 @@
     part-of:
       webpage:
         domain: gretschguitars.jp
-        id: blog1212
+        page: blog1212
 
 - webimage:
     domain: gretschguitars.jp
@@ -249,11 +249,11 @@
     part-of:
       webpage:
         domain: gretschguitars.jp
-        id: blog1213
+        page: blog1213
 
 - webpage:
     domain: gretschguitars.jp
-    id: blog1212
+    page: blog1212
     label: Interview - part 1
     published-date: 2026-03-20
     url: 'https://www.gretschguitars.jp/blog/2026/3/nek-special-interview/1212/'
@@ -272,7 +272,7 @@
 
 - webpage:
     domain: gretschguitars.jp
-    id: blog1213
+    page: blog1213
     label: Interview - part 2
     published-date: 2026-03-27
     url: 'https://www.gretschguitars.jp/blog/2026/3/nek-special-interview-2/1213/'

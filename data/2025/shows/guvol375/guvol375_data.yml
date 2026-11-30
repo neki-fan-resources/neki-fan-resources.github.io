@@ -400,11 +400,11 @@
     part-of:
       webpage:
         domain: eggman.jp
-        id: schedule-27346
+        page: schedule-27346
 
 - webpage:
     domain: eggman.jp
-    id: schedule-27346
+    page: schedule-27346
     label: Show page
     published-date: 2024-12-30
     url: 'http://eggman.jp/schedule/schedule-27346/'

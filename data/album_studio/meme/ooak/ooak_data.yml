@@ -211,40 +211,40 @@
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 992435
+                    page: 992435
                 - webpage:
                     domain: ototoy.jp
-                    id: 124081
+                    page: 124081
                 - webpage:
                     domain: skream.jp
-                    id: 2025.06.neki_ooak_release
+                    page: 2025.06.neki_ooak_release
                 - webpage:
                     domain: entameclip.com
-                    id: 440089
+                    page: 440089
                 - webpage:
                     domain: utaten.com
-                    id: 66679
+                    page: 66679
             - webitemlistsubsection:
                 label: Articles on the music video release
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 996886
+                    page: 996886
                 - webpage:
                     domain: ototoy.jp
-                    id: 124433
+                    page: 124433
                 - webpage:
                     domain: skream.jp
-                    id: 2025.06.neki_ooak_mv
+                    page: 2025.06.neki_ooak_mv
                 - webpage:
                     domain: rooftop1976.com
-                    id: 2025.06.20210000
+                    page: 2025.06.20210000
                 - webpage:
                     domain: utaten.com
-                    id: 66710
+                    page: 66710
                 - webpage:
                     domain: e.usen.com
-                    id: nekooakmv
+                    page: nekooakmv
     - basicblock:
         id: community
         label: Community
@@ -1417,7 +1417,7 @@
 
 - webpage:
     domain: barks.jp
-    id: 992435
+    page: 992435
     label: Article on the song release
     published-date: 2025-06-04
     url: 'https://barks.jp/news/992435/'
@@ -1430,7 +1430,7 @@
 
 - webpage:
     domain: barks.jp
-    id: 996886
+    page: 996886
     label: Article on the MV release
     published-date: 2025-06-20
     url: 'https://barks.jp/news/996886/'
@@ -1443,7 +1443,7 @@
 
 - webpage:
     domain: e.usen.com
-    id: nekooakmv
+    page: nekooakmv
     label: Article on the music video release
     published-date: 2025-06-21
     url: 'https://e.usen.com/news/news-movie/nekooakmv.html'
@@ -1457,7 +1457,7 @@
 
 - webpage:
     domain: entameclip.com
-    id: 440089
+    page: 440089
     label: Article on the song release
     published-date: 2025-06-04
     url: 'https://entameclip.com/news/440089/'
@@ -1470,7 +1470,7 @@
 
 - webpage:
     domain: ototoy.jp
-    id: 124081
+    page: 124081
     label: Article on the song release
     published-date: 2025-06-04
     url: 'https://ototoy.jp/news/124081'
@@ -1483,7 +1483,7 @@
 
 - webpage:
     domain: ototoy.jp
-    id: 124433
+    page: 124433
     label: Article on the MV release
     published-date: 2025-06-20
     url: 'https://ototoy.jp/news/124433'
@@ -1497,7 +1497,7 @@
 
 - webpage:
     domain: rooftop1976.com
-    id: 2025.06.20210000
+    page: 2025.06.20210000
     label: Article on the music video release
     published-date: 2025-06-20
     url: 'https://rooftop1976.com/news/2025/06/20210000.php'
@@ -1511,7 +1511,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.06.neki_ooak_mv
+    page: 2025.06.neki_ooak_mv
     label: Article on the music video release
     published-date: 2025-06-20
     url: 'https://skream.jp/news/2025/06/neki_ooak_mv.php'
@@ -1525,7 +1525,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.06.neki_ooak_release
+    page: 2025.06.neki_ooak_release
     label: Article on the song release
     published-date: 2025-06-04
     url: 'https://skream.jp/news/2025/06/neki_ooak_release.php'
@@ -1538,7 +1538,7 @@
 
 - webpage:
     domain: utaten.com
-    id: 66679
+    page: 66679
     label: Article on the song release
     published-date: 2025-06-05
     url: 'https://utaten.com/news/index/66679'
@@ -1554,7 +1554,7 @@
 
 - webpage:
     domain: utaten.com
-    id: 66710
+    page: 66710
     label: Article on the music video release
     published-date: 2025-06-20
     url: 'https://utaten.com/news/index/66710'

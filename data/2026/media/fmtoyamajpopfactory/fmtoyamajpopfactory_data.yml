@@ -21,11 +21,11 @@
     part-of:
       webpage:
         domain: fmtoyama.co.jp
-        id: index
+        page: index
 
 - webpage:
     domain: fmtoyama.co.jp
-    id: index
+    page: index
     label: Radio page
     published-date: 2026-07-12
     url: 'https://www.fmtoyama.co.jp/'

@@ -345,7 +345,7 @@
     part-of:
       webpage:
         domain: skream.jp
-        id: 2026.09.neki
+        page: 2026.09.neki
 
 - postx:
     id: 2095695846188933122
@@ -465,7 +465,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2026.09.neki
+    page: 2026.09.neki
     label: Interview
     published-date: 2026-09-02
     url: 'https://skream.jp/interview/2026/09/neki.php'

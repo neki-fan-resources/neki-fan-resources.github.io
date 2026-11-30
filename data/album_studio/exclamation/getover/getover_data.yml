@@ -255,16 +255,16 @@
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 548011
+                    page: 548011
                 - webpage:
                     domain: skream.jp
-                    id: 2025.05.nek_get_over_live_video
+                    page: 2025.05.nek_get_over_live_video
                 - webpage:
                     domain: ototoy.jp
-                    id: 123565
+                    page: 123565
                 - webpage:
                     domain: rooftop1976.com
-                    id: 2025.05.05160000
+                    page: 2025.05.05160000
     - basicblock:
         id: community
         label: Community
@@ -1813,7 +1813,7 @@
 
 - webpage:
     domain: barks.jp
-    id: 548011
+    page: 548011
     label: Article on the live video release
     published-date: 2025-05-04
     url: 'https://barks.jp/news/548011/'
@@ -1827,7 +1827,7 @@
 
 - webpage:
     domain: ototoy.jp
-    id: 123565
+    page: 123565
     label: Article on the live video release
     published-date: 2025-05-05
     url: 'https://ototoy.jp/news/123565'
@@ -1841,7 +1841,7 @@
 
 - webpage:
     domain: rooftop1976.com
-    id: 2025.05.05160000
+    page: 2025.05.05160000
     label: Article on the live video release
     published-date: 2025-05-05
     url: 'https://rooftop1976.com/news/2025/05/05160000.php'
@@ -1855,7 +1855,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.05.nek_get_over_live_video
+    page: 2025.05.nek_get_over_live_video
     label: Article on the live video release
     published-date: 2025-05-04
     url: 'https://skream.jp/news/2025/05/nek_get_over_live_video.php'

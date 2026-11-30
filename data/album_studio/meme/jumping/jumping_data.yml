@@ -119,13 +119,13 @@
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 1038775
+                    page: 1038775
                 - webpage:
                     domain: natalie.mu
-                    id: 654667
+                    page: 654667
                 - webpage:
                     domain: skream.jp
-                    id: 2026.01.neki_jumping_mv
+                    page: 2026.01.neki_jumping_mv
     part-of:
       song: jumping
 
@@ -697,7 +697,7 @@
 
 - webpage:
     domain: barks.jp
-    id: 1038775
+    page: 1038775
     label: Article on the MV release
     published-date: 2026-01-01
     url: 'https://barks.jp/news/1038775/'
@@ -711,7 +711,7 @@
 
 - webpage:
     domain: natalie.mu
-    id: 654667
+    page: 654667
     label: Article on the MV release
     published-date: 2026-01-01
     url: 'https://natalie.mu/music/news/654667'
@@ -722,7 +722,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2026.01.neki_jumping_mv
+    page: 2026.01.neki_jumping_mv
     label: Article on the MV release
     published-date: 2026-01-01
     url: 'https://skream.jp/news/2026/01/neki_jumping_mv.php'

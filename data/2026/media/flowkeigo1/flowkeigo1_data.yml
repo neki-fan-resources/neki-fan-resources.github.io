@@ -93,11 +93,11 @@
     part-of:
       webpage:
         domain: x.com
-        id: flowkeigo_radio
+        page: flowkeigo_radio
 
 - webpage:
     domain: x.com
-    id: flowkeigo_radio
+    page: flowkeigo_radio
     label: X profile
     published-date: 2026-10-04
     url: 'https://x.com/flowkeigo_radio'

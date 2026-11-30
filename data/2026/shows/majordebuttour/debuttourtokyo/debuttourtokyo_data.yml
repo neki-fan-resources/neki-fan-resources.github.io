@@ -1173,7 +1173,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1092541
+        page: 1092541
 
 - webimage:
     domain: barks.jp
@@ -1190,7 +1190,7 @@
     part-of:
       webpage:
         domain: barks.jp
-        id: 1092541
+        page: 1092541
 
 - webimage:
     domain: natalie.mu
@@ -1207,7 +1207,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 690745
+        page: 690745
 
 - webimage:
     domain: natalie.mu
@@ -1225,7 +1225,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 690745
+        page: 690745
 
 - webimage:
     domain: natalie.mu
@@ -1242,7 +1242,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 690745
+        page: 690745
 
 - webimage:
     domain: natalie.mu
@@ -1260,7 +1260,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 690745
+        page: 690745
 
 - webimage:
     domain: natalie.mu
@@ -1278,7 +1278,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 690745
+        page: 690745
 
 - webimage:
     domain: natalie.mu
@@ -1296,7 +1296,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 690745
+        page: 690745
 
 - webimage:
     domain: natalie.mu
@@ -1313,7 +1313,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 690745
+        page: 690745
 
 - webimage:
     domain: natalie.mu
@@ -1331,7 +1331,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 690745
+        page: 690745
 
 - webimage:
     domain: natalie.mu
@@ -1349,11 +1349,11 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 690745
+        page: 690745
 
 - webpage:
     domain: barks.jp
-    id: 1092541
+    page: 1092541
     label: Show report
     published-date: 2026-10-05
     url: 'https://barks.jp/news/1092541/'
@@ -1388,7 +1388,7 @@
 
 - webpage:
     domain: natalie.mu
-    id: 690745
+    page: 690745
     label: Show report
     published-date: 2026-09-28
     url: 'https://natalie.mu/music/news/690745'

@@ -112,11 +112,11 @@
     part-of:
       webpage:
         domain: funky802.com
-        id: infinity
+        page: infinity
 
 - webpage:
     domain: funky802.com
-    id: infinity
+    page: infinity
     label: Show page
     published-date: 2026-07-15
     url: 'https://funky802.com/infinity/'

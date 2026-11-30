@@ -72,22 +72,22 @@
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 1063579
+                    page: 1063579
                 - webpage:
                     domain: natalie.mu
-                    id: 669826
+                    page: 669826
                 - webpage:
                     domain: realsound.jp
-                    id: 2026.04.2379130
+                    page: 2026.04.2379130
                 - webpage:
                     domain: skream.jp
-                    id: 2026.04.neki_major_1st_single
+                    page: 2026.04.neki_major_1st_single
                 - webpage:
                     domain: entameclip.com
-                    id: 476652
+                    page: 476652
                 - webpage:
                     domain: e.usen.com
-                    id: 2nek610
+                    page: 2nek610
     part-of:
       tour: majordebuttour
 
@@ -157,7 +157,7 @@
     part-of:
       webpage:
         domain: neki.bitfan.id
-        id: 433345
+        page: 433345
     reference:
     - postximage:
         post: 2093988307353080191
@@ -519,7 +519,7 @@
     part-of:
       webpage:
         domain: neki.bitfan.id
-        id: 427075
+        page: 427075
 
 - postx:
     id: 2092569406908063888
@@ -621,7 +621,7 @@
     part-of:
       webpage:
         domain: neki.bitfan.id
-        id: 433345
+        page: 433345
     reference:
     - postximage:
         post: 2078313821127512416
@@ -878,11 +878,11 @@
     part-of:
       webpage:
         domain: neki.bitfan.id
-        id: 379563
+        page: 379563
 
 - webpage:
     domain: neki.bitfan.id
-    id: 379563
+    page: 379563
     label: Announcement
     published-date: 2026-04-26
     url: 'https://neki.bitfan.id/contents/379563'
@@ -893,7 +893,7 @@
 
 - webpage:
     domain: neki.bitfan.id
-    id: 381527
+    page: 381527
     label: Fan Club presale
     published-date: 2026-05-01
     url: 'https://neki.bitfan.id/contents/381527'
@@ -907,7 +907,7 @@
 
 - webpage:
     domain: neki.bitfan.id
-    id: 427075
+    page: 427075
     label: Online merch
     published-date: 2026-08-26
     url: 'https://neki.bitfan.id/contents/427075'
@@ -920,7 +920,7 @@
 
 - webpage:
     domain: neki.bitfan.id
-    id: 433345
+    page: 433345
     label: Show and merch info
     published-date: 2026-08-30
     url: 'https://neki.bitfan.id/contents/433345'

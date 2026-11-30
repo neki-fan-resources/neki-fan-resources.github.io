@@ -257,34 +257,34 @@
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 1029045
+                    page: 1029045
                 - webpage:
                     domain: skream.jp
-                    id: 2025.11.neki_gimmick
+                    page: 2025.11.neki_gimmick
             - webitemlistsubsection:
                 label: Articles on the song release
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 1032119
+                    page: 1032119
                 - webpage:
                     domain: skream.jp
-                    id: 2025.11.nek_gimmick_mv
+                    page: 2025.11.nek_gimmick_mv
                 - webpage:
                     domain: e.usen.com
-                    id: nek11261stmemenekgimmick
+                    page: nek11261stmemenekgimmick
             - webitemlistsubsection:
                 label: Articles on the music video release
                 webitems:
                 - webpage:
                     domain: realsound.jp
-                    id: 2025.11.2225551
+                    page: 2025.11.2225551
                 - webpage:
                     domain: skream.jp
-                    id: 2025.11.nek_gimmick_mv_release
+                    page: 2025.11.nek_gimmick_mv_release
                 - webpage:
                     domain: e.usen.com
-                    id: nek1stmemegimmickmv
+                    page: nek1stmemegimmickmv
     part-of:
       song: gimmick
 
@@ -1941,7 +1941,7 @@
 
 - webpage:
     domain: barks.jp
-    id: 1029045
+    page: 1029045
     label: Article about GiMMiCK release date, and Girls Up!!! vol.395 show
     published-date: 2025-11-02
     url: 'https://barks.jp/news/1029045/'
@@ -1957,7 +1957,7 @@
 
 - webpage:
     domain: barks.jp
-    id: 1032119
+    page: 1032119
     label: Article on release and MV announcement
     published-date: 2025-11-19
     url: 'https://barks.jp/news/1032119/'
@@ -1970,7 +1970,7 @@
 
 - webpage:
     domain: e.usen.com
-    id: nek11261stmemenekgimmick
+    page: nek11261stmemenekgimmick
     label: Article on the song release
     published-date: 2025-11-21
     url: 'https://e.usen.com/news/news-release/nek11261stmemenekgimmick11212100mvcp.html'
@@ -1984,7 +1984,7 @@
 
 - webpage:
     domain: e.usen.com
-    id: nek1stmemegimmickmv
+    page: nek1stmemegimmickmv
     label: Article on the music video release
     published-date: 2025-11-25
     url: 'https://e.usen.com/news/news-release/nek1stmemegimmickmv.html'
@@ -1998,7 +1998,7 @@
 
 - webpage:
     domain: realsound.jp
-    id: 2025.11.2225551
+    page: 2025.11.2225551
     label: Article on the music video release
     published-date: 2025-11-20
     url: 'https://realsound.jp/2025/11/post-2225551.html'
@@ -2012,7 +2012,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.11.nek_gimmick_mv
+    page: 2025.11.nek_gimmick_mv
     label: Article on release and MV announcement
     published-date: 2025-11-19
     url: 'https://skream.jp/news/2025/11/nek_gimmick_mv.php'
@@ -2026,7 +2026,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.11.nek_gimmick_mv_release
+    page: 2025.11.nek_gimmick_mv_release
     label: Article on the music video release
     published-date: 2025-11-21
     url: 'https://skream.jp/news/2025/11/nek_gimmick_mv_release.php'
@@ -2040,7 +2040,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.11.neki_gimmick
+    page: 2025.11.neki_gimmick
     label: Article on the song announcement
     published-date: 2025-11-02
     url: 'https://skream.jp/news/2025/11/nek_gimmick.php'

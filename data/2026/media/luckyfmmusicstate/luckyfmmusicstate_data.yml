@@ -21,11 +21,11 @@
     part-of:
       webpage:
         domain: lucky-ibaraki.com
-        id: ims
+        page: ims
 
 - webpage:
     domain: lucky-ibaraki.com
-    id: ims
+    page: ims
     label: Show page
     published-date: 2026-07-03
     url: 'https://lucky-ibaraki.com/ims/'

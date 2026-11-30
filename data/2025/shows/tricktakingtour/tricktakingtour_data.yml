@@ -88,7 +88,7 @@
                 webitems:
                 - webpage:
                     domain: ototoy.jp
-                    id: 121395
+                    page: 121395
     part-of:
       tour: tricktakingtour
 
@@ -440,7 +440,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n41466bbb690c
+        page: n41466bbb690c
 
 - webimage:
     domain: note.com.nekiband
@@ -454,7 +454,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n41466bbb690c
+        page: n41466bbb690c
 
 - webimage:
     domain: note.com.nekiband
@@ -468,7 +468,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n41466bbb690c
+        page: n41466bbb690c
 
 - webimage:
     domain: note.com.nekiband
@@ -482,7 +482,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n41466bbb690c
+        page: n41466bbb690c
 
 - webimage:
     domain: note.com.nekiband
@@ -496,7 +496,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n41466bbb690c
+        page: n41466bbb690c
 
 - webimage:
     domain: note.com.nekiband
@@ -511,11 +511,11 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: nc703bb1d82c8
+        page: nc703bb1d82c8
 
 - webpage:
     domain: note.com.nekiband
-    id: n41466bbb690c
+    page: n41466bbb690c
     label: Merch info
     published-date: 2025-03-04
     url: 'https://note.com/nekiband_jp/n/n41466bbb690c'
@@ -530,7 +530,7 @@
 
 - webpage:
     domain: note.com.nekiband
-    id: nc703bb1d82c8
+    page: nc703bb1d82c8
     label: Tour info
     published-date: 2024-12-29
     url: 'https://note.com/nekiband_jp/n/nc703bb1d82c8'

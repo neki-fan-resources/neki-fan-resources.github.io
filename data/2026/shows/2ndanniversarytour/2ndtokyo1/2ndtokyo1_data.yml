@@ -1190,7 +1190,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n67510ac0749d
+        page: n67510ac0749d
 
 - webimage:
     domain: note.com.nekiband
@@ -1206,11 +1206,11 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n67510ac0749d
+        page: n67510ac0749d
 
 - webpage:
     domain: note.com.nekiband
-    id: n67510ac0749d
+    page: n67510ac0749d
     label: Merch info
     published-date: 2026-02-01
     url: 'https://note.com/nekiband_jp/n/n67510ac0749d'

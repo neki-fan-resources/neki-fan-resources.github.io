@@ -208,11 +208,11 @@
     part-of:
       webpage:
         domain: nack5.co.jp
-        id: hitsthetown
+        page: hitsthetown
 
 - webpage:
     domain: nack5.co.jp
-    id: hitsthetown
+    page: hitsthetown
     label: Show page
     published-date: 2026-06-17
     url: 'https://www.nack5.co.jp/program/hitsthetown/'

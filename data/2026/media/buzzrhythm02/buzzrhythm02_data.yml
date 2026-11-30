@@ -73,7 +73,7 @@
                 webitems:
                 - webpage:
                     domain: natalie.mu
-                    id: 663907
+                    page: 663907
     part-of:
       media:
         year: 2026
@@ -537,7 +537,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 663907
+        page: 663907
 
 - webimage:
     domain: ntv.co.jp
@@ -550,11 +550,11 @@
     part-of:
       webpage:
         domain: ntv.co.jp
-        id: buzzrhythm
+        page: buzzrhythm
 
 - webpage:
     domain: natalie.mu
-    id: 663907
+    page: 663907
     label: Preview article
     published-date: 2026-03-13
     url: 'https://natalie.mu/music/news/663907'
@@ -567,7 +567,7 @@
 
 - webpage:
     domain: ntv.co.jp
-    id: buzzrhythm
+    page: buzzrhythm
     label: Show page
     published-date: 2026-03-07
     url: 'https://www.ntv.co.jp/buzzrhythm/'

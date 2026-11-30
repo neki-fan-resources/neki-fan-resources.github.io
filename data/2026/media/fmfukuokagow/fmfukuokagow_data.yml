@@ -157,11 +157,11 @@
     part-of:
       webpage:
         domain: fmfukuoka.co.jp
-        id: gow
+        page: gow
 
 - webpage:
     domain: fmfukuoka.co.jp
-    id: gow
+    page: gow
     label: Show page
     published-date: 2026-04-08
     url: 'https://fmfukuoka.co.jp/program/gow/'

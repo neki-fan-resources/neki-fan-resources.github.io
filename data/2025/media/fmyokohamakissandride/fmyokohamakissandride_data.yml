@@ -263,11 +263,11 @@
     part-of:
       webpage:
         domain: fmyokohama.co.jp
-        id: kissandride
+        page: kissandride
 
 - webpage:
     domain: fmyokohama.co.jp
-    id: kissandride
+    page: kissandride
     label: Show page
     published-date: 2025-11-25
     url: 'https://www.fmyokohama.co.jp/program/kissandride'

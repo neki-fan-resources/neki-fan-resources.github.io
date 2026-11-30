@@ -10,11 +10,11 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: nb50d1c0b1dd3
+        page: nb50d1c0b1dd3
 
 - webpage:
     domain: e.usen.com
-    id: nek-komsume2live
+    page: nek-komsume2live
     label: Article on the shows announcement
     published-date: 2025-04-26
     url: 'https://e.usen.com/news/news-event/nek-komsume2live.html'
@@ -27,7 +27,7 @@
 
 - webpage:
     domain: natalie.mu
-    id: 621457
+    page: 621457
     label: Article on the shows announcement
     published-date: 2025-04-25
     url: 'https://natalie.mu/music/news/621457'
@@ -41,7 +41,7 @@
 
 - webpage:
     domain: note.com.nekiband
-    id: nb50d1c0b1dd3
+    page: nb50d1c0b1dd3
     label: Show information
     published-date: 2025-04-25
     url: 'https://note.com/nekiband_jp/n/nb50d1c0b1dd3'
@@ -52,7 +52,7 @@
 
 - webpage:
     domain: ototoy.jp
-    id: 123413
+    page: 123413
     label: Article on the shows announcement
     published-date: 2025-04-25
     url: 'https://ototoy.jp/news/123413'
@@ -66,7 +66,7 @@
 
 - webpage:
     domain: rooftop1976.com
-    id: 2025.04.25180000
+    page: 2025.04.25180000
     label: Article on the shows announcement
     published-date: 2025-04-25
     url: 'https://rooftop1976.com/news/2025/04/25180000.php'
@@ -83,7 +83,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.04.neki_komsume_2man
+    page: 2025.04.neki_komsume_2man
     label: Article on the shows announcement
     published-date: 2025-04-25
     url: 'https://skream.jp/news/2025/04/neki_komsume_2man.php'

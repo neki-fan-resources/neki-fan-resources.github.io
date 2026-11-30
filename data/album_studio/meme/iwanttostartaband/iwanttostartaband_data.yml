@@ -72,10 +72,10 @@
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 1023714
+                    page: 1023714
                 - webpage:
                     domain: skream.jp
-                    id: 2025.10.neki_meme_tour
+                    page: 2025.10.neki_meme_tour
     part-of:
       event: iwanttostartaband
 
@@ -453,7 +453,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n994b00505e6c
+        page: n994b00505e6c
 
 - webimage:
     domain: tower.jp
@@ -468,7 +468,7 @@
     part-of:
       webpage:
         domain: tower.jp
-        id: 2025.10.03.0706
+        page: 2025.10.03.0706
 
 - webimage:
     domain: tower.jp
@@ -482,11 +482,11 @@
     part-of:
       webpage:
         domain: tower.jp
-        id: 2025.10.03.0706
+        page: 2025.10.03.0706
 
 - webpage:
     domain: note.com.nekiband
-    id: n994b00505e6c
+    page: n994b00505e6c
     label: Event page
     published-date: 2025-10-03
     url: 'https://note.com/nekiband_jp/n/n994b00505e6c'
@@ -497,7 +497,7 @@
 
 - webpage:
     domain: tower.jp
-    id: 2025.10.03.0706
+    page: 2025.10.03.0706
     label: 'I want to be in a band! #13'
     published-date: 2025-10-03
     url: 'https://tower.jp/article/feature_item/2025/10/03/0706'

@@ -92,11 +92,11 @@
     part-of:
       webpage:
         domain: kbc.co.jp
-        id: fuzz
+        page: fuzz
 
 - webpage:
     domain: kbc.co.jp
-    id: fuzz
+    page: fuzz
     label: Show page
     published-date: 2026-04-11
     url: 'https://kbc.co.jp/fuzz/'

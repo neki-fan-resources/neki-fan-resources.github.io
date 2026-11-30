@@ -963,7 +963,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 681511
+        page: 681511
 
 - webimage:
     domain: natalie.mu
@@ -981,7 +981,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 681511
+        page: 681511
 
 - webimage:
     domain: natalie.mu
@@ -998,7 +998,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 681511
+        page: 681511
 
 - webimage:
     domain: natalie.mu
@@ -1013,7 +1013,7 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 681511
+        page: 681511
 
 - webimage:
     domain: natalie.mu
@@ -1029,11 +1029,11 @@
     part-of:
       webpage:
         domain: natalie.mu
-        id: 695133
+        page: 695133
 
 - webpage:
     domain: natalie.mu
-    id: 681511
+    page: 681511
     label: Article about the announcement
     published-date: 2026-07-18
     url: 'https://natalie.mu/music/news/681511'
@@ -1060,7 +1060,7 @@
 
 - webpage:
     domain: natalie.mu
-    id: 695133
+    page: 695133
     label: Article on the MV release
     published-date: 2026-10-24
     url: 'https://natalie.mu/music/news/695133'
@@ -1071,7 +1071,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2026.07.neki_magic_vox
+    page: 2026.07.neki_magic_vox
     label: Article about the announcement
     published-date: 2026-07-18
     url: 'https://skream.jp/news/2026/07/neki_magic_vox.php'

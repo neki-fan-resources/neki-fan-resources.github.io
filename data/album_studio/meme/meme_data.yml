@@ -219,43 +219,43 @@
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 1011489
+                    page: 1011489
                 - webpage:
                     domain: ototoy.jp
-                    id: 125719
+                    page: 125719
                 - webpage:
                     domain: realsound.jp
-                    id: 2025.08.2140957
+                    page: 2025.08.2140957
                 - webpage:
                     domain: skream.jp
-                    id: 2025.08.neki_major_debut
+                    page: 2025.08.neki_major_debut
                 - webpage:
                     domain: tower.jp
-                    id: 2025.08.30.0701
+                    page: 2025.08.30.0701
                 - webpage:
                     domain: natalie.mu
-                    id: 638364
+                    page: 638364
                 - webpage:
                     domain: rooftop1976.com
-                    id: 2025.08.31113000
+                    page: 2025.08.31113000
                 - webpage:
                     domain: barks.jp
-                    id: 1023714
+                    page: 1023714
                 - webpage:
                     domain: skream.jp
-                    id: 2025.10.neki_meme_tour
+                    page: 2025.10.neki_meme_tour
             - webitemlistsubsection:
                 label: Articles on the album release
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 1032845
+                    page: 1032845
                 - webpage:
                     domain: skream.jp
-                    id: 2025.11.neki_meme_campaign
+                    page: 2025.11.neki_meme_campaign
                 - webpage:
                     domain: ototoy.jp
-                    id: 127221
+                    page: 127221
             - textsubsection:
                 label: Rankings
                 lines:
@@ -263,12 +263,12 @@
                   - webitem:
                       webpage:
                         domain: stereosound.co.jp
-                        id: 17807493
+                        page: 17807493
                   - newline: '-'
                   - webitem:
                       webpage:
                         domain: stereosound.co.jp
-                        id: 17809101
+                        page: 17809101
     todo: Put text about the different editions, more multimedia to sort
     part-of:
       album: meme
@@ -2425,7 +2425,7 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n828855136334
+        page: n828855136334
 
 - webimage:
     domain: note.com.nekiband
@@ -2439,11 +2439,11 @@
     part-of:
       webpage:
         domain: note.com.nekiband
-        id: n828855136334
+        page: n828855136334
 
 - webpage:
     domain: barks.jp
-    id: 1011489
+    page: 1011489
     label: Article on the album announcement
     published-date: 2025-08-30
     url: 'https://barks.jp/news/1011489/'
@@ -2468,7 +2468,7 @@
 
 - webpage:
     domain: barks.jp
-    id: 1023714
+    page: 1023714
     label: Article about MEME, 2nd anniversary tour, tower records partnership
     published-date: 2025-10-03
     url: 'https://barks.jp/news/1023714/'
@@ -2480,7 +2480,7 @@
 
 - webpage:
     domain: barks.jp
-    id: 1032845
+    page: 1032845
     label: Article on the release
     published-date: 2025-11-26
     url: 'https://barks.jp/news/1032845/'
@@ -2497,7 +2497,7 @@
 
 - webpage:
     domain: natalie.mu
-    id: 638364
+    page: 638364
     label: Article on the album, show and tour announcements
     published-date: 2025-08-31
     url: 'https://natalie.mu/music/news/638364'
@@ -2522,7 +2522,7 @@
 
 - webpage:
     domain: note.com.nekiband
-    id: n828855136334
+    page: n828855136334
     label: Album MEME
     published-date: 2025-08-30
     url: 'https://note.com/nekiband_jp/n/n828855136334'
@@ -2534,7 +2534,7 @@
 
 - webpage:
     domain: ototoy.jp
-    id: 125719
+    page: 125719
     label: Article on the album and show announcement
     published-date: 2025-08-30
     url: 'https://ototoy.jp/news/125719'
@@ -2547,7 +2547,7 @@
 
 - webpage:
     domain: ototoy.jp
-    id: 127221
+    page: 127221
     label: Article on the album release
     published-date: 2025-11-28
     url: 'https://ototoy.jp/news/127221'
@@ -2560,7 +2560,7 @@
 
 - webpage:
     domain: realsound.jp
-    id: 2025.08.2140957
+    page: 2025.08.2140957
     label: Article on the album, show and tour announcements
     published-date: 2025-08-30
     url: 'https://realsound.jp/2025/08/post-2140957.html'
@@ -2585,7 +2585,7 @@
 
 - webpage:
     domain: rooftop1976.com
-    id: 2025.08.31113000
+    page: 2025.08.31113000
     label: Article on the album, show and tour announcements
     published-date: 2025-08-31
     url: 'https://rooftop1976.com/news/2025/08/31113000.php'
@@ -2607,7 +2607,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.08.neki_major_debut
+    page: 2025.08.neki_major_debut
     label: Article on the album, show and tour announcements
     published-date: 2025-08-30
     url: 'https://skream.jp/news/2025/08/neki_major_debut.php'
@@ -2620,7 +2620,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.10.neki_meme_tour
+    page: 2025.10.neki_meme_tour
     label: Article on album details, 2nd anniversary tour, tower records partnership
     published-date: 2025-10-03
     url: 'https://skream.jp/news/2025/10/neki_meme_tour.php'
@@ -2635,7 +2635,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.11.neki_meme_campaign
+    page: 2025.11.neki_meme_campaign
     label: Article on the release
     published-date: 2025-11-26
     url: 'https://skream.jp/news/2025/11/neki_meme_campaign.php'
@@ -2648,7 +2648,7 @@
 
 - webpage:
     domain: stereosound.co.jp
-    id: 17807493
+    page: 17807493
     label: OTOTOY Hi-Res Ranking [2025.11.26 - 12.2］
     published-date: 2025-12-04
     url: 'https://online.stereosound.co.jp/_ct/17807493'
@@ -2657,7 +2657,7 @@
 
 - webpage:
     domain: stereosound.co.jp
-    id: 17809101
+    page: 17809101
     label: OTOTOY Hi-Res Ranking [2025.12.3 - 12.9]
     published-date: 2025-12-11
     url: 'https://online.stereosound.co.jp/_ct/17809101'
@@ -2666,7 +2666,7 @@
 
 - webpage:
     domain: tower.jp
-    id: 2025.08.30.0701
+    page: 2025.08.30.0701
     label: Article on the album announcement
     published-date: 2025-08-30
     url: 'https://tower.jp/article/feature_item/2025/08/30/0701'

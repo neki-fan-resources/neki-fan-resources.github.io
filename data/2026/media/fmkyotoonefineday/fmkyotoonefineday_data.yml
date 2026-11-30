@@ -112,11 +112,11 @@
     part-of:
       webpage:
         domain: fm-kyoto.jp
-        id: one_fine_day
+        page: one_fine_day
 
 - webpage:
     domain: fm-kyoto.jp
-    id: one_fine_day
+    page: one_fine_day
     label: Show blog
     published-date: 2026-07-05
     url: 'https://fm-kyoto.jp/blog/one_fine_day/'

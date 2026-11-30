@@ -89,7 +89,7 @@
                   - webitem:
                       webpage:
                         domain: neki.bitfan.id
-                        id: 447991
+                        page: 447991
                       text: behind-the-scene video - FC
             - multimediasubsection:
                 label: Videos
@@ -941,7 +941,7 @@
 
 - webpage:
     domain: neki.bitfan.id
-    id: 447991
+    page: 447991
     label: Behind the scenes video
     published-date: 2026-10-04
     url: 'https://neki.bitfan.id/contents/447991'

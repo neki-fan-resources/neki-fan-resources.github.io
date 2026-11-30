@@ -99,10 +99,10 @@
                 webitems:
                 - webpage:
                     domain: barks.jp
-                    id: 1001567
+                    page: 1001567
                 - webpage:
                     domain: skream.jp
-                    id: 2025.07.nek_fool_live_video
+                    page: 2025.07.nek_fool_live_video
     part-of:
       song: fool
 
@@ -1286,7 +1286,7 @@
 
 - webpage:
     domain: barks.jp
-    id: 1001567
+    page: 1001567
     label: Article on live video release
     published-date: 2025-07-12
     url: 'https://barks.jp/news/1001567/'
@@ -1304,7 +1304,7 @@
 
 - webpage:
     domain: skream.jp
-    id: 2025.07.nek_fool_live_video
+    page: 2025.07.nek_fool_live_video
     label: Article on the live video release
     published-date: 2025-07-12
     url: 'https://skream.jp/news/2025/07/nek_fool_live_video.php'

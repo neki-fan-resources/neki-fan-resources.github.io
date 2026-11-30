@@ -34,6 +34,14 @@
             - multimediasubsection:
                 multimedia:
                 - youtubeshort: 1hGUO_2vC24
+        - basicsection:
+            label: Recording
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postinstagramvideo:
+                    post: DgSZncrmDBz
+                    video: 2
     - lyricsblock: '-'
     - basicblock:
         id: musicvideo

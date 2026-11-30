@@ -211,6 +211,36 @@
         id: artist
         group: hika
 
+- postinstagram:
+    id: DgSZncrmDBz
+    account: 46_hikaa
+    label: I want to play a live show sooon!!
+    published-date: 2026-11-28
+    text: |-
+      はやくライブがしたいぃいい！
+    translation: |-
+      I want to play a live show sooon!!
+    image:
+    - 3
+    - 4
+    - 6
+    - 8
+    video:
+    - 2
+    - 5
+    - 9
+    part-of:
+      group:
+        id: artist
+        group: hika
+    reference:
+    - postximage:
+        post: 2125602643859120285
+        image: HX-oVlabcAA7_yq
+    - postxvideo:
+        post: 2095115612007838165
+        video: 1
+
 - postinstagramimage:
     post: C_JH_6YyOLY
     id: 1
@@ -310,6 +340,68 @@
         id: majordebutfreelive
     part-of:
       postinstagram: DbnZXLxGVO6
+
+- postinstagramimage:
+    post: DgSZncrmDBz
+    id: 3
+    label: Recording
+    info: Hika
+    part-of:
+      postinstagram: DgSZncrmDBz
+
+- postinstagramimage:
+    post: DgSZncrmDBz
+    id: 4
+    label: Books
+    info: Hika
+    todo: linked to recording ?
+    part-of:
+      postinstagram: DgSZncrmDBz
+
+- postinstagramimage:
+    post: DgSZncrmDBz
+    id: 6
+    label: Recording
+    info: Hika
+    part-of:
+      postinstagram: DgSZncrmDBz
+
+- postinstagramimage:
+    post: DgSZncrmDBz
+    id: 8
+    label: Pedal board
+    info: Hika, recording
+    part-of:
+      postinstagram: DgSZncrmDBz
+
+- postinstagramvideo:
+    post: DgSZncrmDBz
+    id: 2
+    label: Recording
+    info: Hika
+    context:
+    - song: mute
+    part-of:
+      postinstagram: DgSZncrmDBz
+
+- postinstagramvideo:
+    post: DgSZncrmDBz
+    id: 5
+    label: Recording
+    info: Hika
+    context:
+    - song: message
+    part-of:
+      postinstagram: DgSZncrmDBz
+
+- postinstagramvideo:
+    post: DgSZncrmDBz
+    id: 9
+    label: Recording
+    info: Hika, Natsu
+    todo: not sure ?
+    part-of:
+      postinstagram: DgSZncrmDBz
 
 - postx:
     id: 1953710557393195152
@@ -505,6 +597,22 @@
         id: artist
         group: hika
 
+- postx:
+    id: 2125602643859120285
+    account: 46_hikaa
+    label: Recording
+    published-date: 2026-11-25
+    text: |-
+      今日はレコーディングやったよ〜(´□｀* )
+    translation: |-
+      We did recording today~ (´□｀* )
+    image:
+    - HX-oVlabcAA7_yq
+    part-of:
+      group:
+        id: artist
+        group: hika
+
 - postximage:
     post: 2006379318264651995
     id: G9gXWORaAAAsPN8
@@ -572,6 +680,16 @@
         id: majordebutfreelive
     part-of:
       postx: 2085750489124323679
+
+- postximage:
+    post: 2125602643859120285
+    id: HX-oVlabcAA7_yq
+    index: 1
+    label: Recording
+    info: Hika
+    todo: match lyrics to future song
+    part-of:
+      postx: 2125602643859120285
 
 - postxvideo:
     post: 1996461176130351354

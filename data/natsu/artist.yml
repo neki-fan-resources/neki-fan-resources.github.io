@@ -144,6 +144,24 @@
         id: artist
         group: natsu
 
+- postx:
+    id: 2125603509953499481
+    account: natsu08_guitar
+    label: Recording
+    published-date: 2026-11-30
+    text: |-
+      レコーディングだった！
+      これはカメラが落ちていく瞬間です涙
+    translation: |-
+      We had recording!
+      This is the exact moment the camera fell (tears)
+    video:
+    - 1
+    part-of:
+      group:
+        id: artist
+        group: natsu
+
 - postximage:
     post: 2064651258410176556
     id: HKcdYClbsAAZTTF
@@ -154,4 +172,14 @@
     - song: flick
     part-of:
       postx: 2064651258410176556
+
+- postxvideo:
+    post: 2125603509953499481
+    id: 1
+    label: Falling camera
+    info: Natsu
+    cover: 2125603490953310208/img/nEcpozmncYaJVQli.jpg
+    todo: which song ?
+    part-of:
+      postx: 2125603509953499481
 

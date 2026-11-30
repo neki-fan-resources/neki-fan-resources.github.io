@@ -52,6 +52,61 @@
         year: 2027
         id: rockinwinter
 
+- postx:
+    id: 2126239617414557804
+    account: TRUST_RECORDS
+    label: Timetable announcement
+    published-date: 2026-11-27
+    text: |-
+      【☃️公開☃️】
+      
+      TRUST RECORDS presents
+      ROCK IN WINTER 2027
+      
+      2027/1/9(土)
+      新栄5会場サーキットフェス
+      
+      タイムテーブル公開‼️
+      
+      そして明日11/28(土)10:00〜
+      チケット一般発売開始‼️
+      
+      ⚠️毎年SOLDOUT公演⚠️
+      チケットのご購入はお早めに🏃‍♀️💨
+      
+      🎫 : 一般発売
+      https://w.pia.jp/t/rock-in-winter27/
+      
+      #ロクウィン
+    translation: |-
+      【☃️Revealed☃️】
+      
+      TRUST RECORDS presents
+      ROCK IN WINTER 2027
+      
+      2027/1/9 (Sat)
+      Shinsakae 5-Venue Circuit Fest
+      
+      Timetable revealed‼️
+      
+      And starting tomorrow, 11/28 (Sat) from 10:00~
+      General ticket sales begin‼️
+      
+      ⚠️Show sells out every year⚠️
+      Get your tickets early🏃‍♀️💨
+      
+      🎫 : General Sale
+      https://w.pia.jp/t/rock-in-winter27/
+      
+      #RokuWin
+    image:
+    - HYHc6JjbMAAoEYR
+    - HYHc6JpaoAAcL7w
+    part-of:
+      show:
+        year: 2027
+        id: rockinwinter
+
 - postximage:
     post: 2113828947041673270
     id: HVXT5v8a4AAU_T5
@@ -64,6 +119,30 @@
         id: rockinwinter
     part-of:
       postx: 2113828947041673270
+
+- postximage:
+    post: 2126239617414557804
+    id: HYHc6JjbMAAoEYR
+    index: 1
+    label: Timetable
+    context:
+    - show:
+        year: 2027
+        id: rockinwinter
+    part-of:
+      postx: 2126239617414557804
+
+- postximage:
+    post: 2126239617414557804
+    id: HYHc6JpaoAAcL7w
+    index: 2
+    label: Lineup
+    context:
+    - show:
+        year: 2027
+        id: rockinwinter
+    part-of:
+      postx: 2126239617414557804
 
 - update:
     show:

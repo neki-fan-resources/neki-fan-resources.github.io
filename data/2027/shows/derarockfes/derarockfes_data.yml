@@ -46,6 +46,54 @@
         year: 2027
         id: derarockfes
 
+- postx:
+    id: 2125889168727539742
+    account: nekiband_jp
+    label: Day lineup
+    published-date: 2026-11-26
+    text: |-
+      【日割り解禁🔥】
+      
+      「でらロックフェスティバル 2027」
+      @derarockfes
+      
+      
+      DAY1に出演決定💥
+      
+      🗓️2027/2/6(土)
+      🎪新栄/栄/大須エリアライブハウス15会場以上
+      ⏰開場 11:30 / 開演 12:00
+      ※出演時間・会場は後日発表。
+      
+      ▼チケット先着先行受付中🎫
+      https://w.pia.jp/t/derarockfes2027/
+      
+      #NEKI #でらロック
+    translation: |-
+      【Day Lineup Announced🔥】
+      
+      "DERA ROCK FESTIVAL 2027"
+      @derarockfes
+      
+      
+      Confirmed to perform on DAY 1💥
+      
+      🗓️2027/2/6 (Sat)
+      🎪Over 15 live houses in the Shinsakae / Sakae / Osu area
+      ⏰Doors 11:30 / Start 12:00
+      *Performance time and venue will be announced at a later date.
+      
+      ▼First-come, first-served advance tickets on sale now🎫
+      https://w.pia.jp/t/derarockfes2027/
+      
+      #NEKI #DeraRock
+    image:
+    - HYCs7XqaAAAeOyi
+    part-of:
+      show:
+        year: 2027
+        id: derarockfes
+
 - postximage:
     post: 2113559551735910879
     id: HVTeix7aUAAts6Q
@@ -58,6 +106,18 @@
         id: derarockfes
     part-of:
       postx: 2113559551735910879
+
+- postximage:
+    post: 2125889168727539742
+    id: HYCs7XqaAAAeOyi
+    index: 1
+    label: Day 1 poster
+    context:
+    - show:
+        year: 2027
+        id: derarockfes
+    part-of:
+      postx: 2125889168727539742
 
 - update:
     show:

@@ -19,6 +19,14 @@
             - multimediasubsection:
                 multimedia:
                 - youtubeshort: LufDNsyFJHI
+        - basicsection:
+            label: Recording
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postxvideo:
+                    post: 2095115612007838165
+                    video: 1
     - lyricsblock: '-'
     part-of:
       song: ratatat

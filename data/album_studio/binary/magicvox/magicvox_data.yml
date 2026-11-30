@@ -65,6 +65,20 @@
         - basicsection:
             label: Behind the scenes
             subsections:
+            - textsubsection:
+                multimedia:
+                  postxvideo:
+                    post: 2126966516809883679
+                    video: 1
+                lines:
+                - line:
+                  - text: 'The full behind-the-scenes video is available at NEK! fan club Nekimin:'
+                - line:
+                  - webitem:
+                      webpage:
+                        domain: neki.bitfan.id
+                        page: 473534
+                      text: behind-the-scene video - FC
             - multimediasubsection:
                 label: Videos
                 multimedia:
@@ -834,6 +848,48 @@
     part-of:
       song: magicvox
 
+- postx:
+    id: 2126966516809883679
+    account: nekiband_jp
+    label: Behind the scenes video
+    published-date: 2026-11-29
+    text: |-
+      【#ネキ民 MOVIE🎥】
+      
+      ファンクラブコンテンツ更新！
+      
+      "MAGiC VoX" Official Music Video
+      - BEHIND THE SCENES - 動画公開⚡️
+      
+      ▼ 動画本編はこちら✔️
+      https://neki.bitfan.id/contents/menu/166309
+      
+      ▼ FCへのご入会はこちら🤝
+      https://neki.bitfan.id/contents/menu/167052
+      
+      #NEKI
+    translation: |-
+      【#Nekimin MOVIE🎥】
+      
+      Fan club content updated!
+      
+      "MAGiC VoX" Official Music Video
+      - BEHIND THE SCENES - video released⚡️
+      
+      ▼ Watch the full video here✔️
+      https://neki.bitfan.id/contents/menu/166309
+      
+      ▼ Join the FC here🤝
+      https://neki.bitfan.id/contents/menu/167052
+      
+      #NEKI
+    video:
+    - 1
+    part-of:
+      postxvideo:
+        post: 2126966516809883679
+        video: 1
+
 - postximage:
     post: 2078434617183412469
     id: HNgT3SrbYAAPSg5
@@ -925,6 +981,16 @@
     id: 1
     label: Music Video teaser
     cover: 2113569072592179200/img/TOYh6p01xhxflMYq.jpg
+    context:
+    - song: magicvox
+    part-of:
+      song: magicvox
+
+- postxvideo:
+    post: 2126966516809883679
+    id: 1
+    label: Behind the scenes video
+    cover: 2126966408613593088/img/kI-Yn-OItE-PzrWV.jpg
     context:
     - song: magicvox
     part-of:
@@ -1070,6 +1136,15 @@
       song: magicvox
 
 - webpage:
+    domain: neki.bitfan.id
+    page: 473534
+    label: Behind the scenes video
+    published-date: 2026-11-29
+    url: 'https://neki.bitfan.id/contents/473534'
+    part-of:
+      song: magicvox
+
+- webpage:
     domain: skream.jp
     page: 2026.07.neki_magic_vox
     label: Article about the announcement
@@ -1100,6 +1175,15 @@
     id: eQVU_xJ-N2Q
     label: Music Video
     published-date: 2026-10-24
+    context:
+    - song: magicvox
+    part-of:
+      song: magicvox
+
+- youtubeshort:
+    id: g6h89U17Nzs
+    label: Behind the scenes
+    published-date: 2026-11-29
     context:
     - song: magicvox
     part-of:

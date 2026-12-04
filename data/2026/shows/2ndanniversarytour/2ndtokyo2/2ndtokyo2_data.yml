@@ -29,6 +29,9 @@
                 - youtubeshort: i-7s2xSjHCc
             - multimediasubsection:
                 multimedia:
+                - youtubevideo: ohqmoL_xRek
+            - multimediasubsection:
+                multimedia:
                 - postxvideo:
                     post: 2055289061741654151
                     video: 01
@@ -1723,6 +1726,60 @@
         post: 2055289061741654151
         video: 01
 
+- postx:
+    id: 2128821984465494020
+    account: nekiband_jp
+    label: Live video announcement
+    published-date: 2026-12-04
+    text: |-
+      …ıııı||ı|⚡️ COMING SOON ⚡️ı||ıı|ııı…
+      
+      "NEK! 2nd ANNIVERSARY LIVE TOUR 2026"
+      渋谷クラブクアトロ公演より
+      
+      明日12/5(土) 21:00~
+      「Scrap Book」Official Live Video
+      YouTubeにてプレミア公開決定🎥💫
+      
+      公開時はメンバーもチャットに参加！
+      ぜひリアルタイムでお楽しみください🍿
+      
+      ▼プレミア公開リンクはこちら✔️
+      https://youtu.be/ohqmoL_xRek
+      
+      ▼『NEK! LIVE TOUR 2027』
+      チケット先行受付中🎫
+      https://l-tike.com/nekiband/
+      
+      #NEKI
+    translation: |-
+      …ıııı||ı|⚡️ COMING SOON ⚡️ı||ıı|ııı…
+      
+      From the "NEK! 2nd ANNIVERSARY LIVE TOUR 2026"
+      Shibuya CLUB QUATTRO performance
+      
+      Tomorrow 12/5 (Sat) 21:00~
+      "Scrap Book" Official Live Video
+      YouTube Premiere confirmed🎥💫
+      
+      The members will also join the chat during the premiere!
+      Please enjoy it in real time🍿
+      
+      ▼Premiere link here✔️
+      https://youtu.be/ohqmoL_xRek
+      
+      ▼『NEK! LIVE TOUR 2027』
+      Pre-sale tickets now available🎫
+      https://l-tike.com/nekiband/
+      
+      #NEKI
+    video:
+    - 1
+    part-of:
+      postxvideo:
+        post: 2128821984465494020
+        video: 1
+
 - postximage:
     post: 2048209227500704080
     id: HGyruHsakAAhB8V
@@ -2028,6 +2085,21 @@
     - show:
         year: 2026
         id: 2ndtokyo2
+    part-of:
+      show:
+        year: 2026
+        id: 2ndtokyo2
+
+- postxvideo:
+    post: 2128821984465494020
+    id: 1
+    label: Teaser
+    cover: 2128821278761275392/img/jSfvdeP4AitIKcrM.jpg
+    context:
+    - show:
+        year: 2026
+        id: 2ndtokyo2
+    - song: scrapbook
     part-of:
       show:
         year: 2026
@@ -2636,6 +2708,20 @@
         id: 2ndtokyo2
 
 - youtubeshort:
+    id: lj1wgb-EOGw
+    label: Teaser
+    published-date: 2026-12-04
+    context:
+    - show:
+        year: 2026
+        id: 2ndtokyo2
+    - song: scrapbook
+    part-of:
+      show:
+        year: 2026
+        id: 2ndtokyo2
+
+- youtubeshort:
     id: mjhtvocwLGw
     label: RECORVERY_LOG_05
     published-date: 2026-04-26
@@ -2658,6 +2744,20 @@
         year: 2026
         id: 2ndtokyo2
     - song: getover
+    part-of:
+      show:
+        year: 2026
+        id: 2ndtokyo2
+
+- youtubevideo:
+    id: ohqmoL_xRek
+    label: Official Live Video
+    published-date: 2026-12-05
+    context:
+    - show:
+        year: 2026
+        id: 2ndtokyo2
+    - song: scrapbook
     part-of:
       show:
         year: 2026

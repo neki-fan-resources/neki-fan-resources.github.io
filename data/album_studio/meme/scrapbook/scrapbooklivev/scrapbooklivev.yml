@@ -1,0 +1,13 @@
+multimedia-event:
+  id: scrapbooklivev
+  cover-image:
+    localimage:
+      multimedia-event: scrapbooklivev
+      id: livevcover
+  youtubevideo: ohqmoL_xRek
+  parent:
+    song: scrapbook
+  categories:
+  - video
+  part-of:
+    song: scrapbook

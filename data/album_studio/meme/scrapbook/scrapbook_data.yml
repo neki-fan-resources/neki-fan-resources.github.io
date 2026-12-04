@@ -9,6 +9,7 @@
             subsections:
             - multimediasubsection:
                 multimedia:
+                - youtubevideo: ohqmoL_xRek
                 - youtubevideo: PRszdbt0wdg
         - basicsection:
             label: Live, with original audio
@@ -89,6 +90,16 @@
                 - postximage:
                     post: 2015224197447135249
                     image: G_eDtlKXAAApShT
+    - basicblock:
+        id: livevideo
+        label: live video
+        sections:
+        - basicsection:
+            label: Live Video
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - youtubevideo: ohqmoL_xRek
     - basicblock:
         id: community
         label: Community

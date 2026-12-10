@@ -2625,6 +2625,20 @@
         image: HG1GVlBagAEBAI5
 
 - youtubeshort:
+    id: 3DZn-BRA3Mk
+    label: Live Video
+    published-date: 2026-12-07
+    context:
+    - show:
+        year: 2026
+        id: 2ndtokyo2
+    - song: scrapbook
+    part-of:
+      show:
+        year: 2026
+        id: 2ndtokyo2
+
+- youtubeshort:
     id: 8eOjR4mQFXk
     label: RECOVERY_LOG_04
     published-date: 2026-04-25
@@ -2660,6 +2674,20 @@
     - show:
         year: 2026
         id: 2ndtokyo2
+    part-of:
+      show:
+        year: 2026
+        id: 2ndtokyo2
+
+- youtubeshort:
+    id: bPD3nya4tQY
+    label: Live Video
+    published-date: 2026-12-05
+    context:
+    - show:
+        year: 2026
+        id: 2ndtokyo2
+    - song: scrapbook
     part-of:
       show:
         year: 2026
@@ -2730,6 +2758,20 @@
         year: 2026
         id: 2ndtokyo2
     - song: zerosum
+    part-of:
+      show:
+        year: 2026
+        id: 2ndtokyo2
+
+- youtubeshort:
+    id: mnEja-_PQro
+    label: Live Video
+    published-date: 2026-12-06
+    context:
+    - show:
+        year: 2026
+        id: 2ndtokyo2
+    - song: scrapbook
     part-of:
       show:
         year: 2026

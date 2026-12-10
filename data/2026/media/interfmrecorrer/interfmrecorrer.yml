@@ -1,0 +1,27 @@
+mediaaudio:
+  year: 2026
+  id: interfmrecorrer
+  cover-image:
+    webimage:
+      domain: jfn-pods.com
+      page: 300004982
+      id: cover
+  radio: interfm
+  show: レコレール
+  designation: radio show
+  member:
+  - Hika
+  - Natsu
+  published-date: 2026-12-10
+  host: 鬼頭由芽 (Yume Kitō)
+  program: 'https://jfn-pods.com/program/300004982/article/YbzmavKv5Q'
+  webpage: 'https://jfn-pods.com/program/300004982'
+  part-of:
+    group:
+      id: media
+      group: 2026
+  multimedia:
+    main:
+      postximage:
+        post: 2130916212691628331
+        image: HZKI3yCa4AAb-zh

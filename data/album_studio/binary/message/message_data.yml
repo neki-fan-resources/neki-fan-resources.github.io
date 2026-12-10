@@ -6,6 +6,13 @@
         label: main
         sections:
         - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postxvideo:
+                    post: 2129547702585418162
+                    video: 1
+        - basicsection:
             label: Recording
             subsections:
             - multimediasubsection:

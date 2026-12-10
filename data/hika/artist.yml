@@ -613,6 +613,66 @@
         id: artist
         group: hika
 
+- postx:
+    id: 2129547702585418162
+    account: 46_hikaa
+    label: Playing message
+    published-date: 2026-12-06
+    text: |-
+      いつか思い出になる今日を大切にしたい。
+      
+      #message #neki #弾き語り
+    translation: |-
+      I want to cherish today, which will one day become a memory.
+      
+      #message #neki #AcousticCover
+    video:
+    - 1
+    part-of:
+      postxvideo:
+        post: 2129547702585418162
+        video: 1
+
+- postx:
+    id: 2129925560042455103
+    account: 46_hikaa
+    label: Playing Reigen Girl
+    published-date: 2026-12-07
+    text: |-
+      弾き語りしてみたよぉ
+      
+      #令現少女 #neki
+    translation: |-
+      Tried doing an acoustic cover~
+      
+      #ReigenShoujo #neki
+    video:
+    - 1
+    part-of:
+      postxvideo:
+        post: 2129925560042455103
+        video: 1
+
+- postx:
+    id: 2130243950967706098
+    account: 46_hikaa
+    label: Playing Reigen Girl
+    published-date: 2026-12-08
+    text: |-
+      今回は2Aから歌ってみたよぉ💭
+      
+      #令現少女 #弾き語り #neki
+    translation: |-
+      This time I tried singing from the second verse💭
+      
+      #ReigenShoujo #AcousticCover #neki
+    video:
+    - 1
+    part-of:
+      postxvideo:
+        post: 2130243950967706098
+        video: 1
+
 - postximage:
     post: 2006379318264651995
     id: G9gXWORaAAAsPN8
@@ -702,4 +762,43 @@
         id: memetowershibuya
     part-of:
       postx: 1996461176130351354
+
+- postxvideo:
+    post: 2129547702585418162
+    id: 1
+    label: Acoustic
+    info: Hika
+    cover: 2129547650882236417/img/bNm2IvdQUy7sCxs5.jpg
+    context:
+    - song: message
+    part-of:
+      group:
+        id: artist
+        group: hika
+
+- postxvideo:
+    post: 2129925560042455103
+    id: 1
+    label: 'Acoustic '
+    info: Hika
+    cover: 2129925524944523264/img/XXPz6UoXLYsYgJQ0.jpg
+    context:
+    - song: reigengirl
+    part-of:
+      group:
+        id: artist
+        group: hika
+
+- postxvideo:
+    post: 2130243950967706098
+    id: 1
+    label: Acoustic
+    info: Hika
+    cover: 2130243881799487488/img/qZ5vD20gKksklqsB.jpg
+    context:
+    - song: reigengirl
+    part-of:
+      group:
+        id: artist
+        group: hika
 

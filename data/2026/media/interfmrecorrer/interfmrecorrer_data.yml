@@ -1,0 +1,125 @@
+- display:
+    media:
+      year: 2026
+      id: interfmrecorrer
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            label: In studio
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2130916212691628331
+                    image: HZKI3yCa4AAb-zh
+    part-of:
+      media:
+        year: 2026
+        id: interfmrecorrer
+
+- postx:
+    id: 2130916212691628331
+    account: recorrer_jfn
+    label: Brought to you
+    published-date: 2026-12-10
+    text: |-
+      12/10(木) 🤝レコレール・ミーツ
+      スラングロックバンド NEK! の 
+      #Hika さん #Natsu さんとお届けしました！
+      
+      💿メジャー3rdシングル「GOLD」を12/16(水)に発売！
+      
+      【お知らせ】
+      2027年1月から『NEK! LIVE TOUR 2027』を開催！
+      
+      最後にお届けしたのは
+      🎵 MAGiC VoX ／NEK!
+      
+      ↓ NEK!の詳しい情報はこちら！↓
+      https://neki.bitfan.id
+      
+      #レコレール #鬼頭由芽
+      #NEKI 
+      @nekiband_jp
+      
+      @46_hikaa @natsu08_guitar
+    translation: |-
+      12/10 (Thu) 🤝Recorrer Meets
+      Brought to you with #Hika and #Natsu
+      from the slang rock band NEK!
+      
+      💿Major 3rd Single "GOLD" releasing on 12/16 (Wed)!
+      
+      [Announcement]
+      "NEK! LIVE TOUR 2027" will be held starting January 2027!
+      
+      The final track we played was
+      🎵 MAGiC VoX / NEK!
+      
+      ↓ Check here for more info on NEK! ↓
+      https://neki.bitfan.id
+      
+      #Recorrer #YumeKito
+      #NEKI 
+      @nekiband_jp
+      @46_hikaa @natsu08_guitar
+    image:
+    - HZKI3yCa4AAb-zh
+    part-of:
+      media:
+        year: 2026
+        id: interfmrecorrer
+
+- postximage:
+    post: 2130916212691628331
+    id: HZKI3yCa4AAb-zh
+    index: 1
+    label: In studio
+    context:
+    - media:
+        year: 2026
+        id: interfmrecorrer
+    part-of:
+      postx: 2130916212691628331
+
+- update:
+    media:
+      year: 2026
+      id: interfmrecorrer
+    date: 2026-12-10
+    text:
+    - Added the appearance
+    part-of:
+      media:
+        year: 2026
+        id: interfmrecorrer
+
+- webimage:
+    domain: jfn-pods.com
+    page: 300004982
+    id: cover
+    label: Cover
+    published-date: 2026-12-10
+    url: 'https://jfn-pods.com/image/IBOtXdWAgqLr8b6Rs-sHPRfqmH8XiiND.avif?w=800'
+    local-copy: true
+    part-of:
+      webpage:
+        domain: jfn-pods.com
+        page: 300004982
+
+- webpage:
+    domain: jfn-pods.com
+    page: 300004982
+    label: Show page
+    published-date: 2026-12-10
+    url: 'https://jfn-pods.com/program/300004982'
+    image:
+    - cover
+    part-of:
+      media:
+        year: 2026
+        id: interfmrecorrer
+

@@ -1,0 +1,98 @@
+- display:
+    media:
+      year: 2026
+      id: utatentop5
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - youtubevideo: GMBykzajx4Q
+    part-of:
+      media:
+        year: 2026
+        id: utatentop5
+
+- postx:
+    id: 2132415617483616454
+    account: nekiband_jp
+    label: Announcement
+    published-date: 2026-12-14
+    text: |-
+      【NEWS📣】
+      
+      UtaTen編集部 Pick up!
+      
+      2026年12月版
+      UtaTenが注目するアーティスト5選
+      
+      NEK!を選出いただきました🎉
+      
+      コメント動画公開中🎥
+      ぜひご覧ください！
+      
+      https://utaten.com/specialArticle/index/10490
+      
+      #NEKI
+    translation: |-
+      【NEWS📣】
+      
+      UtaTen Editorial Team Pick up!
+      
+      December 2026 Edition
+      5 Artists to Watch Selected by UtaTen
+      
+      NEK! has been selected🎉
+      
+      Comment video now out🎥
+      Please check it out!
+      
+      https://utaten.com/specialArticle/index/10490
+      
+      #NEKI
+    image:
+    - HZfTp-RbAAABmpa
+    part-of:
+      media:
+        year: 2026
+        id: utatentop5
+
+- postximage:
+    post: 2132415617483616454
+    id: HZfTp-RbAAABmpa
+    index: 1
+    label: Logo
+    local-copy: true
+    part-of:
+      postx: 2132415617483616454
+
+- update:
+    media:
+      year: 2026
+      id: utatentop5
+    date: 2026-12-16
+    text:
+    - Added the article
+    - Added the video comment
+    part-of:
+      media:
+        year: 2026
+        id: utatentop5
+
+- youtubevideo:
+    id: GMBykzajx4Q
+    label: Comment
+    published-date: 2026-12-11
+    context:
+    - media:
+        year: 2026
+        id: utatentop5
+    part-of:
+      media:
+        year: 2026
+        id: utatentop5
+

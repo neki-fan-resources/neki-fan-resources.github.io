@@ -1,0 +1,205 @@
+- display:
+    media:
+      year: 2026
+      id: billboardnekisaikikanami
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: billboard-japan.com
+                    page: special.5561
+                    id: top
+                - webimage:
+                    domain: billboard-japan.com
+                    page: special.5561
+                    id: 35
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: billboard-japan.com
+                    page: special.5561
+                    id: 107
+                - webimage:
+                    domain: billboard-japan.com
+                    page: special.5561
+                    id: 132
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: billboard-japan.com
+                    page: special.5561
+                    id: 111
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: billboard-japan.com
+                    page: special.5561
+                    id: 159
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: billboard-japan.com
+                    page: special.5561
+                    id: 94
+    part-of:
+      media:
+        year: 2026
+        id: billboardnekisaikikanami
+
+- update:
+    media:
+      year: 2026
+      id: billboardnekisaikikanami
+    date: 2026-12-16
+    text:
+    - Added the interview
+    part-of:
+      media:
+        year: 2026
+        id: billboardnekisaikikanami
+
+- webimage:
+    domain: billboard-japan.com
+    page: special.5561
+    id: 107
+    label: Interview
+    info: SAIKI & KANAMI (BAND-MAID)
+    published-date: 2026-12-16
+    url: 'https://www.billboard-japan.com/common/special/interview/261214_NEK_BM/img/0107.jpg'
+    context:
+    - media:
+        year: 2026
+        id: billboardnekisaikikanami
+    part-of:
+      webpage:
+        domain: billboard-japan.com
+        page: special.5561
+
+- webimage:
+    domain: billboard-japan.com
+    page: special.5561
+    id: 111
+    label: Interview
+    info: SAIKI & KANAMI (BAND-MAID)
+    published-date: 2026-12-16
+    url: 'https://www.billboard-japan.com/common/special/interview/261214_NEK_BM/img/0111tate.jpg'
+    context:
+    - media:
+        year: 2026
+        id: billboardnekisaikikanami
+    part-of:
+      webpage:
+        domain: billboard-japan.com
+        page: special.5561
+
+- webimage:
+    domain: billboard-japan.com
+    page: special.5561
+    id: 132
+    label: Interview
+    info: NEK!
+    published-date: 2026-12-16
+    url: 'https://www.billboard-japan.com/common/special/interview/261214_NEK_BM/img/0132.jpg'
+    context:
+    - media:
+        year: 2026
+        id: billboardnekisaikikanami
+    part-of:
+      webpage:
+        domain: billboard-japan.com
+        page: special.5561
+
+- webimage:
+    domain: billboard-japan.com
+    page: special.5561
+    id: 159
+    label: Interview
+    info: NEK!
+    published-date: 2026-12-16
+    url: 'https://www.billboard-japan.com/common/special/interview/261214_NEK_BM/img/0159.jpg'
+    context:
+    - media:
+        year: 2026
+        id: billboardnekisaikikanami
+    part-of:
+      webpage:
+        domain: billboard-japan.com
+        page: special.5561
+
+- webimage:
+    domain: billboard-japan.com
+    page: special.5561
+    id: 35
+    label: Interview
+    info: SAIKI & KANAMI (BAND-MAID), NEK!
+    published-date: 2026-12-16
+    url: 'https://www.billboard-japan.com/common/special/interview/261214_NEK_BM/img/0035.jpg'
+    context:
+    - media:
+        year: 2026
+        id: billboardnekisaikikanami
+    part-of:
+      webpage:
+        domain: billboard-japan.com
+        page: special.5561
+
+- webimage:
+    domain: billboard-japan.com
+    page: special.5561
+    id: 94
+    label: Interview
+    info: NEK!, SAIKI & KANAMI (BAND-MAID)
+    published-date: 2026-12-16
+    url: 'https://www.billboard-japan.com/common/special/interview/261214_NEK_BM/img/0094.jpg'
+    context:
+    - media:
+        year: 2026
+        id: billboardnekisaikikanami
+    part-of:
+      webpage:
+        domain: billboard-japan.com
+        page: special.5561
+
+- webimage:
+    domain: billboard-japan.com
+    page: special.5561
+    id: top
+    label: Interview
+    info: NEK!, SAIKI & KANAMI (BAND-MAID)
+    published-date: 2026-12-16
+    url: 'https://www.billboard-japan.com/common/special/interview/261214_NEK_BM/img/top.jpg'
+    local-copy: true
+    context:
+    - media:
+        year: 2026
+        id: billboardnekisaikikanami
+    part-of:
+      webpage:
+        domain: billboard-japan.com
+        page: special.5561
+
+- webpage:
+    domain: billboard-japan.com
+    page: special.5561
+    label: Interview
+    published-date: 2026-12-16
+    url: 'https://www.billboard-japan.com/special/detail/5561'
+    image:
+    - top
+    - 35
+    - 94
+    - 107
+    - 111
+    - 132
+    - 159
+    part-of:
+      media:
+        year: 2026
+        id: billboardnekisaikikanami
+

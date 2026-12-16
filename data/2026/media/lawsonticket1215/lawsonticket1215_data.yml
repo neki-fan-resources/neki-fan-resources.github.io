@@ -1,0 +1,126 @@
+- display:
+    media:
+      year: 2026
+      id: lawsonticket1215
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2132788222019485799
+                    image: HZkttccb0AA6EEh
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2133147092168429860
+                    image: HZp1-O4bAAEsxLl
+    part-of:
+      media:
+        year: 2026
+        id: lawsonticket1215
+
+- postx:
+    id: 2132788222019485799
+    account: nekiband_jp
+    label: Annoucement
+    published-date: 2026-12-15
+    text: |-
+      【MAGAZINE📘】
+      
+      「月刊ローチケ」
+      
+      NEK!のインタビュー記事が掲載📚
+      
+      本日12/15(火)より全国のローソン、HMV、ミニストップ等で配布開始！
+      
+      ぜひゲットしてください🆓
+      
+      ▼月刊ローチケ詳細✔️
+      https://l-tike.com/loppi/
+      
+      ▼インタビューはWEBからもお読みいただけます✔️
+      https://l-tike.com/concert/feature/neki/26121500/
+      
+      #NEKI
+    translation: |-
+      【MAGAZINE📘】
+      
+      "Gekkan L-Tike"
+      
+      An interview article with NEK! is featured📚
+      
+      Distribution starts today, 12/15 (Tue), at Lawson, HMV, Ministop, and other locations nationwide!
+      
+      Be sure to grab a copy🆓
+      
+      ▼Gekkan L-Tike Details✔️
+      https://l-tike.com/loppi/
+      
+      ▼You can also read the interview online✔️
+      https://l-tike.com/concert/feature/neki/26121500/
+      
+      #NEKI
+    image:
+    - HZkttccb0AA6EEh
+    part-of:
+      media:
+        year: 2026
+        id: lawsonticket1215
+
+- postx:
+    id: 2133147092168429860
+    account: 46_hikaa
+    label: Got it right away
+    published-date: 2026-12-16
+    text: |-
+      さっそくゲットしました！！！！
+    translation: |-
+      Got it right away!!!!
+    image:
+    - HZp1-O4bAAEsxLl
+    part-of:
+      postx: 2132788222019485799
+
+- postximage:
+    post: 2132788222019485799
+    id: HZkttccb0AA6EEh
+    index: 1
+    label: Cover
+    local-copy: true
+    context:
+    - media:
+        year: 2026
+        id: lawsonticket1215
+    part-of:
+      postx: 2132788222019485799
+
+- postximage:
+    post: 2133147092168429860
+    id: HZp1-O4bAAEsxLl
+    index: 1
+    label: In hand
+    info: Hika
+    context:
+    - media:
+        year: 2026
+        id: lawsonticket1215
+    part-of:
+      postx: 2133147092168429860
+
+- update:
+    media:
+      year: 2026
+      id: lawsonticket1215
+    date: 2026-12-16
+    text:
+    - Added the interview
+    part-of:
+      media:
+        year: 2026
+        id: lawsonticket1215
+

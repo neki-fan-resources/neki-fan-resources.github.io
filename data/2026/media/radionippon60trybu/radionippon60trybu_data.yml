@@ -1,0 +1,38 @@
+- update:
+    media:
+      year: 2026
+      id: radionippon60trybu
+    date: 2026-12-16
+    text:
+    - Added the appearance
+    part-of:
+      media:
+        year: 2026
+        id: radionippon60trybu
+
+- webimage:
+    domain: jorf.co.jp
+    page: 60trybu
+    id: banner
+    label: Banner
+    published-date: 2026-12-16
+    url: 'https://www.jorf.co.jp/wp-content/uploads/2026/11/1020_60TRY_730_310.jpg'
+    local-copy: true
+    part-of:
+      webpage:
+        domain: jorf.co.jp
+        page: 60trybu
+
+- webpage:
+    domain: jorf.co.jp
+    page: 60trybu
+    label: Show page
+    published-date: 2026-12-16
+    url: 'https://www.jorf.co.jp/?program=60trybu'
+    image:
+    - banner
+    part-of:
+      media:
+        year: 2026
+        id: radionippon60trybu
+

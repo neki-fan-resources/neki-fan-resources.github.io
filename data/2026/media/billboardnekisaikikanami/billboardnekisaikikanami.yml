@@ -1,0 +1,30 @@
+mediawritten:
+  year: 2026
+  id: billboardnekisaikikanami
+  cover-image:
+    webimage:
+      domain: billboard-japan.com
+      page: special.5561
+      id: top
+  publication: Billboard JAPAN
+  issue: <Interview> NEK! × SAIKI & KANAMI (BAND-MAID)
+  designation: Interview
+  member:
+  - NEK!
+  - SAIKI (BAND-MAID)
+  - KANAMI (BAND-MAID)
+  published-date: 2026-12-16
+  journalist: 岡本貴之 (Takayuki Okamoto)
+  article-page: 'https://www.billboard-japan.com/special/detail/5561'
+  part-of:
+    group:
+      id: media
+      group: 2026
+  categories:
+  - mainmedia
+  multimedia:
+    main:
+      webimage:
+        domain: billboard-japan.com
+        page: special.5561
+        id: 35

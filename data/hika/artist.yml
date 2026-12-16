@@ -673,6 +673,20 @@
         post: 2130243950967706098
         video: 1
 
+- postx:
+    id: 2133138313884434853
+    account: 46_hikaa
+    label: listening to Masaharu Fukuyama
+    published-date: 2026-12-16
+    text: |-
+      いまね〜福山雅治さんを聴きながら長崎に向かっとるよ*⋆✈︎
+    translation: |-
+      Right now~ I'm heading to Nagasaki while listening to Masaharu Fukuyama-san*⋆✈︎
+    part-of:
+      group:
+        id: artist
+        group: hika
+
 - postximage:
     post: 2006379318264651995
     id: G9gXWORaAAAsPN8

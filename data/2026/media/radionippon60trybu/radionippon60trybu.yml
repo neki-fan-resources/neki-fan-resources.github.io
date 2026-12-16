@@ -1,0 +1,21 @@
+mediaaudio:
+  year: 2026
+  id: radionippon60trybu
+  cover-image:
+    webimage:
+      domain: jorf.co.jp
+      page: 60trybu
+      id: banner
+  radio: ラジオ日本
+  show: 60TRY部
+  designation: radio show
+  member:
+  - Natsu
+  - Kanade
+  published-date: 2026-12-17
+  host: 土谷隼人, 笹原なな花
+  program: 'https://www.jorf.co.jp/?program=60trybu'
+  part-of:
+    group:
+      id: media
+      group: 2026

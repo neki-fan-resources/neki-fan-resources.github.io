@@ -23,6 +23,7 @@
                     video: 1
             - multimediasubsection:
                 multimedia:
+                - youtubeshort: 4sFodDtRNVM
                 - youtubeshort: En2JUMtx2uk
                 - youtubeshort: LufDNsyFJHI
                 - youtubeshort: 1hGUO_2vC24
@@ -1422,6 +1423,21 @@
         year: 2026
         id: debuttourtokyo
     - song: mute
+    part-of:
+      show:
+        year: 2026
+        id: debuttourtokyo
+
+- youtubeshort:
+    id: 4sFodDtRNVM
+    label: On stage
+    info: studio audio
+    published-date: 2026-12-13
+    context:
+    - show:
+        year: 2026
+        id: debuttourtokyo
+    - song: gimmick
     part-of:
       show:
         year: 2026

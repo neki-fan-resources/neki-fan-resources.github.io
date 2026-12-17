@@ -88,12 +88,18 @@
                   - newline: '-'
             - interviewsubsection:
                 lines:
-                - text: 下北沢で行われているLUPINUS ROCK FESTIVAL 2024にトップバッターで出場しました！！
-                  translation: We performed as the opening act at LUPINUS ROCK FESTIVAL 2024 in Shimokitazawa!!
-                - text: 公演後にはNEK!初の、人生初のビラ配りをしました😳<br>下北のライブハウスさんをたくさん巡ることができて楽しかったです！
-                  translation: After the show, I handed out flyers for the first time in my life—and the first time for NEK! 😳<br>It was fun being able to visit so many different live houses in Shimokita!
-                - text: 次回は3/20(木･祝)の<br>NEK!初単独フリーライブ@渋谷チェルシーホテル💪🏻🔥
-                  translation: 'Our next event is on 3/20 (Thursday, Holiday):<br>NEK! First Solo Free Live @ Shibuya Chelsea Hotel 💪🏻🔥'
+                - text: |-
+                    下北沢で行われているLUPINUS ROCK FESTIVAL 2024にトップバッターで出場しました！！
+                  translation: |-
+                    We performed as the opening act at LUPINUS ROCK FESTIVAL 2024 in Shimokitazawa!!
+                - text: |-
+                    公演後にはNEK!初の、人生初のビラ配りをしました😳<br>下北のライブハウスさんをたくさん巡ることができて楽しかったです！
+                  translation: |-
+                    After the show, I handed out flyers for the first time in my life—and the first time for NEK! 😳<br>It was fun being able to visit so many different live houses in Shimokita!
+                - text: |-
+                    次回は3/20(木･祝)の<br>NEK!初単独フリーライブ@渋谷チェルシーホテル💪🏻🔥
+                  translation: |-
+                    Our next event is on 3/20 (Thursday, Holiday):<br>NEK! First Solo Free Live @ Shibuya Chelsea Hotel 💪🏻🔥
     - basicblock:
         id: aftershow
         label: after the show

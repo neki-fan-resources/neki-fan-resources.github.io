@@ -119,14 +119,22 @@
                   - newline: '-'
             - interviewsubsection:
                 lines:
-                - text: Girl's UP!!! Vol.349に出演させていただきました！！
-                  translation: We performed at Girl's UP!!! Vol.349!!
-                - text: 中学のときからずっと憧れていた場所でNEK!の初ライブを迎えられて本当に胸熱でした。
-                  translation: It was a truly moving experience to have NEK!'s first live show at a place I have admired since middle school.
-                - text: お越しくださった皆さんありがとうございました🥰
-                  translation: Thank you to everyone who came🥰
-                - text: 明日のLUPINUS ROCK FESTIVAL 2024も楽しむぞ！！
-                  translation: I'm going to have fun at tomorrow's LUPINUS ROCK FESTIVAL 2024 too!!
+                - text: |-
+                    Girl's UP!!! Vol.349に出演させていただきました！！
+                  translation: |-
+                    We performed at Girl's UP!!! Vol.349!!
+                - text: |-
+                    中学のときからずっと憧れていた場所でNEK!の初ライブを迎えられて本当に胸熱でした。
+                  translation: |-
+                    It was a truly moving experience to have NEK!'s first live show at a place I have admired since middle school.
+                - text: |-
+                    お越しくださった皆さんありがとうございました🥰
+                  translation: |-
+                    Thank you to everyone who came🥰
+                - text: |-
+                    明日のLUPINUS ROCK FESTIVAL 2024も楽しむぞ！！
+                  translation: |-
+                    I'm going to have fun at tomorrow's LUPINUS ROCK FESTIVAL 2024 too!!
     part-of:
       show:
         year: 2024

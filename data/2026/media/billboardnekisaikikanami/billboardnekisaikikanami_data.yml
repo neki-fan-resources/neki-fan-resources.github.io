@@ -9,7 +9,23 @@
         sections:
         - basicsection:
             subsections:
+            - textsubsection:
+                multimedia:
+                  webimage:
+                    domain: billboard-japan.com
+                    page: special.5561
+                    id: 35
+                lines:
+                - line:
+                  - text: This interview was published online following the release of the song "GOLD".
+                - line:
+                  - text: NEK! and BAND-MAID's KANAMI and SAIKI talk about the creation of "GOLD", the first song written by BAND-MAID members for another artist.
+                  - newline: '-'
+                  - text: They cover the decision to write a song for NEK!, the hard work leading up to the recording, and the song's first performance as the opening act at BAND-MAID's two-day show at Nippon Budokan.
+                  - newline: '-'
+                  - text: The interview also looks at how the collaboration, including guidance on playing, vocals, and mindset, helped NEK! grow in confidence as a band and as people.
             - multimediasubsection:
+                label: Interview pictures
                 multimedia:
                 - webimage:
                     domain: billboard-japan.com
@@ -47,6 +63,392 @@
                     domain: billboard-japan.com
                     page: special.5561
                     id: 94
+    - basicblock:
+        id: translation
+        label: Translation
+        sections:
+        - basicsection:
+            subsections:
+            - textsubsection:
+                lines:
+                - line:
+                  - text: This interview was published online following the release of the song "GOLD", written and produced by KANAMI and SAIKI from BAND-MAID.
+                - line:
+                  - text: The translation was done using Google Gemini, with continuous interaction to check accuracy.
+        - basicsection:
+            label: Interview
+            subsections:
+            - interviewsubsection:
+                lines:
+                - text: |-
+                    4人組ガールズバンドNEK!が、2026年12月16日にデジタルシングル「GOLD」をリリースした。BAND-MAIDのメンバーにとって初の別アーティストへの提供楽曲であり、BAND-MAIDのワールドツアーファイナル、日本武道館お給仕（ライブ）2DAYSでも披露されていた同曲。NEK!の4人、そしてプロデュースを手掛けたSAIKI（Vo.）、KANAMI（Gt.）に、今回のコラボレーションのきっかけから制作過程までを語り合ってもらった。
+                  translation: |-
+                    The four-member all-girl band NEK! released their digital single "GOLD" on December 16, 2026. This song is the first provided to another artist by members of BAND-MAID, and it was also performed at BAND-MAID's world tour final, the 2-day Nippon Budokan okyuji (live show). We asked the four members of NEK!, along with SAIKI (Vo.) and KANAMI (Gt.) who handled the production, to talk together about this collaboration, from how it started to the production process.
+            - interviewsubsection:
+                label: A "first" stage for both. Looking back on the Budokan okyuji
+                lines:
+                - isinterviewer: true
+                  text: |-
+                    NEK!の皆さん、日本武道館お給仕2DAYSでのオープニングアクトはいかがでしたか。
+                  translation: |-
+                    Everyone in NEK!, how was being the opening act at the 2-day Nippon Budokan okyuji?
+                - participant: Kanade
+                  text: |-
+                    オープニングアクトとして立たせていただく機会を作ってくださって、本当に感謝の気持ちでいっぱいでした。2日間やってみて、特に1日目は、初めてライブ前に緊張して楽屋で泣いちゃうぐらいすごく緊張したんです。それで、お母さんにLINEをしてみたり（笑）。もう本当にいつもの自分じゃない感じでした。スケールの大きさに圧倒されたっていうのもあったんですけど、この2日間を乗り越えたおかげで、バンドとしてすごく成長できるきっかけにもなったので、本当に感謝でいっぱいです。
+                  translation: |-
+                    I was really filled with gratitude that you created the opportunity for us to appear as the opening act. Having done the two days, especially on the first day, I was so nervous before the live show that I cried in the dressing room for the first time. Because of that, I even sent a LINE message to my mom (laughs). I really felt like I wasn't my usual self at all. I was also overwhelmed by the large scale of it, but thanks to getting through these two days, it became a great opportunity for us to grow as a band, so I'm really filled with gratitude.
+                - isinterviewer: true
+                  text: |-
+                    BAND-MAIDのおふたりは、どんな思いでNEK!のライブを観ていたんですか。
+                  translation: |-
+                    What kind of feelings did the two of you from BAND-MAID have while watching NEK!'s live show?
+                - participant: KANAMI
+                  text: |-
+                    ステージ袖にふたりで並んで、祈り体勢で観てたよね？
+                  translation: |-
+                    We were lined up side by side at the side of the stage, watching in a praying pose, right?
+                - participant: SAIKI
+                  text: |-
+                    「GOLD」を1曲目にやることを知っていたので、「ぶちかませよ！」っていう気持ちと、「絶対大丈夫」っていう気持ちと、ご主人様お嬢様（BAND-MAIDのファンの総称）はあたたかいから、安心していつも通りのNEK!を見せればいいんだよ、という気持ちで観ていました。あと、曲の中でもキメの部分とか、「ここは頑張れ！」みたいなところがあったので、そういうポイントになるときにふたりで「どうかな!?」って見守って。
+                  translation: |-
+                    Since I knew they were going to play "GOLD" as their first song, I was watching with the feeling of "Go for it!" and "You'll definitely be fine," and also thinking that because our Masters and Princesses (the collective name for BAND-MAID fans) are warm, they could relax and just show their usual NEK! selves. Also, there were parts in the song like the kime (key accent) sections where we felt like, "Do your best here!" so when those points came up, the two of us watched over them thinking, "How will it go!?"
+                - participant: KANAMI
+                  text: |-
+                    （拍手しながら）「いけたー！　すごい！」みたいな。本当に4人が努力してきたのを見ていたから、その努力が実っている姿を目の当たりにしたら、ふたりですごくウルウルしちゃって。普通に「いいバンドだな」って、観客のひとりとして見つめてしまいました。
+                  translation: |-
+                    (while clapping) Like, "They did it! Amazing!" Because we had really seen how hard the four of them had worked, seeing their efforts pay off right in front of our eyes made both of us get really teary-eyed. I just naturally found myself watching them as a member of the audience, thinking, "What a good band."
+                - participant: Hika
+                  text: |-
+                    よかった……。ありがとうございます！
+                  translation: |-
+                    I'm so glad... Thank you!
+                - participant: SAIKI
+                  text: |-
+                    1日目は、緊張しているのは「もちろん、そうだよね」っていう気持ちで観ていたんですけど、2日目では空間をコントロールして、みんな空気に飲まれず自分たちのパフォーマンスができていて「1日でこれだけ変わるなら、もう未来は明るすぎるだろ！」って。もっともっといいバンドになるんだろうなと思いました。
+                  translation: |-
+                    On the first day, I watched them thinking, "Of course they're nervous," but on the second day, they controlled the space and were able to put on their own performance without being overwhelmed by the atmosphere, so I thought, "If they can change this much in one day, their future is way too bright!" I thought they are going to become an even better band.
+                - isinterviewer: true
+                  text: |-
+                    BAND-MAIDも5年越しの武道館お給仕の実現だったわけですけれども、終わってからバンド内でどんなことを話しましたか？
+                  translation: |-
+                    For BAND-MAID too, this was the realization of the Budokan okyuji after five years, so what did you talk about within the band after it finished?
+                - participant: SAIKI
+                  text: |-
+                    いや、武道館のことは特にまだ話していないですね。みんなすぐ切り替えて、レコーディングに入っているので。ツアーファイナルでは2026年のベストが出せたと思っているんですけど、「BAND-MAIDはこんなもんじゃないぞ」というか。2028年には15周年も待っていますし、今また新曲も作っているので、ここで止まらない！というのを引き続き皆さんに見せ続けたいなと思っていますね。武道館からまた私たちの歴史が始まると思っているので、初心を忘れずに精進して、修行して、2028年にまたかっこいい私たちを見せられたらなと思っています。
+                  translation: |-
+                    We haven't really talked about Budokan in particular yet. Because everyone shifted focus right away and went into recording. I think we were able to give our best of 2026 at the tour final, but it's like, "This isn't all there is to BAND-MAID." Our 15th anniversary is waiting in 2028, and we are also making new songs again right now, so I want to continue showing everyone that we won't stop here! I feel like our history is starting again from Budokan, so without forgetting our original mindset, we will work hard and train, and I hope we can show everyone a cool version of ourselves again in 2028.
+                - isinterviewer: true
+                  text: |-
+                    NEK!の皆さんはBAND-MAIDの武道館お給仕をどう感じましたか。
+                  translation: |-
+                    Everyone in NEK!, how did you feel about BAND-MAID's Budokan okyuji?
+                - participant: Natsu
+                  text: |-
+                    本当にかっこよくて……私たち4人が最初にスタジオに入って一緒に演奏したのがBAND-MAIDさんの曲なんですけど、そのときにもやった「Choose me」が演奏されたときには本当に、抑えきれないくらい泣いてしまって。本当に憧れ続けていたバンドを観て、武道館に立てたこともそうですし、楽曲提供をしてくださったことも夢だったんじゃないかな？みたいな瞬間が何度もありました。本当に幸せな時間でした。
+                  translation: |-
+                    It was really cool... When the four of us first went into a studio, what we played together was a BAND-MAID song, and when they performed "Choose me," which we also played at that time, I really cried so much I couldn't hold it back. Watching the band we have truly admired for so long, being able to stand at Budokan, and also having them provide a song for us—there were many moments where I thought, "Isn't this a dream?" It was a truly happy time.
+            - interviewsubsection:
+                label: For the first time, I thought, "I want to make a song for someone other than BAND-MAID"
+                lines:
+                - isinterviewer: true
+                  text: |-
+                    では「GOLD」の制作過程について詳しく聞かせてください。BAND-MAIDが楽曲を提供するのは初めてということですけども。
+                  translation: |-
+                    Now, please tell us in detail about the production process of "GOLD." This is the first time BAND-MAID has provided a song, right?
+                - participant: KANAMI
+                  text: |-
+                    そうなんです。今まで自分たちの曲を作ることしかできなかったというか、正直自分たちのことで必死だったっていうのもあるんですけど、NEK!のライブを観させていただく機会があって、すごく自分たちと重なったというか。13年前、私たちもこういうことがあったなとか、いろいろ思い出して心を打たれて。必死に音楽をやっていて、必死に音を出していて、「めっちゃいいじゃん」ってなったんですよ。
+                  translation: |-
+                    That's right. Up until now, we could only make our own songs, or rather, to be honest, we were also completely caught up with our own things. But we had the opportunity to watch NEK!'s live show, and I really saw ourselves in them, so to speak. I remembered various things like, "13 years ago, we went through things like this too," and I was deeply moved. They were playing music with everything they had and putting out their sound with everything they had, and I felt, "They're really good!"
+                - participant: SAIKI
+                  text: |-
+                    4月に渋谷CLUB QUATTROでやったライブ（【NEK! 2nd ANNIVERSARY LIVE TOUR 2026】ファイナル）を観たんだよね。
+                  translation: |-
+                    We watched the live show they did at Shibuya CLUB QUATTRO in April (the final of the NEK! 2nd ANNIVERSARY LIVE TOUR 2026), right?
+                - participant: KANAMI
+                  text: |-
+                    そうなんです。私もNEK!のことを応援したい、曲を書きたいと思って。それで、NEK!のディレクターさんに「NEK!の成長につながる何か協力をしたい」とお話しさせていただいたら、「むしろお願いしたかった」とおっしゃったので、「じゃあやりたいです！」と曲を作ることになったんです。
+                  translation: |-
+                    That's right. I thought, "I want to support NEK! too, I want to write a song for them." So, when I spoke to NEK!'s director and said, "I want to help in some way that leads to NEK!'s growth," they said, "Actually, we wanted to ask you," so I said, "Then I want to do it!" and it was decided that I would make a song.
+                - isinterviewer: true
+                  text: |-
+                    なるほど。依頼があったからじゃなく、そもそもNEK!に曲を書いてみたいという気持ちが最初だったんですね。
+                  translation: |-
+                    I see. It wasn't because there was a request, but rather the feeling of wanting to write a song for NEK! came first.
+                - participant: KANAMI
+                  text: |-
+                    うなんです。初めて、BAND-MAID以外に曲を作りたいと思いました。
+                  translation: |-
+                    That's right. For the first time, I thought I wanted to make a song for someone other than BAND-MAID.
+                - participant: NEK!
+                  text: |-
+                    ありがとうございます。
+                  translation: |-
+                    Thank you very much.
+                - participant: KANAMI
+                  text: |-
+                    最初に作った1曲目は、私の中のイメージのNEK!を作ったんです。あ、「GOLD」は2曲目なんです、実は。
+                  translation: |-
+                    For the first song I made, I created my image of NEK!. Oh, "GOLD" is actually the second song.
+                - participant: NEK!
+                  text: |-
+                    ええっ!?
+                  translation: |-
+                    What!?
+                - participant: KANAMI
+                  text: |-
+                    そっか、言ってなかったっけ？　1曲目を作って、「これが私のイメージのNEK!です」って、まずBAND-MAIDのディレクターさんに提出したんですね。そうしたら「提供するのであれば、『BAND-MAIDのKANAMIが書いた曲だ』というのが一発でわかるような方向にしたほうがいいと思う」とアドバイスをされて。それを受けて、私が書いた曲だっていうことが伝わることを意識して、書き直させていただきました。それをNEK!のディレクターさんにお送りして、「これで行きましょう！」となったんです。
+                  translation: |-
+                    Oh right, hadn't I told you? I made the first song and submitted it to BAND-MAID's director first, saying, "This is my image of NEK!." Then they gave me advice saying, "If you are going to provide a song, I think it would be better to go in a direction where people can tell right away that 'this is a song written by BAND-MAID's KANAMI.'" In response to that, I rewrote it while being conscious of conveying that it was a song I wrote. I sent that to NEK!'s director, and it was decided, "Let's go with this!"
+                - isinterviewer: true
+                  text: |-
+                    KANAMIさんが作曲、SAIKIさんが作詞という形でおふたりによるプロデュースになったのはなぜですか。
+                  translation: |-
+                    Why did it become a production by the two of you, with KANAMI composing the music and SAIKI writing the lyrics?
+                - participant: KANAMI
+                  text: |-
+                    実はもう3～4年くらい前から、SAIKIとふたりで「将来、BAND-MAID以外の曲を書いて提供してみたいよね」ってずっと話していたんです。だからすぐSAIKIに、「NEK!に楽曲提供したいんだけど、一緒にやってくれる？」と言って。あと、BAND-MAIDで最初に楽曲のOKをもらうのはSAIKIだったりするので、やっぱりSAIKIがいないと不安で。
+                  translation: |-
+                    Actually, since about 3 to 4 years ago, SAIKI and I had always been talking together, saying, "In the future, we'd like to try writing and providing songs outside of BAND-MAID, wouldn't we?" So I immediately said to SAIKI, "I want to provide a song for NEK!, will you do it with me?" Also, in BAND-MAID, SAIKI is the one who gives the first OK on songs, so I really feel uneasy if SAIKI isn't there.
+            - interviewsubsection:
+                label: From the "time stopped" surprise announcement to intensive training and recording
+                lines:
+                - isinterviewer: true
+                  text: |-
+                    楽曲提供および武道館でのオープニングアクトがNEK!の4人に直接伝えられたのは、今年5月におこなわれたBAND-MAIDのZepp Haneda公演でした。聞いたときはどう思いましたか？
+                  translation: |-
+                    It was at BAND-MAID's Zepp Haneda show held in May this year that the four members of NEK! were told directly about receiving a song and the opening act at Budokan. What did you think when you heard it?
+                - participant: Kanade
+                  text: |-
+                    もう信じられなさすぎて、後ろにあったドアノブに腰を打ったんですよ（笑）。足に力が入らなくなって、崩れ落ちて。そのとき、私は個人的には自信がなかった時期だったので「私たちでいいのかな」みたいな。でも直接「（武道館のオープニングアクトを）お願いします」って言ってくださったので、これはやらなきゃなと腹をくくりました。
+                  translation: |-
+                    I couldn't believe it so much that I hit my lower back on the doorknob behind me (laughs). The strength left my legs, and I collapsed. At that time, personally, I was going through a period where I lacked confidence, so it was like, "Is it okay for it to be us?" But because they directly said, "Please do (the Budokan opening act)," I made up my mind that we had to do this.
+                - participant: Natsu
+                  text: |-
+                    武道館に立つことも、KANAMIさんとSAIKIさんから楽曲提供していただいた曲を演奏できるのかもちょっと不安だったんですけど、最後にHikaが「やります、やらせてください」っていう一言を言ってくれたときに、私もやろうっていう気持ちになりました。
+                  translation: |-
+                    I was a little worried about standing at Budokan and also about whether we could play the song provided by KANAMI-san and SAIKI-san, but in the end, when Hika said the words, "We'll do it, please let us do it," I also felt, "Let's do it."
+                - participant: Cocoro
+                  text: |-
+                    そんな直々にオファーをいただいたら、もうやるしかないし、「はい」って言う以外ないですよね。
+                  translation: |-
+                    If we receive such a direct offer, we just have to do it, and there's nothing to do other than say "Yes," right?
+                - participant: Hika
+                  text: |-
+                    「どうしようかな、できるのかな」みたいな気持ちはあったんですけど、でもこの大きなチャンスをいただいたからには、掴み取るしかないと思って。そこから6月ぐらいに曲をいただいて、1か月ぐらい練習する期間をいただいたんです。
+                  translation: |-
+                    I had feelings like, "What should we do, can we do it?" but since we were given this big chance, I thought we had no choice but to grab it. From there, we received the song around June, and we were given about a month to practice.
+                - participant: KANAMI
+                  text: |-
+                    リハーサルも1回観させてもらって、直接楽曲のアドバイスをさせていただきました。BAND-MAIDの場合は、私の作った曲を各メンバーに渡して「自由にアレンジしていいよ」っていうスタイルなんですけど、NEK!ちゃんにも、やっぱりNEK!の曲だから、アレンジして全然大丈夫という前提でお渡しさせていただいて。でもみんな、「フレーズを変えちゃダメかもしれない」とかがきっとすごくあって、一生懸命なるべくデモをコピーしようと頑張ってくれていました。
+                  translation: |-
+                    I also got to watch one rehearsal, and gave advice on the song directly. In BAND-MAID's case, our style is that I hand the song I made to each member and say, "You can arrange it freely," so for NEK!-chan as well, since it's NEK!'s song after all, I handed it to them with the understanding that it was completely fine to arrange it. But everyone probably really felt things like, "Maybe we shouldn't change the phrases," and they were working very hard to try to copy the demo as much as possible.
+                - text: |-
+                    ただ、やっぱりプレイヤーは手癖があるんですよね。Cocoroは、「このフレーズ、こっちにこう叩くアレンジにしても大丈夫ですか？」とかを動画で共有してくれたり、Natsuもレコーディングするときに「私の手癖はこっちだから、こういってもいいですか？」とか、自分でアレンジしたのを提示してくれて。「もちろんそのアレンジでいいよ！」と進めてもらいました。「GOLD」は「きっとこれをみんなができるようになったら、もう一歩成長できる」という、結構難しいけど、NEK!が努力して練習すればできるレベルのところを提示させてもらっていて。でもみんな、思った以上に仕上げてきてくれて、すごく感動しました。
+                  translation: |-
+                    However, musicians do have their own playing habits. Cocoro shared things in a video like, "Is it okay to arrange this phrase so I hit it like this instead?" and Natsu also, during recording, showed me her own arrangement, saying, "My playing habit is like this, so is it okay if I play it this way?" I told them, "Of course that arrangement is fine!" and had them go ahead with it. For "GOLD," I presented something at a level that was quite difficult, yet doable if NEK! worked hard and practiced, thinking, "If everyone becomes able to play this, they can probably grow one step further." And everyone finished it even better than I expected, so I was really moved.
+                - text: |-
+                    ベースに関しては、BAND-MAIDでもベースのアレンジはMISA（Ba.）に頼っているから、今回もMISAにアレンジをお願いして、それをKanadeが再現してくれたんですけど、めちゃめちゃ再現率が高くて！　MISAも私もすごく感動しました。MISAからもKanadeにベースの“うねり指導”があったりして、ふたりで直接コンタクトを取りながらアレンジを詰めていってくれました。
+                  translation: |-
+                    Regarding the bass, in BAND-MAID too I rely on MISA (Ba.) for the bass arrangement, so this time as well I asked MISA to do the arrangement, and Kanade reproduced it—and the accuracy of the reproduction was really high! Both MISA and I were really moved. MISA also gave Kanade bass uneri (rolling groove) guidance, and the two of them contacted each other directly as they worked out the details of the arrangement.
+                - isinterviewer: true
+                  text: |-
+                    SAIKIさんは歌詞を書く上で、Hikaさんとやり取りもしたんですか？
+                  translation: |-
+                    SAIKI-san, did you also communicate with Hika-san when writing the lyrics?
+                - participant: SAIKI
+                  text: |-
+                    歌詞を書く前に、まずHikaの人となりを知りたいから一緒にごはんに行きました。そこで、どんな一人称を使う子なのかなとか、どういうことをバンドで歌いたいのかを聞かせてもらって。それでワンコーラスをまず送って、方向性が大丈夫っていうことだったので、フルコーラスを作った感じですね。
+                  translation: |-
+                    Before writing the lyrics, because I first wanted to know Hika's personality, we went for a meal together. There, I asked her things like what kind of first-person pronoun she uses and what kind of things she wants to sing about in the band. So I sent one chorus first, and since the direction was okay, that's how I made the full chorus.
+                - isinterviewer: true
+                  text: |-
+                    Hikaさんをどんなボーカリスト、どんな人物だと思って書いたのでしょう。
+                  translation: |-
+                    What kind of vocalist and what kind of person did you think of Hika-san as when writing it?
+                - participant: SAIKI
+                  text: |-
+                    まず「根性がある子だな」っていうのは話してみてわかったので、頑張れる子だろうという期待を込めて書きました。メロディに関しても、KANAMIが作ったものがあまりにもNEK!にはないメロディラインだったけど「絶対に歌えるようにするから安心してください」と伝えて。それと「NEK!はどうなりたいの？」とか、「将来どう考えているの？」といった話をしたんですけど、それを聞いたときには、まだ近い目標しかなかったんですよ。だから、もっともっと先のこと、叶うか叶わないかなんてのは自分で決めることだから、とりあえず「NEK!としてどうなりたいか」という目標をちゃんと決めるところからやってごらん、とも話しました。
+                  translation: |-
+                    First, from talking with her, I could tell, "She has determination," so I wrote it with the expectation that she's someone who can work hard. Regarding the melody too, what KANAMI made was a melody line completely unlike anything NEK! had, but I told her, "I'll definitely make it so you can sing it, so please don't worry." Also, we talked about things like, "What does NEK! want to become?" and "How are you thinking about the future?" and when I asked that, they only had short-term goals at that time. So I also told them that for things much further ahead, whether they come true or not is something you decide for yourself, so for now, try starting by properly deciding a goal for "what you want to become as NEK!."
+                - text: |-
+                    Hikaを筆頭に、みんながそういうことにもすぐ応えてくれるし、とにかくみんないい子なんです。大きくて、越えられないかもしれないっていうような壁にはまだまだぶち当たっていない状態かなとも感じました。だから、今後大きな壁にぶち当たっても、「GOLD」で“みんなが頑張った”事実があれば、これから先何があっても乗り越えていけるようにというメッセージも込めて、歌詞にさせてもらいました。
+                  translation: |-
+                    Led by Hika, everyone responds right away to things like that too, and anyway, they are all really nice. I also felt like they still hadn't hit a big wall that they might not be able to get over. So I also put a message into the lyrics so that even if they hit a big wall in the future, if they have the fact that "everyone worked hard" on "GOLD," they will be able to overcome whatever happens from here on out.
+                - text: |-
+                    本当にみんないい子だから、すごく……崇められているなってくらいみんな「ありがとうございます」とか言ってくれるけど（笑）、「私たちがトップに行く！」っていう強気なみんなも見てみたいのもあって、〈前代未聞の超新星〉とか〈頂点へ参ります〉とか、「絶対みんなはいけるから」っていうメッセージも込めました。とにかく、Hikaと話して、「この子はできる」って思ったから、この歌詞にしました。
+                  translation: |-
+                    Because everyone is really nice, they say things like "Thank you very much" so much that I feel like I'm being worshiped (laughs), but I also wanted to see a bold side of everyone, like "We're going to the top!", so I included lines like "unprecedented supernova" and "we're heading to the top," along with the message, "Everyone can definitely make it." Anyway, after talking with Hika, I thought, "She can do it," so I went with these lyrics.
+            - interviewsubsection:
+                label: With the equipment they admired and their seniors' teachings, a sound polished and finished
+                lines:
+                - isinterviewer: true
+                  text: |-
+                    メイキング映像が断片的に公開されていましたけど、パートごとにどうやってレコーディングが進んでいったのか教えてください。レコーディングは、順番でいくとドラムのCocoroさんからですか？
+                  translation: |-
+                    The making-of footage has been released in fragments, but please tell us how the recording progressed for each part. Going in order, did recording start with Cocoro-san on drums?
+                - participant: KANAMI
+                  text: |-
+                    そうですね。ライブを観させてもらって「Cocoroの課題ってここだよな」みたいなところがイメージとしてあったので、その課題点を練習して成長できる場にできたらいいなと思って、ドラムを作っていたんです。今回、ちょっと特殊なんですけど、動画共有をNEK!のメンバー全員にしてもらっていて。自分で叩いたり弾いたりした動画を送ってもらって、そこからフィードバックさせてもらっていました。それを観て「右足、左足のバランスが気になるよ」「じゃあ、次の動画までに頑張って改善してきます！」みたいなやり取りをさせてもらいました。そのやり取りを経て、みんなどんどん成長していきつつ、レコーディングに取り組めた気がしています。
+                  translation: |-
+                    That's right. When I got to watch their live show, I had a picture in mind, like, "These are Cocoro's challenges," so I made the drum part thinking it would be nice if it could be a place where she could practice those challenges and grow. It was a little unusual this time, but I had all the members of NEK! share videos with me. I had them send me videos of themselves drumming or playing, and I gave feedback based on those. I watched them and we had exchanges like, "I'm concerned about the balance between your right foot and left foot," and "Okay, I'll work hard to improve it by the next video!" Through those exchanges, I feel like everyone was able to work on the recording while steadily growing.
+                - participant: Kanade
+                  text: |-
+                    私はレコーディング前にMISAさんにフィードバックをいただいていたんですけど、本当に、私の苦手なことしか詰まっていないんです（笑）。この曲にはピックとスラップの切り替えがたくさん入っていて、MISAさんはそれがすごく上手なんですけど、私はそれが奏法の中で一番苦手だったんです。それでフィードバックをいただいたときに、スラップとピックのスムーズな切り替え方の動画を送ってくださって、それを観て練習しました。他にも、細かいニュアンスの指導をたくさんいただいて。おかげでレコーディングも、自信はそんなになかったんですけど……。
+                  translation: |-
+                    Before recording, I received feedback from MISA-san, and (the song) is really packed only with things I'm not good at (laughs). This song has a lot of switching between pick and slap, and MISA-san is really good at that, but among playing techniques, that was the one I struggled with the most. So when I received feedback, she sent me a video showing how to smoothly switch between slap and pick, and I watched that and practiced. In addition to that, I also received a lot of guidance on fine nuances. Thanks to that, during the recording too, I didn't have that much confidence, though...
+                - participant: KANAMI
+                  text: |-
+                    堂々たる演奏でしたよ。
+                  translation: |-
+                    It was a confident performance.
+                - participant: Kanade
+                  text: |-
+                    本当ですか？　ありがとうございます。MISAさんのおかげです。
+                  translation: |-
+                    Really? Thank you very much. It's thanks to MISA-san.
+                - participant: KANAMI
+                  text: |-
+                    ちょっと補足させてもらうと、今回あくまでも“プロデュース”だったので、KanadeはMISAのボードを使ってレコーディングしたんですよ。MISAのボードを「借りるよ～」って持ってきて（笑）、Kanadeと「これどうかな？」って話しながら音色を作っていったりしました。CocoroにはAKANEのドラムセットを借りてきて使っていて。HikaとNatsuのギターも私の機材を使ってもらっています。だから音色に関しては、BAND-MAIDサウンドがその機材からも出ているんじゃないかなって思います。
+                  translation: |-
+                    To add a little extra information, since this time it was strictly a "production," Kanade recorded using MISA's pedalboard. I brought MISA's pedalboard saying, "I'm borrowing this~" (laughs), and created the tone while talking with Kanade like, "How about this?" For Cocoro, I borrowed AKANE's drum set for her to use. For Hika and Natsu's guitars too, I had them use my equipment. So regarding the tone, I think the BAND-MAID sound is probably coming from that equipment too.
+                - participant: Cocoro
+                  text: |-
+                    ライブでずっと観ていたドラムセットを使わせていただくっていうことで、もう本当に傷ひとつつけられないというか（笑）。そんな緊張感もありました。でも、AKANEさんの音が出せる楽器だから、その音を出せるように頑張ろう！と挑ませてもらいました。
+                  translation: |-
+                    Since I was getting to use the drum set that I had always watched at live shows, it was like I really couldn't put even a single scratch on it (laughs). There was that kind of tension too. But because it's an instrument that can produce AKANE-san's sound, I approached it thinking, "I'll do my best to produce that sound!"
+                - participant: KANAMI
+                  text: |-
+                    Hikaがすごかったのが、最初のリハーサルを観に行ったときに「ブリッジミュートが苦手なんです」って言っていて。見たら「苦手だね、確かに」みたいな感じだったんですけど、レコーディングまでに完璧に仕上げてきていて。「あれ？　あのときできなかったのがこんなにできるようになったの？」って、私はすごく感動しました。
+                  translation: |-
+                    What was amazing about Hika is that when I went to watch the first rehearsal, she said, "I'm not good at palm muting." When I watched, it was like, "You're right, you're not good at it," but by the recording, she had perfected it. I was really moved, thinking, "Wait? You can now do what you couldn't do back then this well?"
+                - participant: Hika
+                  text: |-
+                    普段よりももっと練習しましたし、それからもっと練習するようになりました。
+                  translation: |-
+                    I practiced even more than usual, and after that, I started practicing even more.
+                - participant: Natsu
+                  text: |-
+                    Hikaが録り終わったのと同じ日に「バトンタッチだね」って言ってハグして、私のギターのレコーディングに入ったんです。KANAMIさんとはレコーディングが始まる前からたくさんやり取りさせていただいていたんですけど、まずフィードバックがめちゃめちゃ早いんですよ。それを見てこちらもすぐにまた送って、みたいなやり取りをして、レコーディングに臨みました。「こういう練習法をしたらいいよ」とか、「このフレーズはここを感じて取ってほしい」とかすごく細かく伝えてくださって、今でもそのLINEを見返すぐらいなんです。
+                  translation: |-
+                    On the same day Hika finished recording, we said, "Passing the baton, huh," and hugged, and I went into my guitar recording. I had a lot of exchanges with KANAMI-san even before recording started, and first of all, her feedback is extremely fast. Seeing that, I would immediately send something back again too, and we had exchanges like that going into the recording. She explained things in great detail, like "You should try practicing this way," and "For this phrase, I want you to feel this part and capture it," so much that I still look back at those LINE messages even now.
+            - interviewsubsection:
+                label: SAIKI brought out Hika's new voice and self
+                lines:
+                - isinterviewer: true
+                  text: |-
+                    ボーカルのレコーディングでは、SAIKIさんはHikaさんにどんなディレクションをしたのでしょうか。
+                  translation: |-
+                    In the vocal recording, what kind of direction did SAIKI-san give Hika-san?
+                - participant: SAIKI
+                  text: |-
+                    まず、レコーディングするまでにスタジオに入って、ボイトレとまではいかないですけど、歌い方のコツを伝えたり。サビの高音部分、1発目に来る音が「絶対に出ないです～！」っていう感じだったので、「出ないことはないんだよ」って、まずは体の使い方から声の出し方を指導しました。レコーディング前にも、割と会っていて。
+                  translation: |-
+                    First, before recording, we went into the studio, and while it didn't go as far as vocal training, I passed on tips on how to sing. Because she was like, "I definitely can't hit it~!" about the very first note of the high-note part of the chorus, I told her, "It's not that you can't hit it," and first taught her how to produce her voice, starting from how to use her body. Even before the recording, we met fairly often.
+                - participant: Hika
+                  text: |-
+                    直接会って指導していただきました。
+                  translation: |-
+                    She met with me directly and gave me guidance.
+                - participant: SAIKI
+                  text: |-
+                    自宅にも来てもらって、そこで体のほぐし方とか、「ここ（の筋肉）が固いと声が出るものも出ない」っていうのを教えて、まず“歌える体”に育てさせてもらって。ストレッチの順番とか、歌うための筋トレを続けてもらったりして。そこから歌うときの意識として、「こうやって力を入れるんだよ」みたいなのを教えたりしました。それで、会うごとにチェックして、「まだできてない」とか「ここはできるようになったね」とかも、口酸っぱく言わせてもらいました。
+                  translation: |-
+                    I also had her come to my home, and there I taught her things like how to loosen up her body and "if the muscles here are stiff, a voice that could come out won't come out," first building up a "body that can sing." I also had her keep up the order of stretches and strength training for singing. From there, as something to be conscious of when singing, I taught her things like, "You put strength in like this." Then, every time we met, I checked, and I repeatedly told her things like, "You still can't do it," or "You've become able to do this part."
+                - text: |-
+                    レコーディング前も体の状態を見させてもらって、「これだとまだ少し歌いづらい感じだから」って、私が持ってるほぐしグッズをいろいろ持って行って「これやって」みたいな（笑）。それでレコーディングに臨んで、だいぶ歌ってもらいました。母音の使い方とか、Hikaの癖も直しつつ、「これしかできない」じゃなくて「こっちもできるけどこっちを選ぶ」っていう選択肢を増やせるように、どんどん体に覚えてもらった感じでした。それで、ちゃんとサビ（の音）も出たしね。
+                  translation: |-
+                    Before the recording too, I checked the condition of her body, and thinking, "Like this, it still feels a little hard to sing," I brought various tools for loosening up that I own and was like, "Do this" (laughs). Then we went into the recording, and I had her sing quite a lot. While also fixing things like how she uses vowels and Hika's habits, I had her body gradually memorize things so she could increase her options—not "I can only do this," but "I can do this too, but I'll choose this one." And she hit the chorus (note) properly too, right?
+                - participant: Hika
+                  text: |-
+                    はい、出せました。
+                  translation: |-
+                    Yes, I was able to hit it.
+                - participant: SAIKI
+                  text: |-
+                    それをHikaは「私の声じゃないみたいです……！」ってずっと言っていて。「いやいや、あなたの声です」って（笑）。すごく頑張っていました。ボーカルっていちばん、本人の性格や感情が出るパートだと思うんですよ。だから、レコーディングまでに精神も鍛えさせてもらって（笑）。
+                  translation: |-
+                    About that note, Hika kept saying, "It doesn't sound like my voice...!" I told her, "No, no, it is your voice" (laughs). She worked really hard. I think vocals are the part where the person's own personality and emotions come out the most. So, before the recording, I also trained her mental strength (laughs).
+                - isinterviewer: true
+                  text: |-
+                    精神を鍛えさせるとは？
+                  translation: |-
+                    What do you mean by training her mental strength?
+                - participant: SAIKI
+                  text: |-
+                    Hikaがなりたい理想像とかにつなげられるように、じゃあそういう考え方じゃなくて、こっちの考え方にしようとか。こういう強い歌詞を歌ってもらうから、「バンドで悩んでいることは？」「自分自身で悩んでいることは？」とか、プライベートのことも、全部これまでの生い立ちも含めて聞いて「あなたはこういう人で、これからこういう人になりたいんだね」っていうのを手助けさせてもらって。やっぱり自信がどんどんついていったので、言葉のひと言ひと言の説得力もとても上がっていたし、そういう気持ちからにじみ出る感情っていうものが歌によく乗ると、曲がもっと良くなると自負しているので、そういう面でストイックにだいぶ鍛えました。
+                  translation: |-
+                    To help connect it to the ideal image Hika wants to become, we tried things like, "Then instead of that way of thinking, let's go with this way of thinking." Because I was having her sing strong lyrics like these, I asked her everything—things like, "What are you worried about in the band?" and "What are you worried about regarding yourself?" as well as private things, including all of her background up until now—and I helped her see, "You are this kind of person, and you want to become this kind of person from here on out." Because she steadily gained more and more confidence, the persuasiveness of every single word improved greatly too, and since I'm confident that when the emotions that show through from those feelings carry well in the singing, the song becomes even better, I trained her quite strictly in that aspect.
+                - participant: Cocoro
+                  text: |-
+                    メンバーとして見ていても、この「GOLD」をいただいた前と後で、Hikaは人が変わっています。ボーカリストとしてもだし、考え方とか発言とかがすごく変わったなと思いました。「バンドとしてこうなっていきたいから、じゃあこうしよう」っていう話が、いつも“悩み”で止まっちゃっていたんですけど、そこから改善案をちゃんと出せるようになったんです。「ここに行くためには、こうしたらいいんじゃない？」っていう話し合いが、すごく積極的にHikaから出るようになりました。
+                  translation: |-
+                    Even watching as a bandmate, Hika has become a different person before and after we received "GOLD." Both as a vocalist, and in her way of thinking and what she says, I thought she changed a lot. Conversations like, "Because we want to become like this as a band, let's do this," used to always stop at "worries," but she became able to properly bring up ideas for improvement from there. Discussions like, "To get here, wouldn't it be good to do this?" started coming from Hika very actively.
+                - participant: Hika
+                  text: |-
+                    先生がいたから！　全てBAND-MAIDさんたちのおかげです。
+                  translation: |-
+                    Because I had a teacher! It's all thanks to everyone in BAND-MAID.
+                - participant: KANAMI
+                  text: |-
+                    メンバーに変わったって言われるとうれしいよね。
+                  translation: |-
+                    It makes you happy when your bandmates tell you you've changed, right?
+                - participant: Hika
+                  text: |-
+                    はい、うれしいです。
+                  translation: |-
+                    Yes, I'm happy.
+                - isinterviewer: true
+                  text: |-
+                    皆さんの言葉から、バンドとして相当得られたものがあった曲になったことがわかります。
+                  translation: |-
+                    From everyone's words, we can tell that this became a song you gained quite a lot from as a band.
+                - participant: Hika
+                  text: |-
+                    バンドとしてもそうですし、人としても大きく自信と成長につながったなと思います。本当に感謝してもしきれないものがあるので、いつかBAND-MAIDさんたちみたいに自分たちもなりたいし、バンドとしても、自分たちの力でもっと大きいものを見ていきたいなとすごく思いました。
+                  translation: |-
+                    That's true as a band, and as people too, I think it greatly led to confidence and growth. Because there is truly more than we can ever thank you for, I really thought that someday we want to become like everyone in BAND-MAID too, and as a band, we want to see even bigger things through our own strength.
+                - participant: KANAMI
+                  text: |-
+                    今回一緒にやってみて思ったのが、もし次にまた一緒にできるんだったら、もっと濃密に一緒に曲を作っていきたいなって。私は作曲をずっとやってきているから、作曲面やアレンジ面でアドバイスできるところがあると思うので、まずコンセプトからもっと濃密にいろんな話をして、知識として与えてあげられるようなやり取りもしつつ、一緒に作れたら楽しいんじゃないかなって思っておりますが……どうでしょうか？
+                  translation: |-
+                    What I thought from working together this time is that if we can work together again next time, I'd like to make a song together even more closely. Because I have been composing music for a long time, I think there are areas where I can give advice on composition and arrangement, so starting from the concept, I'm thinking it might be fun if we could talk about various things even more closely and make a song together while having exchanges where I can pass on knowledge to you... What do you think?
+                - participant: Hika
+                  text: |-
+                    うれしいお言葉です！
+                  translation: |-
+                    I'm so happy to hear those words!
+                - participant: SAIKI
+                  text: |-
+                    レコーディングが終わって「武道館に向けて頑張ろうね」って言っていた時期に、NEK!のツアーファイナル（9月23日／東京・duo MUSIC EXCHANGE）を観に行かせてもらったんです。ライブを観たのは4月の渋谷クアトロ以来だったんですけど、バンド力がすごく高まっていて、「みんな頑張っているんだな」っていう姿に私も刺激をもらったし、負けていられないな、追い越されないようにしないとなと身も引き締まりました。バンドの仲間が増えて、切磋琢磨して、日本の音楽シーンを盛り上げていけるっていうのがこれからも楽しみなので、NEK!のことも期待して楽しみにしていますし、自分の成長にもつながったことを実感しています。
+                  translation: |-
+                    Around the time when recording had finished and we were saying, "Let's do our best toward Budokan," I went to watch NEK!'s tour final (September 23 / Tokyo, duo MUSIC EXCHANGE). It was the first time watching their live show since Shibuya QUATTRO in April, and their strength as a band had grown so much; seeing them and thinking, "Everyone is working hard," inspired me too, and it made me refocus, thinking, "We can't lose," and "We can't let them overtake us." I'm looking forward to continuing to have more fellow bands, pushing each other to improve, and energizing the Japanese music scene, so I have expectations for NEK! and am looking forward to them too, and I truly feel that this led to my own growth as well.
+                - isinterviewer: true
+                  text: |-
+                    ではHikaさん、NEK!を代表してBAND-MAIDのおふたりにひと言お願いします。
+                  translation: |-
+                    Now, Hika-san, representing NEK!, please say a few words to the two members of BAND-MAID.
+                - participant: Hika
+                  text: |-
+                    もう感謝しきれないほどの感謝がたくさんあるんですけど、まず、日本武道館にオープニングアクトとして2日間出させていただいたこと、そして「GOLD」を一緒に作らせていただいたこと、本当にありがとうございました。そしてなにより、自分たちはバンドとしても大きくなりましたし、人としても大きくなって、自信がついたっていうのがすごく大きいことだなと思います。これからももっともっと見ていない景色を見ていきたいと思いますし、いつかまたBAND-MAIDさんと一緒にライブができたらいいなって……（メンバーの方を見ながら）思っちゃったらダメかな？
+                  translation: |-
+                    There is so much gratitude that we can't even express it all, but first, thank you very much for letting us appear at Nippon Budokan as the opening act for two days, and for letting us make "GOLD" together. And above all, I think it's a really big thing that we grew as a band, grew as people, and gained confidence. From here on out, we want to keep seeing more and more views we haven't seen yet, and I think it would be nice if we could do a live show together with BAND-MAID again someday... (looking toward the other members) would it be bad if we hoped for that?
+                - participant: SAIKI
+                  text: |-
+                    次はツーマンしよう。海外とかも一緒に行けたらいいよね。
+                  translation: |-
+                    Next time, let's do a two-man show. It would be nice if we could go overseas together too, right?
+                - participant: NEK!
+                  text: |-
+                    うわーっ!!
+                  translation: |-
+                    Whoa!!
+                - participant: Hika
+                  text: |-
+                    またライブも一緒にできるようにするために、NEK!はもっともっと吸収すべきことがたくさんあるので、頑張っていきたいです！
+                  translation: |-
+                    To make it so we can do a live show together again too, NEK! still has a lot more to absorb, so we want to keep working hard!
     part-of:
       media:
         year: 2026
@@ -59,6 +461,18 @@
     date: 2026-12-16
     text:
     - Added the interview
+    part-of:
+      media:
+        year: 2026
+        id: billboardnekisaikikanami
+
+- update:
+    media:
+      year: 2026
+      id: billboardnekisaikikanami
+    date: 2026-12-17
+    text:
+    - Added the translation of the interview
     part-of:
       media:
         year: 2026

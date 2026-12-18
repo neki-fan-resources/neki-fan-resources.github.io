@@ -63,6 +63,12 @@
                     domain: billboard-japan.com
                     page: special.5561
                     id: 94
+            - multimediasubsection:
+                label: Photoshoot
+                multimedia:
+                - postinstagramvideo:
+                    post: DhAZ5bDROyl
+                    video: 01
     - basicblock:
         id: translation
         label: Translation
@@ -453,6 +459,42 @@
       media:
         year: 2026
         id: billboardnekisaikikanami
+
+- postinstagram:
+    id: DhAZ5bDROyl
+    account: billboard_japan
+    label: Photoshoot
+    published-date: 2026-12-17
+    text: |-
+      NEK! とSAIKI & KANAMI（BAND-MAID）の撮影ビハインドをお届け📸
+      
+      ▶︎インタビューお写真はプロフィールの linkin.bio からチェック✔️
+      
+      #NEKI #BANDMAID
+    translation: |-
+      Bringing you behind the scenes of the NEK! and SAIKI & KANAMI (BAND-MAID) shoot📸
+      
+      ▶︎Check out the interview photos via linkin.bio in the profile✔️
+      
+      #NEKI #BANDMAID
+    video:
+    - 01
+    part-of:
+      media:
+        year: 2026
+        id: billboardnekisaikikanami
+
+- postinstagramvideo:
+    post: DhAZ5bDROyl
+    id: 01
+    label: Photoshoot
+    info: NEK!, SAIKI & KANAMI (BAND-MAID)
+    context:
+    - media:
+        year: 2026
+        id: billboardnekisaikikanami
+    part-of:
+      postinstagram: DhAZ5bDROyl
 
 - update:
     media:

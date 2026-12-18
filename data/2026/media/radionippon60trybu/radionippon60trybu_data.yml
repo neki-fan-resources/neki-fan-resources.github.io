@@ -1,3 +1,141 @@
+- display:
+    media:
+      year: 2026
+      id: radionippon60trybu
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2133531190556852321
+                    image: HZvTSctbUAAraJt
+            - multimediasubsection:
+                multimedia:
+                - postximage:
+                    post: 2133524329040343315
+                    image: HZvNDEAb0AA8JUk
+    part-of:
+      media:
+        year: 2026
+        id: radionippon60trybu
+
+- postx:
+    id: 2133524329040343315
+    account: nekiband_jp
+    label: Thank you
+    published-date: 2026-12-17
+    text: |-
+      ラジオ日本「60TRY部」
+      @try1422
+       
+      
+      お聴きいただきありがとうございました📻
+      
+      ⚡️Digital Single「GOLD」配信中
+      Streaming & Download
+      ▶︎ https://lnk.to/NEKI_GOLDPR
+      
+      🎪来月から全国ツアースタート！
+      「NEK! LIVE TOUR 2027」
+      チケット先行(抽選)受付中🎫
+      ▶︎ https://l-tike.com/nekiband/
+      
+      #NEKI #try1422
+    translation: |-
+      Radio Nippon "60TRY-bu"
+      @try1422
+       
+      
+      Thank you for listening📻
+      
+      ⚡️Digital Single "GOLD" out now
+      Streaming & Download
+      ▶︎ https://lnk.to/NEKI_GOLDPR
+      
+      🎪Nationwide tour starts next month!
+      "NEK! LIVE TOUR 2027"
+      Advance ticket lottery now open🎫
+      ▶︎ https://l-tike.com/nekiband/
+      
+      #NEKI #try1422
+    image:
+    - HZvNDEAb0AA8JUk
+    part-of:
+      media:
+        year: 2026
+        id: radionippon60trybu
+
+- postx:
+    id: 2133531190556852321
+    account: try1422
+    label: Thank you
+    published-date: 2026-12-17
+    text: |-
+      【60TRY部クライマックスシリーズ2026！Day③】
+      12月17日(木)
+      本日もお聴きいただきありがとうございました！
+      
+      19時台のゲストは
+      バンド「NEK!」#Natsu さん #Kanade さんでした☆
+      📻 https://radiko.jp/share/?sid=JORF&t=20261217191500
+      
+      #try1422
+      #NEKI
+      #MORESTAR #もあすた #笹原なな花
+      #アソビシステム #KAWAIILAB
+      #土谷隼人
+    translation: |-
+      [60TRY-bu Climax Series 2026! Day③]
+      Thu, Dec 17
+      Thank you for listening again today!
+      
+      The guests for the 19:00 hour were
+      #Natsu-san and #Kanade-san from the band "NEK!"☆
+      📻 https://radiko.jp/share/?sid=JORF&t=20261217191500
+      
+      #try1422
+      #NEKI
+      #MORESTAR #MoaSuta #NanakaSasahara
+      #ASOBISYSTEM #KAWAIILAB
+      #HayatoTsuchiya
+    image:
+    - HZvTSctbUAAraJt
+    part-of:
+      media:
+        year: 2026
+        id: radionippon60trybu
+
+- postximage:
+    post: 2133524329040343315
+    id: HZvNDEAb0AA8JUk
+    index: 1
+    label: At the station
+    info: Kanade, Natsu
+    context:
+    - media:
+        year: 2026
+        id: radionippon60trybu
+    part-of:
+      postx: 2133524329040343315
+
+- postximage:
+    post: 2133531190556852321
+    id: HZvTSctbUAAraJt
+    index: 1
+    label: In studio
+    info: 土谷隼人, Natsu, 笹原なな花, Kanade
+    context:
+    - media:
+        year: 2026
+        id: radionippon60trybu
+    part-of:
+      postx: 2133531190556852321
+
 - update:
     media:
       year: 2026
@@ -5,6 +143,18 @@
     date: 2026-12-16
     text:
     - Added the appearance
+    part-of:
+      media:
+        year: 2026
+        id: radionippon60trybu
+
+- update:
+    media:
+      year: 2026
+      id: radionippon60trybu
+    date: 2026-12-18
+    text:
+    - Added the photos from the appearance
     part-of:
       media:
         year: 2026

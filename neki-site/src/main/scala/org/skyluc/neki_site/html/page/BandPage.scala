@@ -35,22 +35,19 @@ class BandPage(site: Site) extends MainSitePage {
             .withClass(CLASS_BAND_DESCRIPTION)
             .appendElements(
               p().appendElements(
-                text("NEK! is a young \"slang rock\" band formed in February 2024.")
+                text("NEK! is a young Japanese \"slang rock\" band formed in February 2024. The members are Hika (vocals, guitar), Natsu (guitar), Kanade (bass), and Cocoro (drums).")
               ),
               p().appendElements(
-                text("The members are Hika (vocals, guitar), Natsu (guitar), Kanade (bass) and Cocoro (Drums).")
-              ),
-              p().appendElements(
-                text("They released their first single in April 2024, followed by their first EP in July 2024.")
+                text("During their two years as indie artists, the band was very active, releasing their first single in April 2024, two EPs, and their first full album in November 2025. That period also brought several milestones, including their first Zepp concert at Zepp Shinjuku in August 2025 and their first nationwide tour in early 2026.")
               ),
               p().appendElements(
                 text(
-                  "In their second year, the band has released a second EP, completed a three-cities tour in Japan, held their first Zepp concert in August at Zepp Shinjuku in Tokyo, and released their first full album on November 26th."
+                  "In June 2026, NEK! made their major debut under Pony Canyon with the single \"FLiCK\", followed by their major debut EP \"B!NARY\" in September. They ended the year with two big highlights: opening for BAND-MAID at their Nippon Budokan shows and releasing a song written by BAND-MAID's KANAMI and SAIKI."
                 )
               ),
               p().appendElements(
                 text(
-                  "Now in their third year, NEK! complete their first a nation-wide tour, and did their major debut with the release of the single \"FLiCK\"."
+                  "The band is starting their fourth year with another nationwide tour visiting new cities, as well as their first overseas show in Taiwan."
                 )
               ),
             ),

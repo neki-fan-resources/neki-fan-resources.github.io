@@ -447,6 +447,38 @@
     part-of:
       postx: 2132854257322013167
 
+- postx:
+    id: 2133862832467009750
+    account: cure_bass_baka
+    label: Working with MISA
+    published-date: 2026-12-18
+    text: |-
+      武道館前にNEK!が入っているスタジオに来て
+      私の音作りを直接見て下さったんです…; ⩊ ;♡
+      『GOLD』の制作から武道館当日まで、
+      そして武道館後もたくさんNEK!の力になってくださり本当に感謝してます😖🙏🏻
+      
+      またステージでご一緒できる日まで
+      MISAさんのような会場揺らす音を出せるようになる！
+      
+      alt:
+      7年前の私に見せてあげたい夢みたいな写真。
+    translation: |-
+      Before Budokan, she came to the studio where NEK! was rehearsing
+      and personally checked my sound setup...; ⩊ ;♡
+      From the production of "GOLD" all the way to the day of Budokan,
+      and even after Budokan, I'm truly grateful for how much she has supported NEK!😖🙏🏻
+      
+      Until the day we can share the stage again,
+      I'll work to produce a sound that shakes the venue just like MISA!
+      
+      alt:
+      A dreamlike photo I want to show myself from 7 years ago.
+    image:
+    - HZ0A76ZbEAA1qlD
+    part-of:
+      song: gold
+
 - postximage:
     post: 2121243274786770959
     id: HXArRNyaUAAAcOX
@@ -468,6 +500,19 @@
     - song: gold
     part-of:
       postx: 2132864937668288948
+
+- postximage:
+    post: 2133862832467009750
+    id: HZ0A76ZbEAA1qlD
+    index: 1
+    label: Backstage
+    info: MISA (BAND-MAID), Kanade
+    context:
+    - show:
+        year: 2026
+        id: bmbudokan1
+    part-of:
+      postx: 2133862832467009750
 
 - postxvideo:
     post: 2118539735652274319

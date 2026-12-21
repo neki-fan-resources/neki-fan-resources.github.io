@@ -21,6 +21,11 @@
             subsections:
             - multimediasubsection:
                 multimedia:
+                - postxvideo:
+                    post: 2134960410910667262
+                    video: 1
+            - multimediasubsection:
+                multimedia:
                 - postximage:
                     post: 2132864937668288948
                     image: HZl1Wn_aIAAEcE8
@@ -479,6 +484,28 @@
     part-of:
       song: gold
 
+- postx:
+    id: 2134960410910667262
+    account: coco_102
+    label: Recording GOLD
+    published-date: 2026-12-21
+    text: |-
+      GOLDはこんな感じで録ったよ🥁
+      ツインペダルたくさん使えて楽しかったー！
+      
+      #NEKI #GOLD
+    translation: |-
+      Here's how we recorded GOLD🥁
+      It was so fun getting to use the double pedal a lot!
+      
+      #NEKI #GOLD
+    video:
+    - 1
+    part-of:
+      postxvideo:
+        post: 2134960410910667262
+        video: 1
+
 - postximage:
     post: 2121243274786770959
     id: HXArRNyaUAAAcOX
@@ -531,6 +558,16 @@
     label: Recording
     info: NEK!, BAND-MAID
     cover: 2120439871341010944/img/v2CIUFRM8Mlmsdg0.jpg
+    context:
+    - song: gold
+    part-of:
+      song: gold
+
+- postxvideo:
+    post: 2134960410910667262
+    id: 1
+    label: Recording
+    cover: 2134960367218622465/img/s-5hUy-_NaQJ56UJ.jpg
     context:
     - song: gold
     part-of:

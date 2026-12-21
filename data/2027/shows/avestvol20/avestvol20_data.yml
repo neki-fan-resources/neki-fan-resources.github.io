@@ -1,0 +1,127 @@
+- postx:
+    id: 2134952032381624371
+    account: Zephyren_
+    label: Lineup announcement
+    published-date: 2026-12-21
+    text: |-
+      【第1弾出演アーティスト解禁🔥🔥】
+      
+      🎫【抽選】オフィシャル1次先⾏開始！
+      https://eplus.jp/avest20/
+      
+      ZEPHYREN Presents
+      『A.V.E.S.T project vol.19』
+      
+      《 ✨NEW ARTISTS 》
+      Azami
+      DEXCORE
+      EMNW
+      FIRE ON FIRE
+      Graupel
+      HIKAGE
+      KOIAI
+      Launcher No.8
+      LET ME KNOW
+      MAYSON's PARTY
+      NEK!
+      PassCode
+      Synsnake
+      Tani Yuuki
+      T.N.T
+       アイリフドーパ
+      アルルカン
+      ジ・エンプティ
+      東京、君がいない街
+      優里
+      ルサンチマン
+      
+      🎪6会場サーキット開催
+      Spotify O-EAST
+      Spotify O-WEST
+      Spotify O-Crest
+      Spotify O-nest
+      duo MUSIC EXCHANGE
+      club asia
+      
+      🎫【抽選】オフィシャル1次先⾏
+      https://eplus.jp/avest20/
+      
+      #avest
+      #アベスト
+    translation: |-
+      【1st Wave of Performing Artists Announced🔥🔥】
+      
+      🎫【Lottery】1st Official Pre-sale Started!
+      https://eplus.jp/avest20/
+      
+      ZEPHYREN Presents
+      『A.V.E.S.T project vol.19』
+      
+      《 ✨NEW ARTISTS 》
+      Azami
+      DEXCORE
+      EMNW
+      FIRE ON FIRE
+      Graupel
+      HIKAGE
+      KOIAI
+      Launcher No.8
+      LET ME KNOW
+      MAYSON's PARTY
+      NEK!
+      PassCode
+      Synsnake
+      Tani Yuuki
+      T.N.T
+       Ailiph Doepa
+      Arlequin
+      The Empty
+      Tokyo, Kimi ga Inai Machi
+      Yuuri
+      Ressentiment
+      
+      🎪6-Venue Circuit Event
+      Spotify O-EAST
+      Spotify O-WEST
+      Spotify O-Crest
+      Spotify O-nest
+      duo MUSIC EXCHANGE
+      club asia
+      
+      🎫【Lottery】1st Official Pre-sale
+      https://eplus.jp/avest20/
+      
+      #avest
+      #アベスト
+    image:
+    - HaChhmAacAAFUYJ
+    part-of:
+      show:
+        year: 2027
+        id: avestvol20
+
+- postximage:
+    post: 2134952032381624371
+    id: HaChhmAacAAFUYJ
+    index: 1
+    label: Poster
+    local-copy: true
+    context:
+    - show:
+        year: 2027
+        id: avestvol20
+    part-of:
+      postx: 2134952032381624371
+
+- update:
+    show:
+      year: 2027
+      id: avestvol20
+    date: 2026-12-21
+    text:
+    - Added the show
+    part-of:
+      show:
+        year: 2027
+        id: avestvol20
+

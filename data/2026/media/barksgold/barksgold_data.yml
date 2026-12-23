@@ -1,0 +1,729 @@
+- display:
+    media:
+      year: 2026
+      id: barksgold
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - textsubsection:
+                multimedia:
+                  webimage:
+                    domain: barks.jp
+                    page: 1110792
+                    id: 402
+                lines:
+                - line:
+                  - text: In this interview, the members of NEK! start by talking about performing as the opening act for BAND-MAID's Nippon Budokan shows.
+                  - newline: '-'
+                  - text: Next, they discuss "GOLD", written by BAND-MAID's KANAMI and SAIKI, from receiving and working on the song to performing it for the first time at Budokan.
+                  - newline: '-'
+                  - text: "They also emphasize the extensive support provided by BAND-MAID's members, both during the recording process and when thinking about NEK! going forward. "
+                  - newline: '-'
+                  - text: They finish by talking about their upcoming nationwide tour and how they plan to use it to continue growing as a band and as individuals.
+        - basicsection:
+            label: Interview pictures
+            subsections:
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: barks.jp
+                    page: 1110792
+                    id: 402
+                - webimage:
+                    domain: barks.jp
+                    page: 1110792
+                    id: 162
+                - webimage:
+                    domain: barks.jp
+                    page: 1110792
+                    id: 208
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: barks.jp
+                    page: 1110792
+                    id: 380
+                - webimage:
+                    domain: barks.jp
+                    page: 1110792
+                    id: 10
+                - webimage:
+                    domain: barks.jp
+                    page: 1110792
+                    id: 232
+            - multimediasubsection:
+                multimedia:
+                - webimage:
+                    domain: barks.jp
+                    page: 1110792
+                    id: 170
+                - webimage:
+                    domain: barks.jp
+                    page: 1110792
+                    id: 229
+                - webimage:
+                    domain: barks.jp
+                    page: 1110792
+                    id: 42
+                - webimage:
+                    domain: barks.jp
+                    page: 1110792
+                    id: 231
+    - basicblock:
+        id: translation
+        label: Translation
+        sections:
+        - basicsection:
+            subsections:
+            - textsubsection:
+                lines:
+                - line:
+                  - text: This interview was published online following the release of the song "GOLD".
+                - line:
+                  - text: The translation was done using Google Gemini, with continuous interaction to check accuracy.
+        - basicsection:
+            label: Interview
+            subsections:
+            - interviewsubsection:
+                lines:
+                - text: |-
+                    NEK!のメジャー3rdシングル「GOLD」は、BAND-MAIDのSAIKI(Vo)、KANAMI(G)の書き下ろし曲。NEK!の4人にとってBAND-MAIDはアマチュア時代からの憧れの存在であり、現在は同じレーベルの先輩でもある。
+                  translation: |-
+                    NEK!'s 3rd major single, "GOLD," is a song written specifically for them by BAND-MAID's SAIKI (Vo) and KANAMI (G). BAND-MAID is a band that the four members of NEK! have admired since their amateur days, and BAND-MAID is now also their seniors on the same label.
+            - interviewsubsection:
+                label: '&nbsp;'
+                lines:
+                - text: |-
+                    11月12、13日に開催された＜BAND-MAID WORLD TOUR 2026 FINAL NIPPON BUDOKAN＞で、NEK!はオープニングアクトを2日間務め、その堂々たるライブパフォーマンスで、初めて彼女たちのステージを観たであろう多くのご主人様・お嬢様（BAND-MAIDファンの呼称）にも大きなインパクトを与えた。
+                  translation: |-
+                    At BAND-MAID WORLD TOUR 2026 FINAL NIPPON BUDOKAN, held on November 12 and 13, NEK! served as the opening act for both days, and with their confident live performance, they made a big impact on the many Masters and Princesses (the name for BAND-MAID fans) who were probably seeing them on stage for the first time.
+                - text: |-
+                    「GOLD」にはNEK!の現在と未来、そしてBAND-MAIDからの想いが込められている。BAND-MAIDらしいソングライティングが全面に出ているのは言うまでもなく、各パートのサウンドやプレイ面、そしてバンドとしてのスピリットまで鍛えられたという、“偉大な先輩”との関係性が落とし込まれた「GOLD」の制作秘話に迫る。
+                  translation: |-
+                    "GOLD" is filled with NEK!'s present and future, as well as feelings from BAND-MAID. We look closely into the behind-the-scenes story of making "GOLD"—a song that not only puts BAND-MAID's signature songwriting on full display, but also reflects NEK!'s relationship with their "great seniors," through whom they say they honed the sound and playing of every instrument, and even their spirit as a band.
+            - interviewsubsection:
+                lines:
+                - isinterviewer: true
+                  text: |-
+                    BAND-MAID日本武道館公演のオープニングアクトはどうでしたか？
+                  translation: |-
+                    How was being the opening act for BAND-MAID's Nippon Budokan shows?
+                - participant: Hika
+                  text: |-
+                    大好きなBAND-MAIDさんのオープニングアクトとして出演させていただいて、嬉しい気持ちでいっぱいだったので、あっという間の2日間でした。緊張しましたね、初日は特に。「とうとう立ったな」という気持ちと、「ここに来たからには全部やりきるしかない」という覚悟で2日間やりきりました。得たものはやっぱり大きかったです。自分としても、バンドとしてもものすごく成長できた2日間でした。楽しかったし、嬉しかった。そして感動。終わったあと、感極まってみんなで泣きました。
+                  translation: |-
+                    I was filled with happiness to be able to perform as the opening act for BAND-MAID, whom I love, so the two days went by in a flash. I was nervous, especially on the first day. I saw the two days through with the feeling of "I'm finally standing here" and the determination of "Now that we're here, we just have to give it everything." What we gained was really big, after all. Those were two days where I was able to grow so much, both personally and as a band. It was fun, and I was happy. And it was moving. After it ended, we were overcome with emotion and all cried together.
+                - participant: Natsu
+                  text: |-
+                    私、初めて観に行ったライブが、小学4年生のときに行ったエリック・クラプトンさんの日本武道館だったんです。昨年の武道館公演も行ったんですけど、そのときはまだこの舞台に立つとことは決まっていなかったので、「いつかNEK!でここに立てたらいいな」と思っていました。これまで日本武道館にはいろんなアーティストさんのライブを観に行きましたが、当たり前ですけど、ステージから見た日本武道館の景色を見たことないじゃないですか。ずっと客席から見ていたので、不思議な気持ちになりましたね。武道館に立つことはNEK!としてずっと掲げていた目標でもあったので、その機会をくださったBAND-MAIDさんには本当に感謝しかないです。
+                  translation: |-
+                    The very first live show I ever went to see was Eric Clapton at Nippon Budokan when I was in the 4th grade of elementary school. I also went to [Clapton's] Budokan show last year, and at that time it hadn't been decided yet that we would stand on this stage, so I was thinking, "I hope NEK! can stand here someday." Until now, I have gone to Nippon Budokan to see live shows by various artists, but of course, I had never seen the view of Nippon Budokan from the stage, right? Since I had always seen it from the audience seats, it gave me a strange feeling. Standing at Budokan was also a goal we had always set as NEK!, so I have nothing but gratitude for BAND-MAID for giving us that opportunity.
+                - isinterviewer: true
+                  text: |-
+                    実際にステージから見た武道館の景色はどうでした？
+                  translation: |-
+                    How was the actual view of Budokan from the stage?
+                - participant: Natsu
+                  text: |-
+                    頭の上に日の丸があるじゃないですか。リハーサルのときから「国旗の下にうちらは立ってるんだ」って。日本を背負っている気持ちにもなりましたし、目の前には「BAND-MAID」と書いてあるお立ち台が置いてあって。「今、すごいところでライブやっているんだ……」と実感しました。歓声もすごく大きく聞こえて、BAND-MAIDさんのファンの方々もあたたかく迎え入れてくださったので、本当に感謝でした。冷たい目で見られたらどうしようとか、不安な気持ちもあったので。でもみんな立ちあがって、手を挙げてくださった。こんなにいい環境でライブをさせていただくのは、BAND-MAIDさんの力がやっぱり大きいなと感じましたし、あらためて感謝しかないと思いながら演奏させていただきました。ずっと憧れてきたBAND-MAIDさんのオープニングアクトですから、自分のバンド人生において大きな歴史が刻まれた瞬間でした。
+                  translation: |-
+                    There's the Hinomaru right above our heads, right? Even from rehearsal, I was thinking, "We're standing under the national flag." It even made me feel like we were carrying Japan on our shoulders, and right in front of us was a stage riser with "BAND-MAID" written on it. I truly realized, "We're playing a live show in an amazing place right now..." The cheers sounded really loud, and BAND-MAID's fans welcomed us warmly too, so I was truly grateful. Because I also had anxious feelings, like "What if they look at us coldly?" But everyone stood up and raised their hands for us. I felt that BAND-MAID's influence was really a big factor in letting us perform in such a great environment, and I played while thinking once again that I have nothing but gratitude. Since it was the opening act for BAND-MAID, whom I've always admired, it was a moment that carved a big piece of history into my band life.
+                - participant: Cocoro
+                  text: |-
+                    「ここが夢見ていた武道館か」と思いながらステージに立ちました。「武道館は上から歓声が降ってくる感覚がある」と聞いていたんですが、実際ステージに立った瞬間、あたたかいBAND-MAIDのファンの皆さんと私たちのファンの皆さんの歓声と拍手が本当に降ってくる感覚があって、こういうことなのかと実感しました。嬉しかったです。
+                  translation: |-
+                    I stood on stage thinking, "So this is the Budokan I've been dreaming of." I had heard that "at Budokan, it feels like the cheers rain down from above," and the moment I actually stood on stage, I truly felt the cheers and applause from BAND-MAID's warm fans and our fans raining down, and I realized, "So this is what it means." I was happy.
+                - participant: Kanade
+                  text: |-
+                    私もイヤモニを外して歓声を聞いたときに、もう圧倒されましたもん。声の大きさと降ってくる感覚。貴重な体験をさせていただきました。
+                  translation: |-
+                    When I took out my in-ear monitors and heard the cheers too, I was completely overwhelmed. The volume of the voices and the feeling of it raining down. I was given a really valuable experience.
+                - isinterviewer: true
+                  text: |-
+                    その武道館で得たものを1つ挙げるとしたら何でしょうか？
+                  translation: |-
+                    If you had to name one thing you gained at Budokan, what would it be?
+                - participant: Hika
+                  text: |-
+                    自信。
+                  translation: |-
+                    Confidence.
+                - participant: Kanade
+                  text: |-
+                    度胸。
+                  translation: |-
+                    Courage.
+                - participant: Cocoro
+                  text: |-
+                    根性。
+                  translation: |-
+                    Determination.
+                - participant: Natsu
+                  text: |-
+                    自信、度胸、根性……どれもみんな共通してる。もう何も怖くない！
+                  translation: |-
+                    Confidence, courage, determination... they all have something in common. Nothing is scary anymore!
+                - isinterviewer: true
+                  text: |-
+                    頼もしいです。オープニングアクトということで、客電が明るい中での演奏でしたが、そこはどうでしたか？
+                  translation: |-
+                    That's reassuring. Since you were the opening act, you performed while the house lights were bright, so how was that?
+                - participant: Natsu
+                  text: |-
+                    いい意味で、気持ちを切り替えるタイミングがなかったというか、普通のライブだったら照明が落ちた瞬間に切り替えられるんですけど、今回は明るいままサーッと出て、Hikaがひとこと喋って1曲目を始める形だったので、そこはオープニングアクトならではの経験でしたね。
+                  translation: |-
+                    In a good way, you could say there wasn't a moment to switch our mindset—at a normal live show, you can switch the moment the lights go down, but this time it was a setup where we came right out while it stayed bright, Hika said a few words, and we started the first song, so that was an experience unique to being an opening act.
+                - participant: Cocoro
+                  text: |-
+                    逆に、暗くなってからの武道館のステージだと、より緊張したと思います。フラットな状況下でできたから、「うわぁ……」とならなかったのかもしれないです。私は平常心のまま演奏できました。明るかったのが救い。暗くなって照明もバチバチに当ててもらったら、もうね……（苦笑）。
+                  translation: |-
+                    On the contrary, I think I would have been more nervous on the Budokan stage after it got dark. Because I was able to do it in a neutral situation, maybe I didn't end up going "Whoa..." I was able to play while keeping my usual calm. The fact that it was bright saved me. If it had gotten dark and they had also shone intense lights on us, well... (wry laugh).
+                - isinterviewer: true
+                  text: |-
+                    自然体でライブができたのですね。遡って、オープニングアクトが決まったとき、最初に思ったことは何でした？
+                  translation: |-
+                    So you were able to do the live show naturally. Looking back, when it was decided that you would be the opening act, what was the first thing you thought?
+                - participant: Hika
+                  text: |-
+                    「どうしよう……」ですね。現実なのかな？という疑いもあったんですけど（笑）。でも「これって、大きなチャンスだよな」と思いましたね。 BAND-MAIDの皆さんがいらっしゃる中で、まずKANAMIさんから楽曲をプロデュースしていただけるというお話があって。それだけでもすごいサプライズで震えていたんですが、そこでさらにSAIKIさんからオープニングアクトのオファーをいただいて。それでNatsuとKanadeはしゃがみ込んで「わー！！」となっていたんですけど（笑）、私は脳内で冷静に「これからどうすればいいんだ……」といろいろ考えました。いろんな意味で時が止まりましたね。でもやっぱりSAIKIさんの「やれる？」っていう言葉に対して、気づいたら「やります！」とお返事していました。そこから新しいNEK!が始まった。決心というか、覚悟を決めました。
+                  translation: |-
+                    "What should I do..." There were also doubts, like "Is this real?" (laughs). But I thought, "This is a big chance." With all the members of BAND-MAID present, first there was talk that KANAMI would produce a song for us. Even just that was such a big surprise that I was shaking, and then on top of that, we received an offer from SAIKI to be the opening act. At that, Natsu and Kanade crouched down going "Waa!!" (laughs), while in my head I calmly thought about various things, like "What should I do from here...?" Time stopped in many ways. Still, when SAIKI said, "Can you do it?", before I knew it, I had replied, "We'll do it!" From there, a new NEK! began. It was a decision—or rather, I resolved to do it.
+                - isinterviewer: true
+                  text: |-
+                    スタッフから伝えられたわけではなく、BAND-MAIDメンバーから直接言われたのは大きいですよね。
+                  translation: |-
+                    Rather than hearing it from staff, being told directly by the BAND-MAID members is big, right?
+                - participant: Hika
+                  text: |-
+                    はい。いろんな感情が混ざり合って、出た言葉は「やります！」でしたね。
+                  translation: |-
+                    Yes. With all kinds of emotions mixed together, the words that came out were "We'll do it!"
+                - participant: Kanade
+                  text: |-
+                    「いつか自分たちも武道館に立つぞ」と思ってはいたんですけど、いざ立つ日が決まると身構えました。結成3年目、メジャーデビュー1年目で、こんな素晴らしい機会をいただいた。しかもBAND-MAIDさんとしては、コロナ禍で中止になった5年越しの武道館公演、そしてお給仕(ライブ)活動小休止前のツアーファイナルということで、本当に大事な公演のオープニングアクトを2日間も任せていただくという、ものすごくありがたい気持ちと、自分たちに務まるのだろうか……という不安ももちろんあって。本当にいろんな感情が入り交じりながら帰ったのを覚えています。
+                  translation: |-
+                    I had been thinking, "Someday we'll stand at Budokan too," but once the actual day to stand there was decided, I braced myself. In our 3rd year since forming, and 1st year since our major debut, we were given such a wonderful opportunity. On top of that, for BAND-MAID, it was a Budokan show five years after the one canceled due to the COVID-19 pandemic, and the tour finale before a short break from Okyūji (live show) activities—so being entrusted with the opening act for both days of such a truly important show, I had a feeling of being extremely grateful, and of course also anxiety about whether we could handle the role... I remember going home with all kinds of emotions really mixed together.
+                - isinterviewer: true
+                  text: |-
+                    あらためて、皆さんにとってBAND-MAIDはどういう存在ですか？
+                  translation: |-
+                    Once again, what kind of presence is BAND-MAID to all of you?
+                - participant: Cocoro
+                  text: |-
+                    偉大な先輩！
+                  translation: |-
+                    Great seniors!
+                - participant: Hika
+                  text: |-
+                    元々NEK!始めるときも、4人が共通して大好きなアーティストだったんです。そこからみんなで一緒にBAND-MAIDさんのライブを観るたびに、どんどん近づいていけているという感覚はありました。初めてお会いして、ご挨拶させていただいて、いろいろお話させていただいて。大好きだったけど、そうやって距離が縮まっていく中で、Cocoroも言ってくれたように、さらに尊敬できる偉大な大先輩に変わっていった。リスペクトは最初からあったけど、より近づいてBAND-MAIDさんの内面を知るたびに、私たちにとって、やっぱりものすごく大きな存在だなと感じました。
+                  translation: |-
+                    Originally, even when we started NEK!, they were an artist that all four of us loved in common. From there, every time we all watched BAND-MAID's live shows together, there was a feeling that we were getting closer and closer. Meeting them for the first time, getting to greet them, and getting to talk about various things. We loved them, and as the distance between us closed like that, just as Cocoro also said, they changed into great seniors whom we can respect even more. We had respect for them from the start, but every time we got closer and learned about BAND-MAID's inner side, I felt that for us, they really are an extremely big presence.
+                - isinterviewer: true
+                  text: |-
+                    最初はいちファンとして聴いていたけど、関わりを持つことによって、今度はバンドとして、アーティストの先輩として、見え方が変わったと。
+                  translation: |-
+                    So at first you listened to them as a fan, but by having a connection with them, this time the way you see them changed—as a band, and as senior artists.
+                - participant: Natsuu
+                  text: |-
+                    はい。私、学生時代からコピーしてたんですよ。そのとき一緒にコピーしていた友達からも、武道館に立つと決まったときに「すごいね、ひとつ夢叶えたね」ってLINEが来ました。過去の自分に「今こんなすごいことが起きてるよ」と言ってあげたいくらいです。「いつかお会いしてみたい」「いつか同じステージに立ってみたい」という想いはありましたけど、あくまで“いつか”の話ですからね。「武道館のオープニングアクトやれますか？」と言われたのは公演の半年前で、不安と恐怖はやっぱりありました。「半年しかない」という焦りもありましたし。そこから、やりとりをさせていただいて感じた“偉大な先輩”というのはこれからもずっと変わらないと思います。今でもBAND-MAIDさんとお話するときは緊張しますね。でも本当に優しいんです。優しすぎて幸せ、本当に素敵な先輩方だなって思います。武道館も2日間、いちファンとしてしっかり観させていただいて、やっぱり憧れ続けていたバンドなんだとあらためて感じました。
+                  translation: |-
+                    Yes. I played covers [of their songs] starting in my student days. When it was decided we would stand at Budokan, I also got a LINE message from a friend who used to play covers with me back then, saying, "That's amazing, you made one dream come true." I almost want to tell my past self, "Something this amazing is happening right now." I had thoughts like "I want to meet them someday" and "I want to stand on the same stage someday," but it was strictly just a "someday" thing, you know. We were asked, "Can you do the opening act for Budokan?" half a year before the show, so there was anxiety and fear, after all. There was also a feeling of being rushed, thinking, "We only have half a year." From there, through interacting with them, I felt they are "great seniors," and I think that will never change going forward either. Even now, I get nervous when I talk with BAND-MAID. But they are really kind. They are so kind that it makes me happy, and I think they are truly wonderful seniors. I also got to watch both days of Budokan properly as a fan, and I felt once again that they really are the band I have continued to admire.
+                - isinterviewer: true
+                  text: |-
+                    顔合わせの動画もアップされていましたが、緊張とリスペクトが伝わってきてよかったです。
+                  translation: |-
+                    The video of your first meeting was uploaded too, and it was good that your nervousness and respect came through.
+                - participant: Kanade
+                  text: |-
+                    もう声もブルブルで。震えまくってましたね（笑）。
+                  translation: |-
+                    Even my voice was shaking. I was shaking so much (laughs).
+                - participant: Natsu
+                  text: |-
+                    廊下で待ちながら「どうしよう、どうしよう……」って、もう心臓が破裂寸前でした。
+                  translation: |-
+                    While waiting in the hallway thinking, "What do we do, what do we do...," my heart was about to burst.
+                - participant: Kanade
+                  text: |-
+                    NEK!のCDをお渡ししまして。裏にみんなでラブレターを長文で書いたんですけど、その場で読んでいただけました！　嬉しかったです。
+                  translation: |-
+                    We handed them a NEK! CD. We all wrote a long love letter on the back, and they read it right there on the spot! I was happy.
+                - isinterviewer: true
+                  text: |-
+                    そんな偉大な先輩であり、憧れでもあるBAND-MAIDに今回「GOLD」という楽曲を提供してもらいました。その話を最初に聞いたときどう思いましたか？
+                  translation: |-
+                    This time, BAND-MAID—who are such great seniors and whom you also admire—provided the song "GOLD" for you. When you first heard about that, what did you think?
+                - participant: Cocoro
+                  text: |-
+                    普段からBAND-MAIDさんの曲を聴いているからこそ、あれくらいすごい曲が私たちに来るのか、というので……。
+                  translation: |-
+                    Precisely because we listen to BAND-MAID's songs regularly, wondering "Is a song that amazing coming to us?"...
+                - participant: Kanade
+                  text: |-
+                    怯えてたよね。
+                  translation: |-
+                    We were scared, right?
+                - participant: Cocoro
+                  text: |-
+                    めちゃくちゃ嬉しかったんですけど、不安な気持ちもありました。最初「楽曲を作ります」と言っていただいたときに、「ちょっと難しいかもしれないんだけど」とKANAMIさんに言われまして。「ですよね……。でも頑張ります！」と答えたんですけど。本当にどんな曲が来るんだろう、というドキドキでいっぱいでした。
+                  translation: |-
+                    I was really happy, but I also had anxious feelings. At first, when they told us, "We'll make a song," KANAMI said to us, "It might be a little difficult, though." I answered, "Right, I expected that... But I'll do my best!" I was filled with nervous excitement, wondering what kind of song would actually come.
+                - isinterviewer: true
+                  text: |-
+                    こういう曲で、というリクエストではなく、完全にお任せで書いてもらったんですね。
+                  translation: |-
+                    Rather than making a request like "this kind of song," you left it completely up to them to write it, right?
+                - participant: Cocoro
+                  text: |-
+                    はい。最初にデモを作っていただいて、それぞれ手癖とかもあるので「こういう感じにしてもいいですか？」みたいに動画を送ったり、レコーディングのときに直接相談したりして、私たちもアレンジに関しては参加させていただいた形です。
+                  translation: |-
+                    Yes. First, they made a demo for us, and since we each have our own playing habits and such, we sent videos asking things like "Is it okay if we do it like this?" and consulted directly during recording, so we were also able to take part in the arrangement.
+                - participant: Natsu
+                  text: |-
+                    最初にデモをいただいたとき、聴く前に1回深呼吸しましたもん！
+                  translation: |-
+                    When we first received the demo, I took one deep breath before listening!
+                - participant: Kanade
+                  text: |-
+                    一旦寝かす？　みたいな（笑）。
+                  translation: |-
+                    Like, "Let it sit for a bit?" (laughs).
+                - participant: Natsu
+                  text: |-
+                    そうそう、「家に帰ってから聴こうかな」なんて思ったけど、その場ですぐに聴いて。
+                  translation: |-
+                    Yeah, yeah, I thought something like, "Maybe I'll listen after I get home," but I listened right away on the spot.
+                - participant: Cocoro
+                  text: |-
+                    早く聴いて練習しないと！ってね。
+                  translation: |-
+                    Like, "We need to listen and practice soon!"
+                - isinterviewer: true
+                  text: |-
+                    最初に聴いた感想はどうでした？
+                  translation: |-
+                    What was your impression when you first listened to it?
+                - participant: Natsu
+                  text: |-
+                    「KANAMIさんの曲だ！」と思いましたね。当たり前なんですけど「本当にKANAMIさんが作ってくださった曲なんだ」というのがよくわかりました。これをNEK!が演奏したらどうなるんだろう？って、不安とワクワクがありました。
+                  translation: |-
+                    I thought, "This is a KANAMI song!" It's obvious, but I really understood, "This truly is a song that KANAMI made for us." I felt anxiety and excitement, wondering, "What will happen when NEK! plays this?"
+                - isinterviewer: true
+                  text: |-
+                    確かにメロディも各フレーズもKANAMIさん節が炸裂してますよね。ギターはクロマチックに弾きまくりで大変そう……。
+                  translation: |-
+                    Indeed, KANAMI's signature style really bursts out in both the melody and each phrase, doesn't it? The guitar plays chromatically nonstop, and it looks tough...
+                - participant: Natsu
+                  text: |-
+                    いや、もう本当に！　レコーディングまでにKANAMIさんとたくさんやり取りさせていただいて、リハーサルも見に来てくださったり。私が苦手な部分を相談したら、「こういう練習をしたらいいよ」「こういう感じでリズムを取ったらいいよ」と細かく的確に指導してくださったので、この1曲だけでものすごく成長できた楽曲になりました。すごいんですよ、本当に！
+                  translation: |-
+                    Oh, it really is! Before recording, we communicated a lot with KANAMI, and she also came to watch our rehearsals, among other things. When I asked her for advice about parts I'm not good at, she gave me detailed and accurate instruction, saying "You should practice like this" and "You should keep the rhythm like this," so this one track alone became a song where I was able to grow so much. She's amazing, really!
+                - isinterviewer: true
+                  text: |-
+                    2Aの歌のバックでタッピングしていたり、細かいパッセージが随所に盛り込まれていて、ギタリスト冥利に尽きる曲ですね。
+                  translation: |-
+                    You're tapping behind the vocals in the second verse, and detailed passages are included throughout—it's a song that makes you truly glad to be a guitarist, isn't it?
+                - participant: Natsu
+                  text: |-
+                    ピロピロさせていただいて。BAND-MAIDの楽曲でもKANAMIさんはよくタッピングされていますが、NEK!でも結構入れているので、「タッピングやるよね？」「はい！」「じゃあ、こういう感じにしちゃおうか！」と、いろいろ詰め込んでくださいました。ライブも観てくださっていたので、私たちそれぞれ何が得意で何が苦手かをわかった上で楽曲を作っていただいたんです。苦手なところを克服できるように、あえて苦手なフレーズを入れ込んで楽曲制作してくださったので、本当にすごい楽曲になりました。
+                  translation: |-
+                    I got to do some piropiro [fast, high guitar playing]. KANAMI often does tapping in BAND-MAID's songs as well, and we put it in quite a bit in NEK! too, so she packed various things in, saying, "You do tapping, right?" "Yes!" "Then let's make it feel like this!" Since she had also watched our live shows, she made the song for us knowing what each of us is good at and what we're not good at. Because she made the song deliberately including phrases we're not good at so that we could overcome our weak points, it became a truly amazing song.
+                - isinterviewer: true
+                  text: |-
+                    苦手なものを敢えて盛り込むのはすごいことですね。Hikaさんはどうでしょうか？
+                  translation: |-
+                    Deliberately putting in things you're not good at is amazing, isn't it? How about you, Hika?
+                - participant: Hika
+                  text: |-
+                    ボーカルも今まで歌ったことない歌い方が必要でしたし、（ギターの）バッキングもNEK!で普段弾いているものとはレベルが違って、「これ、歌いながら弾けるのか？」という不安の中で挑んだレコーディングと武道館でした。それでも「できるよ、大丈夫だよ」って、KANAMIさんとSAIKIさんがすべてサポートしてくださったので、自分だけでは越えられない壁を一緒に越えてくださいました。この曲を通して自分自身も変えられたと思います。武道館で1曲目に初披露したんですけど、自分で歌いながら鳥肌が立ちました。これまでサポートしてくださったこともそうだし、今までやってきたことを振り返る気持ちで、武道館で「GOLD」を歌いました。
+                  translation: |-
+                    For the vocals too, I needed a singing style I had never sung in before, and the (guitar) backing was also on a different level from what I usually play in NEK!, so I took on the recording and Budokan with the anxiety of "Can I play this while singing?" Even so, KANAMI and SAIKI supported me in everything, saying, "You can do it, it's okay," so they crossed a wall together with me that I couldn't cross by myself. I think I myself was changed through this song too. We performed it for the first time as the first song at Budokan, and I got goosebumps while singing it myself. I sang "GOLD" at Budokan with the feeling of looking back on both how they had supported us so far and what we had done until now.
+                - isinterviewer: true
+                  text: |-
+                    自分にとっても挑戦の曲になったわけですね。
+                  translation: |-
+                    So it became a challenging song for you too, didn't it?
+                - participant: Hika
+                  text: |-
+                    めちゃめちゃ挑戦の楽曲でした。サビの頭が〈high-E〉なんですけど、そんな高音を出したことなくて。これを地声で出せるように、SAIKIさんがストレッチや身体の作り方など、いろいろサポートしてくださいました。新しい自分にも出会えた曲でもあるので、SAIKIさんとKANAMIさんは本当にとっても大きい存在です。
+                  translation: |-
+                    It was a really challenging song. The start of the chorus is "high-E," and I had never reached a high note like that before. So that I could sing it in my chest voice, SAIKI supported me in various ways, such as stretches and how to prepare my body. Since it is also a song where I was able to meet a new side of myself, SAIKI and KANAMI are truly a very big presence to me.
+                - isinterviewer: true
+                  text: |-
+                    楽曲提供だけにとどまらず、プロデュースやディレクション、そしてフィジカルに至るまですべてサポートしてくれたんですね。オフィシャルXにアップされているレコーディング映像では、KANAMIさんがドラムのフィルに言及している場面もありました。
+                  translation: |-
+                    Not stopping at just providing the song, they supported you in everything, including production, direction, and even the physical side, right? In the recording video uploaded to the official X account, there was also a scene where KANAMI mentioned a drum fill.
+                - participant: Cocoro
+                  text: |-
+                    たくさんアドバイスいただきました。レコーディング前に、演奏した動画を1週間ごとにKANAMIさんへ送ることを全員やっていたんです。それを毎回フィードバックでアドバイスいただいて。あと私はAKANEさんからも奏法についてのアドバイスをいただきました。「GOLD」は今までの曲よりもツインペダルを多く使っているので、左足と右足の音量差を無くす練習方法だったり、いろいろ教えていただいて挑みました。さらに、AKANEさんのドラムセットをお借りしてレコーディングをさせていただいたんですよ。ずっとステージで見てきたあの赤いドラムセットでレコーディングさせていただくなんて、恐れ多い……と思いながら。でも今まで聴いていた大好きなあの曲たちを録っているあのドラムセットだから、絶対に同じ音が出るはずだ！と挑戦しました。フレーズに関しては、Natsuが言っていたように、ライブで私たちの演奏を見て、こういうところが苦手なんだろうなというのをKANAMIさんが判断して、それを使ったフレーズを作ってきてくださったんです。私に関してはツインペダルもそうだし、スネアの連打だったり、16分（音符）が絡んでくるフレーズが苦手で、それをたくさん盛り込んでくださった曲だったので、レコーディング中もそうですし、それまでの練習の段階でも自分自身も成長できました。
+                  translation: |-
+                    We received a lot of advice. Before recording, all of us were sending videos of our playing to KANAMI every week. We received advice as feedback on those every time. Also, I received advice from AKANE about playing technique too. Since "GOLD" uses the double pedal more than our songs so far, she taught me various things, such as practice methods to remove the volume difference between my left foot and right foot, and I took it on. Furthermore, I got to borrow AKANE's drum set for the recording. I was thinking, "Getting to record on that red drum set I've always seen on stage—I feel almost unworthy..." But because it's the drum set that recorded those songs I love and have always listened to, it should definitely make the same sound! Thinking that, I took on the challenge. As for the phrases, just as Natsu said, KANAMI watched our playing at live shows, figured out the kinds of things we're probably not good at, and made phrases using those for us. As for me, I'm not good at the double pedal, as well as things like rapid snare hits and phrases involving 16th notes, and since it was a song where she included a lot of those, I myself was able to grow both during the recording and even at the practice stage leading up to it.
+                - isinterviewer: true
+                  text: |-
+                    苦手なフレーズを敢えて盛り込むというのは楽曲提供だけに収まらない、先輩からの試練でもありますね。
+                  translation: |-
+                    Deliberately including phrases you're not good at goes beyond just providing a song—it's also a test from a senior, isn't it?
+                - participant: Cocoro
+                  text: |-
+                    ええ。でもKANAMIさんは本当に優しいんです。レコーディング当日はKANAMIさんが「大丈夫、できる。できるから大丈夫」と、ずっと優しく背中を押してくれる中でやらせていただいて。そのおかげで緊張はなくできました。
+                  translation: |-
+                    Yes. But KANAMI is really kind. On the day of recording, I got to do it while KANAMI gently encouraged me the whole time, saying, "It's okay, you can do it. You can do it, so it's okay." Thanks to that, I was able to do it without feeling nervous.
+                - participant: Natsu
+                  text: |-
+                    女神に見えましたから、本当に。
+                  translation: |-
+                    She looked like a goddess, really.
+                - text: |-
+                    優しいんですけど、「ここはできていないから、こうしよう」って、ちゃんと指摘もしてくださる。優しいだけじゃなく、きっちりと教えてくださって、「こんな素敵な先輩いる？」って思います、本当に。
+                  translation: |-
+                    She's kind, but she also properly points things out, saying, "This part isn't right yet, so let's do it like this." Not just being kind, she teaches us thoroughly, and I truly think, "Is there a senior as wonderful as this?"
+                - isinterviewer: true
+                  text: |-
+                    素晴らしい関係性です。それでAKANEさんと同じ音は出たんですか？
+                  translation: |-
+                    It's a wonderful relationship. So, did you get the same sound as AKANE?
+                - text: |-
+                    ミックスダウンも参加させていただいたんですが、AKANEさんはハイ（高音）が出るそうで、私はハイじゃなくてロー（低音）が強めに出る叩き方をしているって、そこで初めて知りました。なので、ミックスする過程でちょっとハイを足してもらったりして、最終的に聴いたら、「AKANEさんっぽいな」となりました。今まで自分が録ってきた音と、「GOLD」を聴き比べたら全然違う。ドラムセットの効果はもちろん、AKANEさんとKANAMIさんのアドバイスのおかげでもある。いろいろな要因で、今までと違う、より力強い音が出せたなと思っています。
+                  translation: |-
+                    I also got to take part in the mixdown, and I learned there for the first time that apparently AKANE produces the highs (high tones), while I have a way of hitting where the lows (low tones) come out stronger instead of the highs. So during the mixing process, I had them add a little bit of the highs and things like that, and when I listened at the end, it felt like, "That sounds like AKANE." When I compared the sounds I had recorded up to now with "GOLD," they were completely different. Of course, it's the effect of the drum set, and it's also thanks to AKANE's and KANAMI's advice. I think that because of various factors, I was able to produce a stronger sound that is different from before.
+                - text: |-
+                    ドラムもそうですし、ギター含めてヘヴィなサウンドプロダクトで、アンサンブル全体の重心が低くなって、音像もこれまでとはちょっと違いますよね。BAND-MAIDのモダンヘヴィに近くなった。ベースはどうですか？
+                  translation: |-
+                    That's true for the drums, and including the guitar, it has a heavy sound production, the center of gravity of the whole ensemble has become lower, and the sound image is also a little different from before, right? It has become closer to BAND-MAID's modern heavy [sound]. How about the bass?
+                - text: |-
+                    ベースも私が苦手とするものが、真正面から向かってきました。NEK!では指弾きとスラップをよくやっているんですけど、「GOLD」は完全にピック弾きとスラップなんです。「GOLD」のデモをいただく前から、私はピックとスラップの切り替えが本当に苦手という話をしていて、そのときから私はMISAさんから「切り替えはこういうふうにやるんだよ」みたいな手元の動画をいただいたりしていました。「GOLD」のベースラインはMISAさんが考えてくださったもので、ベースラインにMISAさん節がものすごく出ているんです。MISAさんはうねりのニュアンスが本当にすごい。そこが私にはまだ足りなかったので、「そこ、もうちょっと“グッ”ていったほうがいいよ」みたいなアドバイスもたくさんいただいて、本当に苦手克服の期間でした。
+                  translation: |-
+                    For the bass too, things I'm not good at came straight at me. In NEK!, I often play with my fingers and slap, but "GOLD" is completely playing with a pick and slap. Even before we received the demo for "GOLD," I had been talking about how I'm really bad at switching between a pick and slap, and since then, I had been receiving things like videos of her hands from MISA showing, "This is how you switch." The bassline for "GOLD" is one that MISA came up with for us, and MISA's signature style really shows in the bassline. MISA's rolling, wave-like nuance is really amazing. I was still lacking in that, so I also received a lot of advice like, "There, it's better to go 'gu' [push in firmly] a little more," and it was really a period of overcoming my weak points.
+                - isinterviewer: true
+                  text: |-
+                    完成してどうでしたか？
+                  translation: |-
+                    How was it once it was finished?
+                - participant: Kanade
+                  text: |-
+                    「GOLD」だけじゃなく、NEK!の他の楽曲にも活きることをたくさん教えていただいたので、自分の弾くベースラインがより滑らかさを増して、MISAさんに少し近づけたかなという成長を感じました。あとドラムセットだけじゃなく、私もMISAさんの（エフェクトペダル）ボードでレコーディングさせていただいたんです。「すごい、MISAさんの音だ！」という、自分の音じゃないような貴重な機会をいただきました。ボードの写真も「撮っていいですか？」って、撮りました（笑）。
+                  translation: |-
+                    Since she taught me many things that are useful not just for "GOLD" but also for NEK!'s other songs, the basslines I play became smoother, and I felt growth, thinking maybe I got a little closer to MISA. Also, not just the drum set—I too got to record using MISA's (effect pedal) board. I was given a valuable opportunity where it felt like it wasn't my own sound—like, "Amazing, it's MISA's sound!" I also asked, "Can I take a photo of the board?" and took one (laughs).
+                - isinterviewer: true
+                  text: |-
+                    各々が奏法のアドバイスもしてもらった。完全に“BAND-MAIDの妹分”ですね。
+                  translation: |-
+                    Each of you also received advice on playing technique. You're completely "BAND-MAID's little sisters," aren't you?
+                - participant: Natsu
+                  text: |-
+                    そう言うのはおこがましいですが……。
+                  translation: |-
+                    It's presumptuous to say that, though...
+                - participant: Kanade
+                  text: |-
+                    憧れの先輩の妹分なんて恐れ多いですけど、なれたら嬉しい。
+                  translation: |-
+                    Being the little sisters of seniors we admire makes me feel unworthy, though—I'd be happy if we could become that.
+                - participant: Hika
+                  text: |-
+                    歌も演奏もそうなんですけど、楽曲を作るだけじゃなく、「これからNEK!はどうなっていきたいのか」ということも、SAIKIさんとたくさんお話をさせていただいて。もっとバンドとして、NEK!のことを考えるようになったきっかけでもあるので、本当にすべてに対して感謝しかないです。
+                  translation: |-
+                    That's true for singing and playing too, and not just making the song. I also got to talk a lot with SAIKI about what NEK! wants to become going forward. Because it was also what got me to think more about NEK! as a band, I truly have nothing but gratitude for everything.
+                - participant: Natsu
+                  text: |-
+                    楽曲だけの話じゃなく、バンドの悩みとか、そういうことも親身に聞いてくださったので、NEK!の4人の気持ちの部分も締まったと思います。そういう意味でも全部サポートしていただいたなと思いますね。Hikaちゃんも精神を鍛えてもらったので。
+                  translation: |-
+                    Not just talk about the song, they also listened with real care to things like our worries about the band, so I think the mindset of the four of us in NEK! tightened up too. In that sense too, I think they supported us in everything. Since Hika-chan also had her mind strengthened.
+                - participant: Hika
+                  text: |-
+                    Hika：精神鍛えないとこの曲歌えないよ！
+                  translation: |-
+                    You can't sing this song if you don't strengthen your mind!
+                - isinterviewer: true
+                  text: |-
+                    未来へ挑む、力強いメッセージが込められた歌詞ですよね。
+                  translation: |-
+                    The lyrics are filled with a powerful message of taking on the future, aren't they?
+                - participant: Hika
+                  text: |-
+                    本当に。お話しした通りSAIKIさんと、NEK!がこれからどういう未来を見ていきたいのか、「小さい目標からでもいいからみんなで話し合ってこうしていくべきだよ」という話をたくさんさせていただきました。「GOLD」を書く上で、私たちの話もしっかり聞いてくださって。そこから「“この曲を何十年先まで歌い続けたい”と思わせたい」とSAIKIさんが言ってくださったんです。「NEK!ちゃんたちはもっと頑張れるから大丈夫だよ、もっといける」と言ってくれて、その想いが詰め込まれている歌詞だと思いました。私がどうなりたいかをしっかり理解してくださった上で、SAIKIさんから見たNEK!への「こうなっていきたいんじゃないか」「こうなってほしい」という想いが詰まっている曲ですね。歌詞を見て「わあ、すごいカッコいい、こうなりたい！」と、素直にそう思いました。サビもグッとくるフレーズがあって。NEK!っていろんな色があると思っているんんですけど、それを火花に例えて入れているのがカッコいい。
+                  translation: |-
+                    Really. As I mentioned, with SAIKI I got to talk a lot about what kind of future NEK! wants to see going forward, including things like, "Even starting with small goals is fine, so you should all talk together and do things like this." In writing "GOLD," she also listened closely to what we had to say. From there, SAIKI told me, "I want to make you think, 'I want to keep singing this song even decades from now.'" She said, "NEK! can work even harder, so it's okay, you can go even further," and I thought the lyrics are packed with those feelings. She properly understood what I want to become, and based on that, this song is packed with SAIKI's feelings toward NEK! from her perspective, like "Isn't this what you want to become?" and "This is what I want you to become." When I looked at the lyrics, I honestly thought, "Whoa, this is really cool, I want to become like this!" The chorus also has a phrase that really moves me. I think NEK! has many different colors, and it's cool how she put that in comparing them to sparks.
+                - isinterviewer: true
+                  text: |-
+                    〈火花散らした閃光 I believe in me〉ですね。
+                  translation: |-
+                    It's "The flash that scattered sparks, I believe in me," right?
+                - participant: Hika
+                  text: |-
+                    それが私にとって大切なフレーズだなって。全部最高のフレーズなんですけどね。私もSAIKIさんとKANAMIさん、BAND-MAIDさんみたいになりたいなって、素直に思いました。
+                  translation: |-
+                    I felt that is an important phrase to me. All of them are the best phrases, though. I honestly thought, "I want to become like SAIKI, KANAMI, and BAND-MAID too."
+                - isinterviewer: true
+                  text: |-
+                    そんな楽曲の初披露が日本武道館だった。
+                  translation: |-
+                    And the first performance of such a song was at Nippon Budokan.
+                - participant: Hika
+                  text: |-
+                    なので、もう鳥肌立ちましたよ！　武道館に自分の声が響いているし、「「GOLD」歌ってるぞ……」と。緊張はあったんですけど、それを越えてやるぞという気持ちが強くて。この曲を歌い始めたときにスイッチが入る、だからこの曲を1曲目に持ってきたことは大正解だったなって思いました。バンドとしてもすごく成長できた曲だし、自信がついた曲でもある。緊張や不安とかいろんな感情がある中でステージに立っての1曲目だったので、この曲に救われたと同時に、また新しいNEK!として立ち向かっていく感覚がありました。……やっぱりカッコいいですよ、歌詞もすべて。武道館で披露して、さらにカッコよくなりましたね。
+                  translation: |-
+                    So, I really got goosebumps! My own voice was echoing in Budokan, and [I thought,] "I'm singing 'GOLD'..." There was nervousness, but the feeling of "I'm going to overcome it" was strong. When I start singing this song, a switch flips on, so I thought putting this song as the first song was completely the right choice. It is a song where we were able to grow a lot as a band, and also a song where we gained confidence. Because it was the first song after stepping on stage with various emotions like nervousness and anxiety, at the same time as being saved by this song, there was a feeling of facing it again as a new NEK!. ...It really is cool, the lyrics and everything. After performing it at Budokan, it became even cooler.
+                - isinterviewer: true
+                  text: |-
+                    武道館でNEK!を初めて観た人も多かったと思うんです。そこからさらにNEK!を知る人、これからNEK!を知る人に何を伝えていきたいですか？
+                  translation: |-
+                    I think there were many people who saw NEK! for the first time at Budokan. What do you want to convey to the people who get to know NEK! further from there, and the people who will get to know NEK! from now on?
+                - participant: Cocoro
+                  text: |-
+                    今、ガールズバンドはいっぱいいるじゃないですか。その中でNEK!が今まで“スラングロック”というものを掲げて活動してきたんだということをまず知ってもらいたいですし、それを知った上で、いろんな曲を聴いてもらいたいし、ライブに足を運んでもらいたい。今回はオープニングアクトで1日5曲演奏させていただきましたけど、ワンマンはもっと曲を聴いてもらえるし、ワンマンでは各々が喋ることもあるので、人間性も知ってほしい。オープニングアクトの時間では伝えきれなかった部分をもっと知ってもらいたいですね。NEK!らしさをもっと感じてもらいたいなって思っています。
+                  translation: |-
+                    Right now, there are a lot of all-girl bands, right? Among them, first I want people to know that NEK! has been active up to now putting forward something called "Slang Rock," and knowing that, I want them to listen to various songs and come to our live shows. This time as the opening act we got to play 5 songs a day, but at a solo show people can listen to more songs, and at a solo show each of us sometimes talks too, so I want them to know our personalities as well. I want them to learn more about the parts we couldn't fully convey during the opening act time. I think I want them to feel more of our "NEK!-ness."
+                - isinterviewer: true
+                  text: |-
+                    その“NEK!らしさ”は何だと思います？
+                  translation: |-
+                    What do you think that "NEK!-ness" is?
+                - participant: Cocoro
+                  text: |-
+                    時代に媚を売りすぎない楽曲作りはポリシーというか、アイデンティティだと思っています。逆行まではいかないけど、今の流行りを追いすぎない、自分らしさをちゃんと持って作っていることは誇りに思っています。ライブのセットリストやMCで何を話すかも自分たちでしっかり考えているから、他のバンドとは違うライブをしていると思っています。そういう独自性がNEK!らしさだなと思います。
+                  translation: |-
+                    I think songwriting that doesn't try too hard to please the times is our policy, or rather, our identity. It doesn't go as far as going against the times, but I'm proud that we don't chase current trends too much and make songs while properly holding onto who we are. Because we also think carefully on our own about our live setlists and what to talk about during the MC, I think we put on live shows that are different from other bands. I think that kind of uniqueness is "NEK!-ness."
+                - participant: Natsu
+                  text: |-
+                    それこそ、この「GOLD」が私たちのメッセージです。この曲が、私たちが今思っていること、掲げたいことだと本当に思います。SAIKIさんからのメッセージでもあると思うし、これを自分たちが常日頃から掲げていかなきゃいけないと思いますね。なんてったって1位ですからね、「GOLD＝金」は！
+                  translation: |-
+                    That's exactly it, this song "GOLD" is our message. I truly think this song is what we are thinking right now and what we want to stand for. I think it is also a message from SAIKI, and I think we ourselves have to keep standing for this every day. After all, it's 1st place, "GOLD = gold [medal]"!
+                - isinterviewer: true
+                  text: |-
+                    自分たちを奮い立たせる曲でもあるし、これから知ってもらうための名刺代わり、提示していきたい代表曲ができた。それを引っ提げて来年1月から全国ツアー＜NEK! LIVE TOUR 2027＞が始まります。
+                  translation: |-
+                    It is also a song that lifts you up, and you now have a signature song that you want to keep presenting—something like a business card for people to get to know you from now on. Bringing that with you, the nationwide tour NEK! LIVE TOUR 2027 starts in January next year.
+                - participant: Cocoro
+                  text: |-
+                    全国ツアーは2回目になるんですけど、初めて行く場所もありますし、規模もだいぶ拡大してやらせていただけるんです。Hikaの地元長崎にも行くし、LIQUIDROOMも4人で「いつか立ってみたいね」とずっと言ってた場所なので、嬉しいですね。個人的には私は神奈川出身で、F.A.D YOKOHAMAへよく行っていて。本当に歴史があるライブハウスですし、そこに立てるのがすごく嬉しいです。あと、千葉LOOKさんが8月に退去しちゃうと伺って……。今の千葉LOOKに立つことが出来るなんて光栄ですし。それにNEK!の結成日は2月10日なんですけど、結成日当日にライブをするのは今回が初めてなので、特別な日になるだろうなと思ってます。本当にNEK!の規模が拡大しているのを、スケジュール見て実感できるツアーになってますね。
+                  translation: |-
+                    This will be our 2nd nationwide tour, there are places we are going to for the first time, and we also get to do it on a much larger scale. We're going to Hika's hometown, Nagasaki, too, and LIQUIDROOM is also a place where the four of us had always been saying, "We want to stand there someday," so I'm happy. Personally, I'm from Kanagawa, and I used to go to F.A.D YOKOHAMA often. It really is a live house with history, and I'm very happy to be able to stand there. Also, I heard that Chiba LOOK is moving out in August... It's an honor to be able to stand at the current Chiba LOOK, too. Plus, NEK!'s formation date is February 10, and this is the first time we're doing a live show on the actual day of our formation, so I think it will probably be a special day. It has really become a tour where you can feel NEK!'s scale expanding by looking at the schedule.
+                - participant: Hika
+                  text: |-
+                    さっきの“NEK!らしさ”に繋がるんですけど、ツアーの裏テーマがあって。「自分たちは何者なんだ？」「NEK!はどういうバンドなのか？」というのをあらためて考えていきたいんです。NEK!のバンドとしての“らしさ”を考えていきたいし、自分らしさ、1人ひとりの個性を磨くツアーにもしたいと思っています。
+                  translation: |-
+                    It connects to the "NEK!-ness" from earlier, and the tour has an underlying theme. We want to think once again about "Who are we?" and "What kind of band is NEK!?" We want to think about our "NEK!-ness" as a band, and we also want to make it a tour where we polish being ourselves, each person's individuality.
+                - participant: Natsu
+                  text: |-
+                    NEK!は来年2月で4年目に入るんですけど、あらめて「“NEK!とはなんぞや？”をしっかり考えたいね」とみんなで話したんです。このままじゃダメという反省もみんなそれぞれあるだろうし、もっともっとステップアップしていくために、しっかりNEK!のことを考えるツアーにしたい。もちろん「Natsuとは何なのか？」もそうだし、各々が何者なのかを見つけられるツアーにできたら、もっとNEK!が魅力的になるんじゃないかなと思っています。それは「GOLD」という素敵な曲をいただいて、あらためて考える機会をたくさんいただいたので、それを磨いていくためには、やっぱり自分たちがもっともっといろんなことを考えてライブをしていかなきゃいけないなと。それを裏テーマにしました。
+                  translation: |-
+                    NEK! will enter our 4th year next February, and once again we all talked, saying, "We want to properly think about 'What is NEK!?'" Each of us probably also has reflections like, "We can't stay like this," and in order to step up more and more, we want to make this a tour where we properly think about NEK!. Of course, "What is Natsu?" is part of that too, and if we can make it a tour where each of us can find who we are, I think NEK! might become even more appealing. Because we received the wonderful song 'GOLD' and were given many opportunities to take a fresh look at things, I feel that in order to polish that, we really have to consider many more things ourselves as we play live shows. We made that the underlying theme.
+                - participant: Hika
+                  text: |-
+                    だから、それをツアー中に見つけて言いたいですね、ファイナルのMCで。「NEK!、変わったな」と実感してほしいのもあります、ファンの皆さんに。日本武道館ワンマンをやりたいのが、NEK!の大きな目標のひとつだし、そのためにはまずこの全国ツアーを全公演ソールドさせたいです！
+                  translation: |-
+                    So, I want to find that during the tour and say it, during the MC at the final show. I also want the fans to truly feel, "NEK! has changed." Wanting to do a Nippon Budokan solo show is one of NEK!'s big goals, and for that, first I want to sell out every show of this nationwide tour!
+    part-of:
+      media:
+        year: 2026
+        id: barksgold
+
+- update:
+    media:
+      year: 2026
+      id: barksgold
+    date: 2026-12-23
+    text:
+    - Added the interview
+    - Added the translation of the interview
+    part-of:
+      media:
+        year: 2026
+        id: barksgold
+
+- webimage:
+    domain: barks.jp
+    page: 1110792
+    id: 10
+    label: Interview
+    info: Cocoro
+    published-date: 2026-12-22
+    url: 'https://new-img.barks.jp/wp-content/uploads/2026/12/21150812/20261201NEKI010.jpg'
+    context:
+    - media:
+        year: 2026
+        id: barksgold
+    part-of:
+      webpage:
+        domain: barks.jp
+        page: 1110792
+
+- webimage:
+    domain: barks.jp
+    page: 1110792
+    id: 162
+    label: Interview
+    info: Hika
+    published-date: 2026-12-22
+    url: 'https://new-img.barks.jp/wp-content/uploads/2026/12/21151149/20261201NEKI162.jpg'
+    context:
+    - media:
+        year: 2026
+        id: barksgold
+    part-of:
+      webpage:
+        domain: barks.jp
+        page: 1110792
+
+- webimage:
+    domain: barks.jp
+    page: 1110792
+    id: 170
+    label: Interview
+    info: Hika
+    published-date: 2026-12-22
+    url: 'https://new-img.barks.jp/wp-content/uploads/2026/12/21150635/20261201NEKI170.jpg'
+    context:
+    - media:
+        year: 2026
+        id: barksgold
+    part-of:
+      webpage:
+        domain: barks.jp
+        page: 1110792
+
+- webimage:
+    domain: barks.jp
+    page: 1110792
+    id: 208
+    label: Interview
+    info: Natsu
+    published-date: 2026-12-22
+    url: 'https://new-img.barks.jp/wp-content/uploads/2026/12/21150726/20261201NEKI208.jpg'
+    context:
+    - media:
+        year: 2026
+        id: barksgold
+    part-of:
+      webpage:
+        domain: barks.jp
+        page: 1110792
+
+- webimage:
+    domain: barks.jp
+    page: 1110792
+    id: 229
+    label: Interview
+    info: Natsu
+    published-date: 2026-12-22
+    url: 'https://new-img.barks.jp/wp-content/uploads/2026/12/21151153/20261201NEKI229.jpg'
+    context:
+    - media:
+        year: 2026
+        id: barksgold
+    part-of:
+      webpage:
+        domain: barks.jp
+        page: 1110792
+
+- webimage:
+    domain: barks.jp
+    page: 1110792
+    id: 231
+    label: Interview
+    info: Kanade
+    published-date: 2026-12-22
+    url: 'https://new-img.barks.jp/wp-content/uploads/2026/12/21151203/20261201NEKI231.jpg'
+    context:
+    - media:
+        year: 2026
+        id: barksgold
+    part-of:
+      webpage:
+        domain: barks.jp
+        page: 1110792
+
+- webimage:
+    domain: barks.jp
+    page: 1110792
+    id: 232
+    label: Interview
+    info: Kanade
+    published-date: 2026-12-22
+    url: 'https://new-img.barks.jp/wp-content/uploads/2026/12/21150836/20261201NEKI232.jpg'
+    context:
+    - media:
+        year: 2026
+        id: barksgold
+    part-of:
+      webpage:
+        domain: barks.jp
+        page: 1110792
+
+- webimage:
+    domain: barks.jp
+    page: 1110792
+    id: 380
+    label: Interview
+    published-date: 2026-12-22
+    url: 'https://new-img.barks.jp/wp-content/uploads/2026/12/21150451/20261201NEKI380.jpg'
+    context:
+    - media:
+        year: 2026
+        id: barksgold
+    part-of:
+      webpage:
+        domain: barks.jp
+        page: 1110792
+
+- webimage:
+    domain: barks.jp
+    page: 1110792
+    id: 402
+    label: Interview
+    published-date: 2026-12-22
+    url: 'https://new-img.barks.jp/wp-content/uploads/2026/12/21151037/20261201NEKI402-1.jpg'
+    local-copy: true
+    context:
+    - media:
+        year: 2026
+        id: barksgold
+    part-of:
+      webpage:
+        domain: barks.jp
+        page: 1110792
+
+- webimage:
+    domain: barks.jp
+    page: 1110792
+    id: 42
+    label: Interview
+    info: Cocoro
+    published-date: 2026-12-22
+    url: 'https://new-img.barks.jp/wp-content/uploads/2026/12/21151157/20261201NEKI042.jpg'
+    context:
+    - media:
+        year: 2026
+        id: barksgold
+    part-of:
+      webpage:
+        domain: barks.jp
+        page: 1110792
+
+- webpage:
+    domain: barks.jp
+    page: 1110792
+    label: Interview
+    published-date: 2026-12-22
+    url: 'https://barks.jp/news/1110792/'
+    image:
+    - 10
+    - 42
+    - 162
+    - 170
+    - 208
+    - 229
+    - 231
+    - 232
+    - 380
+    - 402
+    part-of:
+      media:
+        year: 2026
+        id: barksgold
+

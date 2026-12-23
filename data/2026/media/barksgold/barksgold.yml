@@ -1,0 +1,30 @@
+mediawritten:
+  year: 2026
+  id: barksgold
+  cover-image:
+    webimage:
+      domain: barks.jp
+      page: 1110792
+      id: 402
+  publication: Barks
+  issue: GOLD release
+  designation: Interview
+  member:
+  - NEK!
+  published-date: 2026-12-22
+  journalist: 冬将軍 (Fuyushogun)
+  article-page: 'https://barks.jp/news/1110792/2/'
+  part-of:
+    group:
+      id: media
+      group: 2026
+  description:
+  - Interview with NEK! about performing at BAND-MAID's Nippon Budokan shows and their experience working on the song "GOLD".
+  categories:
+  - mainmedia
+  multimedia:
+    main:
+      webimage:
+        domain: barks.jp
+        page: 1110792
+        id: 380

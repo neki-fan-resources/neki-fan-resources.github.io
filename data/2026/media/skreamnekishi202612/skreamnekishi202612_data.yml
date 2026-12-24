@@ -1,3 +1,311 @@
+- display:
+    media:
+      year: 2026
+      id: skreamnekishi202612
+    blocks:
+    - basicblock:
+        id: main
+        label: main
+        sections:
+        - basicsection:
+            subsections:
+            - textsubsection:
+                lines:
+                - line:
+                  - text: '←  '
+                  - element:
+                      media:
+                        year: 2026
+                        id: skreamnekishi202610
+            - textsubsection:
+                multimedia:
+                  postximage:
+                    post: 2136004903277654169
+                    image: HaScPFxa8AEhDov
+                lines:
+                - line:
+                  - text: In this sixth and final installment of the column, the four members of NEK! reflect on 2026 in a self-interview.
+                - line:
+                  - text: They talk about how they grew as a band through their major debut and first nationwide tour, share lighthearted stories from traveling together, and discuss their experience writing the Skream! column series.
+                  - newline: '-'
+                  - text: A key highlight of the discussion is their appearance as the opening act for BAND-MAID's two-day Nippon Budokan shows, from their reaction to the surprise announcement to their feelings on stage.
+                - line:
+                  - text: They finish by sharing their personal and band goals for 2027, including preparing for their first overseas show, and leave closing messages of gratitude for their fans.
+    - basicblock:
+        id: translation
+        label: Translation
+        sections:
+        - basicsection:
+            subsections:
+            - textsubsection:
+                lines:
+                - line:
+                  - text: The translation was done using Google Gemini, with continuous additional inputs for accuracy.
+                  - newline: '-'
+                  - newline: '-'
+                  - newline: '-'
+            - interviewsubsection:
+                lines:
+                - participant: Hika
+                  text: |-
+                    この1年は初めての全国ツアーにメジャーデビュー、いろいろなイベントに出演させていただいたり、本当に怒涛の年だったね。初回の『NEK!の #ネキ史』で集まった時と比べるとかなり成長したんじゃないかなと思うんだけど…自分たちが変わったな、成長したなと思える部分はありますか？
+                  translation: |-
+                    This past year, with our first nationwide tour, our major debut, and getting to appear at various events, it really was an intense year, wasn't it? Compared to when we gathered for the first NEK!の #ネキ史, I think we have grown quite a bit... Are there any areas where you feel we have changed or grown?
+                - participant: Cocoro
+                  text: |-
+                    1人1人が音楽やバンドについて、より深く考えられるようになったかなと思っていて。それによって、ステージ上での表現力もさらにこの1年で増したんじゃないかなって思ってます。
+                  translation: |-
+                    I think each of us has become able to think more deeply about music and the band. Because of that, I think our expressiveness on stage has also increased even more over this past year.
+                - participant: Hika
+                  text: |-
+                    私もそこはすごく同じ気持ちです。Natsuは？
+                  translation: |-
+                    I really feel the same way about that too. How about you, Natsu?
+                - participant: Natsu
+                  text: |-
+                    全国ツアーも東名阪ツアーもやったということで、より一層団結力は高まったのかなと思います。みんなで話し合いもたくさんしたし、一緒にいる時間が長ければ長いほどお互いのこともよく知れたので、すごい濃い1年を過ごせたなって思います！
+                  translation: |-
+                    Since we did both a nationwide tour and a Tokyo-Nagoya-Osaka tour, I think our unity became even stronger. We also had a lot of discussions together, and the longer we spent time together, the better we got to know each other, so I think we were able to spend a really rich year!
+                - participant: Hika
+                  text: |-
+                    Kanadeは？
+                  translation: |-
+                    How about you, Kanade?
+                - participant: Kanade
+                  text: |-
+                    たくさんライブをしたので、演奏・ライブ力が上がったんじゃないかなって思います。トライして、すぐ反省して、またトライできるっていう素敵な環境だったので。
+                  translation: |-
+                    Since we did a lot of live shows, I think our playing and live performance skills improved. It was a wonderful environment where we could try something, reflect right away, and try again.
+                - participant: Hika
+                  text: |-
+                    確かにそうだよね。初の全国ツアーやメジャーデビュー、MV撮影やレコーディングもたくさんやってきて、このメンバーと駆け抜けてきたわけですが…全国ツアーで印象に残っているエピソードはありますか？
+                  translation: |-
+                    That's true, isn't it? We have done our first nationwide tour, our major debut, and many MV shoots and recordings, and we have run through it all together, the four of us... Are there any memorable stories from the nationwide tour?
+                - participant: Cocoro
+                  text: |-
+                    私1個あります！車で移動してる時に、寝てるはずのHikaがNEK!の曲をしっかりめに歌ってたことがあって(笑)。びっくりすると同時に、「根っからのボーカリストだな」って感心しました。
+                  translation: |-
+                    I have one! When we were traveling by car, Hika, who was supposed to be sleeping, was singing a NEK! song pretty clearly (laughs). I was surprised, and at the same time, I was impressed and thought, "She's a vocalist at heart."
+                - participant: all
+                  text: |-
+                    （笑）
+                  translation: |-
+                    (laughs)
+                - participant: Hika
+                  text: |-
+                    いつも機材車の隣にはなっちゃんがいるんだけど、最近相手にしてくれなくなっちゃって…
+                  translation: |-
+                    Nacchan is always next to me in the equipment van, but lately she hasn't been paying attention to me...
+                - participant: Natsu
+                  text: |-
+                    ちょっと待って！（笑） いっぱい話してるやん！
+                  translation: |-
+                    Wait a second! (laughs) We talk a lot!
+                - participant: Hika
+                  text: |-
+                    こないだも、私が尾崎豊さんの曲を歌っていて、いつもノッてくれるNatsuが目をそっと開けたあと、またつぶり直して寝てしまって。「あ、もう歌ってくれないんだ」っていう悲しさもありつつ、これからもそんな私でいようと思います。
+                  translation: |-
+                    The other day too, I was singing a Yutaka Ozaki song, and Natsu, who always joins in with me, gently opened her eyes, then closed them again and went to sleep. Even though I felt a little sad thinking, "Oh, she won't sing with me anymore," I think I'll keep being myself like that anyway.
+                - participant: Natsu
+                  text: |-
+                    歌おうね、一緒にね（笑）。いや、いいんですよ。こっちは「いい声だな」って思いながら眠りについているので。癒やされております、ありがとうございます。
+                  translation: |-
+                    Let's sing, together (laughs). No, it's fine. On my side, I'm falling asleep thinking, "What a nice voice." It's soothing for me, thank you.
+                - participant: Hika
+                  text: |-
+                    （笑）。ほかにツアーで印象に残ってることはありますか？
+                  translation: |-
+                    (laughs) Is there anything else memorable from the tour?
+                - participant: Natsu
+                  text: |-
+                    ライブのことじゃなくて申し訳ないんですが…各地でみんなで食べたご飯は本当に美味しかった！ ツアーの醍醐味だなと思ったし、来年も楽しみですね。
+                  translation: |-
+                    I'm sorry it's not about the live shows... The food we all ate in each place was really delicious! I thought that's the best part of touring, and I'm looking forward to next year too.
+                - participant: Hika
+                  text: |-
+                    それでいうと、ツアーに限らずなんですけど…やっぱりKanadeはグミが好きなんだなっていうのが印象に残ってます。機材車でもなんかもぐもぐしてるなと思ったら、常にグミを食べてる（笑）。
+                  translation: |-
+                    Speaking of that, it's not limited to the tour, but... what left an impression on me is that Kanade really does like gummies. Even in the equipment van, when I notice she's munching on something, she's always eating gummies (laughs).
+                - participant: Kanade
+                  text: |-
+                    いっぱい持っていきました（笑）。来年もグミづくしで！任せてください！
+                  translation: |-
+                    I brought a lot (laughs). Next year will be full of gummies too! Leave it to me!
+                - participant: Cocoro
+                  text: |-
+                    あと！今年、Skream!さんでコラムを連載させてもらって。読者の皆さんに私たちのそれぞれのルーツとか、音楽に対しての想いとかをしっかり届けられたのも良かったよね。ずっと「連載を自分たちでやれたら嬉しいね」って話していたのが叶って嬉しかった。
+                  translation: |-
+                    Also! This year, we got to write a column series for Skream!. It was also great that we were able to properly share each of our roots and our feelings about music with the readers, wasn't it? We had always been talking about how "it would be nice if we could do a column series ourselves," so I was happy that it came true.
+                - participant: Kanade
+                  text: |-
+                    楽しかったね。難しいかなと思ったけど、結構スラスラ書けたかも。
+                  translation: |-
+                    It was fun, wasn't it? I thought it might be difficult, but I think I was able to write it pretty smoothly.
+                - participant: Cocoro
+                  text: |-
+                    私は、読者の方が読みやすい文量に収めるのに苦戦したな。話したいことがまだまだあるので、もう1回やらせてほしいですね！(笑)
+                  translation: |-
+                    As for me, I struggled to keep it to a length that was easy for the readers to read. There are still so many things I want to talk about, so I'd like them to let us do it one more time! (laughs)
+                - participant: Natsu
+                  text: |-
+                    語り足りないね。今回は過去のことを中心に書いたから、今のこととか未来のことももっと書きたいなって思いました！
+                  translation: |-
+                    We haven't talked enough, have we? Since we wrote mainly about the past this time, I thought I'd like to write more about the present and the future too!
+                - participant: Hika
+                  text: |-
+                    そしてこの1年のハイライトといえば、大先輩・BAND-MAIDさんの日本武道館2Daysでのオープニングアクト出演！決まった時のこと、みんな覚えてますか？
+                  translation: |-
+                    And speaking of highlights from this past year, appearing as the opening act for our great seniors BAND-MAID's 2-day Nippon Budokan shows! Does everyone remember when it was decided?
+                - participant: Natsu
+                  text: |-
+                    覚えてますよ！みんなこれはね。
+                  translation: |-
+                    I remember! Everyone remembers this one.
+                - participant: Cocoro
+                  text: |-
+                    NEK!のSNSで投稿している映像でも見てもらえるんですが…NatsuとKanadeが腰を抜かして「えーっ！」ってなってた。ずっと憧れていたBAND-MAID先輩に信じられないくらいの大役を任せてもらって、嬉しい気持ちと「私たちでいいのか」っていう不安な気持ちが入り混じりながら帰ったのを覚えてるな。
+                  translation: |-
+                    You can also see it in the video posted on NEK!'s SNS... Natsu and Kanade's legs gave out and they went, "Whaaat?!" Being entrusted with such an unbelievable major role by our seniors BAND-MAID, whom we had always admired, I remember going home with mixed feelings of happiness and anxiety, wondering, "Is it really okay for it to be us?"
+                - participant: Hika
+                  text: |-
+                    BAND-MAIDの皆さんが「サプラーイズ！」って、優しくて可愛いテンション感で言ってくださったけど…そのテンションからは想像できない、すごい大々的なサプライズで。「うわーっ！」ってなって、言葉にできない感情になりました。
+                  translation: |-
+                    Everyone in BAND-MAID said "Surpriiise!" with gentle and cute energy... but it was a huge, grand surprise that you couldn't imagine from that energy. I went "Whoa!" and felt emotions I couldn't put into words.
+                - participant: Cocoro
+                  text: |-
+                    大役すぎて、受け入れるのに時間がかかったよね。
+                  translation: |-
+                    It was such a big role that it took time to accept it, didn't it?
+                - participant: Hika
+                  text: |-
+                    1回、時が止まった感じはありましたね。実際にその大舞台に立ってみて、みんなはどうでしたか？
+                  translation: |-
+                    For a moment, it felt like time stopped. How did everyone feel when we actually stood on that big stage?
+                - participant: Kanade
+                  text: |-
+                    まず日本武道館っていう会場が、「大きいな」って思いました。見上げたところにお客さんがいるっていうのが不思議で、温かい人たちに囲まれているなっていう感じがした。
+                  translation: |-
+                    First, I thought the venue Nippon Budokan was "so big." It felt strange to look up and see the audience up there, and it felt like we were surrounded by warm people.
+                - participant: Hika
+                  text: |-
+                    しかも2Days任せていただいてね…1日目はどうだった？
+                  translation: |-
+                    And we were even entrusted with 2 days... How was Day 1?
+                - participant: Cocoro
+                  text: |-
+                    もちろんプレッシャーもあったけど、何よりあの場にいた全てのお客さんの優しさ、温かさに本当に救われました。ステージに上がった時に温かい拍手と歓声をいただいて、もう助けられたなーって思いました！
+                  translation: |-
+                    Of course there was pressure too, but above all, I was really saved by the kindness and warmth of everyone in the audience there. When we went up on stage, we received warm applause and cheers, and I thought, "They really helped us out!"
+                - participant: Hika
+                  text: |-
+                    本当に優しさに救われましたね。で、2日目はかなでんが裸足でね。
+                  translation: |-
+                    We really were saved by their kindness. And on Day 2, Kanaden went barefoot, right?
+                - participant: Kanade
+                  text: |-
+                    やりましたよ、初裸足！ 日本武道館で裸足って、縁起いいなって思って。
+                  translation: |-
+                    I did it, my first time barefoot! I thought being barefoot at Nippon Budokan would be good luck.
+                - participant: Cocoro
+                  text: |-
+                    今までスタジオとかでもやってなかったことを、あの場でやる度胸がすごいよね。
+                  translation: |-
+                    Having the courage to do something there that you had never even done in the studio before is amazing.
+                - participant: Kanade
+                  text: |-
+                    やっぱりMISAさん（BAND-MAID Ba.）みたいになりたくて、まず見た目から入ってみようかなと(笑)。当日のリハで初めて脱いでやってみたら「めっちゃやりやすい！」ってなって。
+                  translation: |-
+                    I really wanted to be like MISA (BAND-MAID Ba.), so I thought I'd start with the look first (laughs). When I took my shoes off and tried it for the first time at rehearsal that day, I was like, "This is so easy to play!"
+                - participant: Hika
+                  text: |-
+                    リハの時にびっくりしたよ、「あれ、裸足！？」って（笑）。すごい行動力。Natsuはどうだった？
+                  translation: |-
+                    I was surprised during rehearsal, like, "Wait, barefoot?!" (laughs). Such great initiative. How about you, Natsu?
+                - participant: Natsu
+                  text: |-
+                    憧れてた舞台だったから、その分感動がすごく大きかったです。NEK!のタオルを掲げてくださってる方もいらっしゃって、武道館に「NEK!」という名前が存在することに対して、「今、すごいことが起きてるな」って思いました。それにBAND-MAIDさんがずっと優しくサポートしてくださって、感謝の気持ちが溢れっぱなしの2日間だったなって思います。
+                  translation: |-
+                    Because it was a stage I had dreamed of, I was moved that much more. There were also people holding up NEK! towels, and with the name "NEK!" existing at Budokan, I thought, "Something amazing is happening right now." Also, BAND-MAID kindly supported us the whole time, so I think those were 2 days overflowing with gratitude.
+                - participant: Hika
+                  text: |-
+                    私も、本当に感謝しかないですし、愛がある大先輩だなってすごく思いました。武道館でNEK!の音が鳴り響いた瞬間はもう、忘れられないです。
+                  translation: |-
+                    For me too, I truly have nothing but gratitude, and I really thought they are great seniors full of love. I will never forget the moment NEK!'s sound echoed through Budokan.
+                - participant: Natsu
+                  text: |-
+                    Hikaはフロントマンとして、武道館に立ってみてどうだったの？
+                  translation: |-
+                    How was it for you, Hika, standing at Budokan as the frontman?
+                - participant: Hika
+                  text: |-
+                    「これが日本武道館か」っていう感じでした。今までお客さんとしてアーティストを観に行くことしかしてなかったから、実際に自分が立って歌って、自分の声が武道館に響いてるっていう嬉しさと感動で。この経験を経て、また自分たちの力で立ちたいなっていうのがより強くなりました。フロントマンとしても成長できた2日間だったし、バンドとしても個人としても、もっともっと成長していきたいなって思いました。
+                  translation: |-
+                    It felt like, "So this is Nippon Budokan." Until now, I had only ever gone to watch artists as an audience member, so actually standing there and singing, and having my own voice echo in Budokan, brought such happiness and emotion. Through this experience, my desire to stand there again on our own strength became even stronger. Those were 2 days where I was able to grow as a frontman too, and I thought that I want to grow more and more, both as a band and as an individual.
+                - participant: Hika
+                  text: |-
+                    では…武道館を経てここからさらに突き進んでいきたいNEK!ですが、来年はこんなことに挑戦したいっていう個人的な野望やバンドの目標を聞かせてください！
+                  translation: |-
+                    Well then... After Budokan, NEK! wants to push forward even further from here, so please tell me your personal ambitions or band goals for things you want to take on next year!
+                - participant: Cocoro
+                  text: |-
+                    私はいろいろやりたいことがあるんですけど、来年は初の海外も決まってるじゃないですか！もっとワールドワイドに活躍できるアーティストになれるように英語を勉強したいです。今もやってるけどまだ全然身についてないので、英語を話せるようになりたいなって思ってます！
+                  translation: |-
+                    I have various things I want to do, and our first overseas show is already decided for next year, right? I want to study English so I can become an artist who can be active more worldwide. I'm working on it now too, but I haven't really learned it at all yet, so I want to be able to speak English!
+                - participant: Hika
+                  text: |-
+                    素晴らしい！ それめっちゃ大事ですよね。
+                  translation: |-
+                    Wonderful! That is really important, isn't it?
+                - participant: Kanade
+                  text: |-
+                    私は個人の目標でもあるしバンドとしての目標でもあるんですけど、自分のベースの音も含めて、バンドサウンドをもっと底上げしたいなって。音を追求する1年にしたいなって思ってます。
+                  translation: |-
+                    For me, it is both a personal goal and a goal as a band, but including my own bass sound, I want to raise the overall level of the band's sound even more. I'm thinking I want to make it a year of pursuing sound.
+                - participant: Natsu
+                  text: |-
+                    私は、BAND-MAIDさんをはじめ、いろんなバンドを観させていただいて、やっぱりオリジナリティあるライブを作りたいなって思いました。そこはNEK!の課題でもあると思うから、ライブに来てくれた人にしか見せられない工夫をもっと挑戦していきたいです。
+                  translation: |-
+                    After getting to watch various bands, starting with BAND-MAID, I thought that I really want to create live shows with originality. I think that is also a challenge for NEK!, so I want to try more creative ideas that can only be shown to people who come to our live shows.
+                - participant: Hika
+                  text: |-
+                    みんなモチベーションが高くていいね！私も個人的な目標というか課題として、もっとフロントマンとして成長したいし、バンドとしても演奏力やパフォーマンス面などトータル含めて、もっとさらにかっこいいバンドになれるように成長していきたいです！
+                  translation: |-
+                    Everyone's motivation is so high, that's great! As a personal goal, or rather a challenge for myself too, I want to grow more as a frontman, and as a band as well, including our playing ability, performance side, and everything overall, I want us to grow so we can become an even cooler band!
+                - participant: Hika
+                  text: |-
+                    それでは最後に、応援してくださるファンの皆さんへメッセージを1人ずつお願いします！
+                  translation: |-
+                    Well then, finally, please give a message one by one to all the fans who support us!
+                - participant: Cocoro
+                  text: |-
+                    いつも応援ありがとうございます！私たちとファンの皆さんは切っても切れない運命共同体なので、これからも一緒にたくさんいろんな夢を叶えていきましょう！これからもよろしくお願いします！
+                  translation: |-
+                    Thank you for always supporting us! Since we and all of our fans are inseparable and share the same destiny, let's keep making lots of different dreams come true together from now on! Thank you for your continued support!
+                - participant: Kanade
+                  text: |-
+                    2026年もNEK!を応援してくださり本当にありがとうございました。いつも見てくれてるファンの方のおかげで作品を作れるし、ライブもできるし、いろんなことさせてもらってるので、来年もいっぱい恩返しできるように活動頑張ります。よろしくお願いします！
+                  translation: |-
+                    Thank you so much for supporting NEK! in 2026 as well. Because of the fans who always watch us, we can create works, do live shows, and get to do many things, so next year too, we will work hard in our activities so we can give back to you a lot. Thank you for your continued support!
+                - participant: Natsu
+                  text: |-
+                    2027年、NEK!は4年目になるので、もっともっと成長した姿を見せていかなきゃいけないなと思っています。その原動力になってるのは間違いなくNEK!のファンの皆様なので、皆さんがいて私たちがいるということを胸に刻み、これからも素敵な関係値を築いていけたらなと思います。よろしくお願いします！
+                  translation: |-
+                    In 2027, NEK! will be in its 4th year, so I think we have to keep showing you an even more grown version of ourselves. The driving force behind that is without a doubt all of NEK!'s fans, so keeping in our hearts that we are here because of you, I hope we can continue to build a wonderful relationship from now on. Thank you for your continued support!
+                - participant: Hika
+                  text: |-
+                    この1年、NEK!と一緒に走り続けてくださったファンの皆さん、本当にありがとうございます。メジャーデビューや初の全国ツアー、日本武道館のオープニングアクトなどたくさんの夢のような経験をさせていただきましたが、どれも応援してくださる皆さんがいてくれたからこそ実現できたことだと思っています。嬉しい瞬間も悔しい瞬間も、メンバーやNEK!チーム、皆さんと共有できたことが私にとっても大きな力になりました。これからもNEK!として一緒にいろんな夢を見ていきたいですし、応援して良かったなと思えるようなバンドであり続けたいと思っています。まだまだここからなので、これからも一緒に進んでくれたら嬉しいです！
+                  translation: |-
+                    To all the fans who kept running alongside NEK! this past year, thank you so much. We were able to have many dream-like experiences, such as our major debut, our first nationwide tour, and the Nippon Budokan opening act, and I believe all of them were only possible because of all of you who support us. Being able to share both happy moments and frustrating moments with the members, the NEK! team, and all of you became a great source of strength for me too. From now on too, I want to keep dreaming many different dreams together as NEK!, and I want us to continue being a band that makes you feel glad you supported us. We are still just getting started from here, so I would be happy if you continue moving forward with us!
+                - participant: all
+                  text: |-
+                    ありがとうございました！
+                  translation: |-
+                    Thank you very much!
+    part-of:
+      media:
+        year: 2026
+        id: skreamnekishi202612
+
 - postx:
     id: 2136004903277654169
     account: nekiband_jp
@@ -61,6 +369,7 @@
     date: 2026-12-24
     text:
     - Added the column
+    - Added the translation of the column
     part-of:
       media:
         year: 2026

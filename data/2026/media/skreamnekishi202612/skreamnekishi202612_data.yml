@@ -1,0 +1,68 @@
+- postx:
+    id: 2136004903277654169
+    account: nekiband_jp
+    label: Announcement
+    published-date: 2026-12-24
+    text: |-
+      【MAGAZINE📚】
+      
+      「Skream!12月号」
+      
+      コラム連載 "NEK!の #ネキ史" 
+      最終回の第6回が掲載📗
+      
+      全国のCDショップやライヴハウス、スタジオ等にて順次配布中！
+      
+      1年間お読みいただきありがとうございました！
+      ぜひゲットしてください✔️
+      
+      🔗　https://skream.jp/news/2026/12/skream_magazine_news.php
+      
+      #NEKI
+    translation: |-
+      [MAGAZINE📚]
+      
+      "Skream! December Issue"
+      
+      The 6th and final installment of the column series "NEK!'s #Nekishi"
+      is featured📗
+      
+      Now being distributed sequentially at CD shops, live houses, studios, and more nationwide!
+      
+      Thank you for reading for a whole year!
+      Please be sure to pick one up✔️
+      
+      🔗 https://skream.jp/news/2026/12/skream_magazine_news.php
+      
+      #NEKI
+    image:
+    - HaScPFxa8AEhDov
+    part-of:
+      media:
+        year: 2026
+        id: skreamnekishi202612
+
+- postximage:
+    post: 2136004903277654169
+    id: HaScPFxa8AEhDov
+    index: 1
+    label: Cover
+    context:
+    - media:
+        year: 2026
+        id: skreamnekishi202612
+    part-of:
+      postx: 2136004903277654169
+
+- update:
+    media:
+      year: 2026
+      id: skreamnekishi202612
+    date: 2026-12-24
+    text:
+    - Added the column
+    part-of:
+      media:
+        year: 2026
+        id: skreamnekishi202612
+

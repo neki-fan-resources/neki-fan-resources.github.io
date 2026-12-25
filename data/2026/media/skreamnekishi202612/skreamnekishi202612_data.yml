@@ -375,3 +375,92 @@
         year: 2026
         id: skreamnekishi202612
 
+- webimage:
+    domain: skream.jp
+    page: column.neki.202612
+    id: 03
+    label: Backstage
+    published-date: 2026-12-24
+    url: 'https://skream.jp/column/files/4000130/body/20261222163401_a5d33fdc.jpg'
+    context:
+    - show:
+        year: 2026
+        id: oborock
+    part-of:
+      webpage:
+        domain: skream.jp
+        page: column.neki.202612
+
+- webimage:
+    domain: skream.jp
+    page: column.neki.202612
+    id: 04
+    label: On stage
+    info: Hika
+    published-date: 2026-12-24
+    url: 'https://skream.jp/column/files/4000130/body/20261222162840_5593c8be.jpg'
+    context:
+    - show:
+        year: 2026
+        id: ignitionbrayme
+    part-of:
+      webpage:
+        domain: skream.jp
+        page: column.neki.202612
+
+- webimage:
+    domain: skream.jp
+    page: column.neki.202612
+    id: 11
+    label: Backstage
+    published-date: 2026-12-24
+    url: 'https://skream.jp/column/files/4000130/body/20261222162158_64d9da42.jpg'
+    context:
+    - show:
+        year: 2026
+        id: treasure05x
+    part-of:
+      webpage:
+        domain: skream.jp
+        page: column.neki.202612
+
+- webpage:
+    domain: skream.jp
+    page: column.neki.202612
+    label: Column
+    published-date: 2026-12-24
+    url: 'https://skream.jp/column/neki/202612.php'
+    image:
+    - 03
+    - 04
+    - 11
+    part-of:
+      media:
+        year: 2026
+        id: skreamnekishi202612
+    reference:
+    - postinstagramimage:
+        post: DXT9CtUkSlL
+        image: 2
+    - postinstagramimage:
+        post: DcZFopUj6T8
+        image: 2
+    - postximage:
+        post: 2021469930814836901
+        image: HA20LoCaAAQpCBp
+    - postximage:
+        post: 2098647014489895214
+        image: HR_kVUCboAAii8C
+    - postinstagramimage:
+        post: Db8WewlknDG
+        image: 2
+    - postinstagramimage:
+        post: Db8WewlknDG
+        image: 3
+    - postinstagramimage:
+        post: DcJPApjEgMo
+        image: 3
+    - postinstagramimage:
+        post: DXCG6VFkb8b
+        image: 1
+

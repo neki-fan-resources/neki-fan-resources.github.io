@@ -69,6 +69,10 @@
                     image: 5
             - multimediasubsection:
                 multimedia:
+                - webimage:
+                    domain: skream.jp
+                    page: column.neki.202612
+                    id: 11
                 - postinstagramimage:
                     post: DcveoYcmtyl
                     image: 6

@@ -85,6 +85,9 @@
                 - postinstagramimage:
                     post: DegqMnGJ5Zm
                     image: 1
+                - postinstagramimage:
+                    post: DhSq_Doz4YR
+                    image: 01
             - multimediasubsection:
                 multimedia:
                 - postximage:
@@ -372,6 +375,20 @@
         post: 2109700712074752041
         image: HUcpnQdaAAAqo5Z
 
+- postinstagram:
+    id: DhSq_Doz4YR
+    account: ___sunny56__
+    label: Photo
+    published-date: 2026-12-23
+    text: |-
+      -
+    image:
+    - 01
+    part-of:
+      show:
+        year: 2026
+        id: nemophilatenfes
+
 - postinstagramimage:
     post: DeZaMNkEg55
     id: 1
@@ -521,6 +538,18 @@
         id: nemophilatenfes
     part-of:
       postinstagram: DewZb04mtap
+
+- postinstagramimage:
+    post: DhSq_Doz4YR
+    id: 01
+    label: On stage
+    info: Hika
+    context:
+    - show:
+        year: 2026
+        id: nemophilatenfes
+    part-of:
+      postinstagram: DhSq_Doz4YR
 
 - postx:
     id: 2083478027925946815

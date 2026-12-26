@@ -107,6 +107,52 @@
         year: 2027
         id: rockinwinter
 
+- postx:
+    id: 2136416681098723351
+    account: TRUST_RECORDS
+    label: Poster giveaway
+    published-date: 2026-12-25
+    text: |-
+      【 🎁プレゼント企画🎁 】
+      
+      1/9(土) ROCK IN WINTER 2027
+      
+      【 NEK! 】( @nekiband_jp )
+      HeartLand 14:00〜出演‼️
+      
+      サイン入りポスターを
+      抽選で1名様にプレゼント🎁☃️
+      
+      ▼応募方法
+      ①このアカウント+上記バンドアカウントをフォロー
+      ②この投稿をRP
+      ※1/1(金)23:59締切
+      
+      #ロクウィン
+    translation: |-
+      【 🎁Giveaway Campaign🎁 】
+      
+      1/9(Sat) ROCK IN WINTER 2027
+      
+      【 NEK! 】( @nekiband_jp )
+      Performing at HeartLand from 14:00‼️
+      
+      We're giving away a signed poster
+      to 1 lucky winner by lottery🎁☃️
+      
+      ▼How to Enter
+      ①Follow this account + the band account above
+      ②Repost this post
+      ※Deadline: 1/1(Fri) 23:59
+      
+      #ロクウィン
+    image:
+    - HaX1bPWaUAA6KLP
+    part-of:
+      show:
+        year: 2027
+        id: rockinwinter
+
 - postximage:
     post: 2113828947041673270
     id: HVXT5v8a4AAU_T5
@@ -143,6 +189,19 @@
         id: rockinwinter
     part-of:
       postx: 2126239617414557804
+
+- postximage:
+    post: 2136416681098723351
+    id: HaX1bPWaUAA6KLP
+    index: 1
+    label: Signed poster
+    info: NEK!
+    context:
+    - show:
+        year: 2027
+        id: rockinwinter
+    part-of:
+      postx: 2136416681098723351
 
 - update:
     show:
